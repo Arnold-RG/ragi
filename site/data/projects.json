@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "Arnold-RG",
-  "generatedAt": "2026-12-02T21:46:41.628Z",
+  "generatedAt": "2026-12-02T22:00:05.085Z",
   "source": "snapshot",
   "repos": [
     {
@@ -58,7 +58,7 @@
           "number": 8,
           "title": "Bump actions/setup-python from 5 to 7",
           "url": "https://github.com/Arnold-RG/Arnold-RG/pull/8",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:29Z",
           "draft": false
         },
@@ -66,7 +66,7 @@
           "number": 7,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/Arnold-RG/pull/7",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:25Z",
           "draft": false
         }
@@ -155,7 +155,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:11.946Z"
+        "checkedAt": "2026-12-02T21:59:39.785Z"
       }
     },
     {
@@ -200,7 +200,7 @@
           "number": 14,
           "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
           "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:10Z",
           "draft": false
         },
@@ -208,7 +208,7 @@
           "number": 13,
           "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
           "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:07Z",
           "draft": false
         }
@@ -220,56 +220,56 @@
           "sha": "da3b071",
           "message": "Update the public feed cache and SOC report",
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/da3b07156e615e9a82ec0f91331d6f7a4a30244a",
-          "author": "github-actions[bot]",
+          "author": "automation",
           "date": "2026-12-02T14:10:38Z"
         },
         {
           "sha": "362beaa",
           "message": "Update the public feed cache and SOC report",
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/362beaa6a13050bedacc948a53eabe2cbfdb302c",
-          "author": "github-actions[bot]",
+          "author": "automation",
           "date": "2026-12-01T16:40:47Z"
         },
         {
           "sha": "9b3f958",
           "message": "Update the public feed cache and SOC report",
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/9b3f95813e4147cce794f062ebab686ba0d39bc6",
-          "author": "github-actions[bot]",
+          "author": "automation",
           "date": "2026-12-01T00:23:50Z"
         },
         {
           "sha": "c4d78f1",
           "message": "Update the public feed cache and SOC report",
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/c4d78f1fbefe9a5770d586d7a88e3c26f1c66473",
-          "author": "github-actions[bot]",
+          "author": "automation",
           "date": "2026-11-30T11:44:31Z"
         },
         {
           "sha": "15488a0",
           "message": "Update the public feed cache and SOC report",
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/15488a064621130d8371bf96dd78f1a945129095",
-          "author": "github-actions[bot]",
+          "author": "automation",
           "date": "2026-11-30T02:14:08Z"
         },
         {
           "sha": "d257054",
           "message": "Update the public feed cache and SOC report",
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/d2570544bd575362f0e9ae2c739f160a157780fd",
-          "author": "github-actions[bot]",
+          "author": "automation",
           "date": "2026-11-29T20:34:11Z"
         },
         {
           "sha": "18332dc",
           "message": "Update the public feed cache and SOC report",
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/18332dcee0052731ea6f08fb90cefcd5fb7fd391",
-          "author": "github-actions[bot]",
+          "author": "automation",
           "date": "2026-11-29T11:59:13Z"
         },
         {
           "sha": "fbdf867",
           "message": "Update the public feed cache and SOC report",
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/fbdf8674823b0d6f1fcf6e5b2d7fcd5664d04f6b",
-          "author": "github-actions[bot]",
+          "author": "automation",
           "date": "2026-11-29T03:03:53Z"
         }
       ],
@@ -297,7 +297,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:15.006Z"
+        "checkedAt": "2026-12-02T21:59:41.228Z"
       }
     },
     {
@@ -330,7 +330,7 @@
           "number": 25,
           "title": "Bump actions/setup-python from 5 to 7",
           "url": "https://github.com/Arnold-RG/peakwise/pull/25",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-12-01T22:54:15Z",
           "draft": false
         },
@@ -338,7 +338,7 @@
           "number": 24,
           "title": "Bump vite from 8.3.0 to 8.3.8 in /frontend",
           "url": "https://github.com/Arnold-RG/peakwise/pull/24",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T22:35:32Z",
           "draft": false
         },
@@ -346,7 +346,7 @@
           "number": 23,
           "title": "Bump autoprefixer from 10.6.1 to 10.6.2 in /frontend",
           "url": "https://github.com/Arnold-RG/peakwise/pull/23",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T22:35:22Z",
           "draft": false
         },
@@ -354,7 +354,7 @@
           "number": 22,
           "title": "Bump axios from 1.20.0 to 1.21.1 in /frontend",
           "url": "https://github.com/Arnold-RG/peakwise/pull/22",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T22:35:15Z",
           "draft": false
         },
@@ -362,7 +362,7 @@
           "number": 21,
           "title": "Bump fastapi from 0.115.6 to 0.163.1",
           "url": "https://github.com/Arnold-RG/peakwise/pull/21",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T22:35:05Z",
           "draft": false
         }
@@ -423,7 +423,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:17.076Z"
+        "checkedAt": "2026-12-02T21:59:42.852Z"
       }
     },
     {
@@ -455,7 +455,7 @@
           "number": 12,
           "title": "chore(deps): bump actions/setup-python from 5 to 7",
           "url": "https://github.com/Arnold-RG/arnold-portfolio/pull/12",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-12-01T01:46:11Z",
           "draft": false
         },
@@ -463,7 +463,7 @@
           "number": 11,
           "title": "chore(deps): bump actions/setup-node from 4 to 7",
           "url": "https://github.com/Arnold-RG/arnold-portfolio/pull/11",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-12-01T01:46:07Z",
           "draft": false
         }
@@ -552,7 +552,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:18.567Z"
+        "checkedAt": "2026-12-02T21:59:44.208Z"
       }
     },
     {
@@ -587,7 +587,7 @@
           "number": 17,
           "title": "Bump the production-dependencies group with 37 updates",
           "url": "https://github.com/Arnold-RG/STANS/pull/17",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-30T09:32:45Z",
           "draft": false
         },
@@ -595,7 +595,7 @@
           "number": 16,
           "title": "Bump the development-dependencies group across 1 directory with 12 updates",
           "url": "https://github.com/Arnold-RG/STANS/pull/16",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-30T09:31:08Z",
           "draft": false
         },
@@ -603,7 +603,7 @@
           "number": 14,
           "title": "chore(deps): bump docker/build-push-action from 6 to 7",
           "url": "https://github.com/Arnold-RG/STANS/pull/14",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T01:45:07Z",
           "draft": false
         },
@@ -611,7 +611,7 @@
           "number": 13,
           "title": "Bump github/codeql-action from 3 to 4",
           "url": "https://github.com/Arnold-RG/STANS/pull/13",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T01:45:04Z",
           "draft": false
         }
@@ -622,7 +622,7 @@
           "number": 10,
           "title": "Migrate to Tailwind 4 to drop vulnerable braces",
           "url": "https://github.com/Arnold-RG/STANS/issues/10",
-          "author": "cursor[bot]",
+          "author": "automation",
           "createdAt": "2026-10-17T22:20:48Z",
           "draft": false
         }
@@ -709,7 +709,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:20.275Z"
+        "checkedAt": "2026-12-02T21:59:45.600Z"
       }
     },
     {
@@ -837,7 +837,7 @@
           "number": 15,
           "title": "Bump react-router-dom from 7.18.3 to 7.18.7",
           "url": "https://github.com/Arnold-RG/hamwe/pull/15",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-27T20:45:03Z",
           "draft": false
         },
@@ -845,7 +845,7 @@
           "number": 14,
           "title": "Bump vite from 7.3.6 to 8.3.8",
           "url": "https://github.com/Arnold-RG/hamwe/pull/14",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-20T20:45:24Z",
           "draft": false
         },
@@ -853,7 +853,7 @@
           "number": 13,
           "title": "Bump react-dom from 19.3.0 to 19.3.1",
           "url": "https://github.com/Arnold-RG/hamwe/pull/13",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-20T20:45:14Z",
           "draft": false
         },
@@ -861,7 +861,7 @@
           "number": 12,
           "title": "Bump actions/setup-node from 4 to 7",
           "url": "https://github.com/Arnold-RG/hamwe/pull/12",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-20T20:45:00Z",
           "draft": false
         },
@@ -869,7 +869,7 @@
           "number": 11,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/hamwe/pull/11",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-20T20:44:58Z",
           "draft": false
         }
@@ -944,7 +944,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:23.157Z"
+        "checkedAt": "2026-12-02T21:59:48.200Z"
       }
     },
     {
@@ -981,7 +981,7 @@
           "number": 45,
           "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.0",
           "url": "https://github.com/Arnold-RG/2daymovie/pull/45",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-26T16:44:55Z",
           "draft": false
         },
@@ -989,7 +989,7 @@
           "number": 44,
           "title": "Bump actions/setup-python from 5.6.0 to 7.1.0",
           "url": "https://github.com/Arnold-RG/2daymovie/pull/44",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-26T16:44:52Z",
           "draft": false
         },
@@ -997,7 +997,7 @@
           "number": 43,
           "title": "Bump actions/deploy-pages from 4.0.5 to 5.0.1",
           "url": "https://github.com/Arnold-RG/2daymovie/pull/43",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-26T16:44:48Z",
           "draft": false
         },
@@ -1005,7 +1005,7 @@
           "number": 42,
           "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
           "url": "https://github.com/Arnold-RG/2daymovie/pull/42",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-26T16:44:45Z",
           "draft": false
         },
@@ -1045,7 +1045,7 @@
           "number": 20,
           "title": "Bump prometheus-client from 0.21.1 to 0.26.0",
           "url": "https://github.com/Arnold-RG/2daymovie/pull/20",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T16:45:13Z",
           "draft": false
         },
@@ -1053,7 +1053,7 @@
           "number": 19,
           "title": "Bump gunicorn from 23.0.0 to 27.0.1",
           "url": "https://github.com/Arnold-RG/2daymovie/pull/19",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T16:45:09Z",
           "draft": false
         }
@@ -1175,7 +1175,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:24.995Z"
+        "checkedAt": "2026-12-02T21:59:49.746Z"
       }
     },
     {
@@ -1271,7 +1271,7 @@
         "ok": true,
         "status": 200,
         "frameable": false,
-        "checkedAt": "2026-12-02T21:46:26.418Z"
+        "checkedAt": "2026-12-02T21:59:50.794Z"
       }
     },
     {
@@ -1367,7 +1367,7 @@
         "ok": true,
         "status": 200,
         "frameable": false,
-        "checkedAt": "2026-12-02T21:46:27.535Z"
+        "checkedAt": "2026-12-02T21:59:51.845Z"
       }
     },
     {
@@ -1401,7 +1401,7 @@
           "number": 2,
           "title": "Bump actions/setup-node from 4 to 7",
           "url": "https://github.com/Arnold-RG/arnova-group/pull/2",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-24T16:34:35Z",
           "draft": false
         },
@@ -1409,7 +1409,7 @@
           "number": 1,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/arnova-group/pull/1",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-24T16:34:31Z",
           "draft": false
         }
@@ -1449,7 +1449,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:29.020Z"
+        "checkedAt": "2026-12-02T21:59:53.242Z"
       }
     },
     {
@@ -1491,7 +1491,7 @@
           "number": 13,
           "title": "Bump google_fonts from 6.3.3 to 8.2.1",
           "url": "https://github.com/Arnold-RG/elvora/pull/13",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:19:01Z",
           "draft": false
         },
@@ -1499,7 +1499,7 @@
           "number": 12,
           "title": "Bump permission_handler from 11.4.0 to 13.0.2",
           "url": "https://github.com/Arnold-RG/elvora/pull/12",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:19:00Z",
           "draft": false
         },
@@ -1507,7 +1507,7 @@
           "number": 11,
           "title": "Bump speech_to_text from 7.4.0 to 7.5.0",
           "url": "https://github.com/Arnold-RG/elvora/pull/11",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:55Z",
           "draft": false
         },
@@ -1515,7 +1515,7 @@
           "number": 10,
           "title": "Bump local_auth from 2.3.0 to 3.0.2",
           "url": "https://github.com/Arnold-RG/elvora/pull/10",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:54Z",
           "draft": false
         },
@@ -1523,7 +1523,7 @@
           "number": 9,
           "title": "Bump cupertino_icons from 1.0.9 to 2.0.0",
           "url": "https://github.com/Arnold-RG/elvora/pull/9",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:48Z",
           "draft": false
         },
@@ -1531,7 +1531,7 @@
           "number": 8,
           "title": "Bump actions/deploy-pages from 4.0.5 to 5.0.1",
           "url": "https://github.com/Arnold-RG/elvora/pull/8",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:18Z",
           "draft": false
         },
@@ -1539,7 +1539,7 @@
           "number": 7,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/elvora/pull/7",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:15Z",
           "draft": false
         },
@@ -1547,7 +1547,7 @@
           "number": 6,
           "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.0",
           "url": "https://github.com/Arnold-RG/elvora/pull/6",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:13Z",
           "draft": false
         }
@@ -1636,7 +1636,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:30.468Z"
+        "checkedAt": "2026-12-02T21:59:54.766Z"
       }
     },
     {
@@ -1674,7 +1674,7 @@
           "number": 13,
           "title": "chore(deps): bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/kingdom-life-krakow/pull/13",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:14Z",
           "draft": false
         },
@@ -1682,7 +1682,7 @@
           "number": 12,
           "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
           "url": "https://github.com/Arnold-RG/kingdom-life-krakow/pull/12",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:11Z",
           "draft": false
         },
@@ -1690,7 +1690,7 @@
           "number": 11,
           "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
           "url": "https://github.com/Arnold-RG/kingdom-life-krakow/pull/11",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:07Z",
           "draft": false
         }
@@ -1765,7 +1765,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:32.021Z"
+        "checkedAt": "2026-12-02T21:59:56.184Z"
       }
     },
     {
@@ -1809,7 +1809,7 @@
           "number": 1,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/log-analyzer/pull/1",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:59Z",
           "draft": false
         }
@@ -1898,7 +1898,7 @@
           "number": 1,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/security-hardening-checker/pull/1",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:49Z",
           "draft": false
         }
@@ -1986,7 +1986,7 @@
           "number": 1,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/network-monitor/pull/1",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:20:26Z",
           "draft": false
         }
@@ -2074,7 +2074,7 @@
           "number": 1,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/port-scanner/pull/1",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:13Z",
           "draft": false
         }
@@ -2162,7 +2162,7 @@
           "number": 2,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/network-scanner/pull/2",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:19:34Z",
           "draft": false
         },
@@ -2257,7 +2257,7 @@
           "number": 6,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/Boutique-la-difference/pull/6",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:20Z",
           "draft": false
         },
@@ -2265,7 +2265,7 @@
           "number": 5,
           "title": "Bump actions/configure-pages from 5 to 6",
           "url": "https://github.com/Arnold-RG/Boutique-la-difference/pull/5",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:17Z",
           "draft": false
         },
@@ -2273,7 +2273,7 @@
           "number": 4,
           "title": "Bump actions/deploy-pages from 4 to 5",
           "url": "https://github.com/Arnold-RG/Boutique-la-difference/pull/4",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:15Z",
           "draft": false
         }
@@ -2355,7 +2355,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:38.716Z"
+        "checkedAt": "2026-12-02T22:00:01.862Z"
       }
     },
     {
@@ -2386,7 +2386,7 @@
           "number": 8,
           "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
           "url": "https://github.com/Arnold-RG/AbroadCost/pull/8",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:09Z",
           "draft": false
         },
@@ -2394,7 +2394,7 @@
           "number": 7,
           "title": "chore(deps): bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/AbroadCost/pull/7",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:07Z",
           "draft": false
         },
@@ -2402,7 +2402,7 @@
           "number": 6,
           "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
           "url": "https://github.com/Arnold-RG/AbroadCost/pull/6",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:18:03Z",
           "draft": false
         }
@@ -2477,7 +2477,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:40.154Z"
+        "checkedAt": "2026-12-02T22:00:03.487Z"
       }
     },
     {
@@ -2510,7 +2510,7 @@
           "number": 10,
           "title": "Update pandas requirement from >=2.2 to >=2.3.3",
           "url": "https://github.com/Arnold-RG/study-atlas/pull/10",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:48Z",
           "draft": false
         },
@@ -2518,7 +2518,7 @@
           "number": 9,
           "title": "Update matplotlib requirement from >=3.8 to >=3.10.9",
           "url": "https://github.com/Arnold-RG/study-atlas/pull/9",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:48Z",
           "draft": false
         },
@@ -2526,7 +2526,7 @@
           "number": 8,
           "title": "Update pytest requirement from >=8.0 to >=9.2.0",
           "url": "https://github.com/Arnold-RG/study-atlas/pull/8",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:45Z",
           "draft": false
         },
@@ -2534,7 +2534,7 @@
           "number": 7,
           "title": "Update seaborn requirement from >=0.13 to >=0.13.2",
           "url": "https://github.com/Arnold-RG/study-atlas/pull/7",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:38Z",
           "draft": false
         },
@@ -2542,7 +2542,7 @@
           "number": 6,
           "title": "Bump actions/setup-node from 4 to 7",
           "url": "https://github.com/Arnold-RG/study-atlas/pull/6",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:31Z",
           "draft": false
         },
@@ -2550,7 +2550,7 @@
           "number": 5,
           "title": "Bump actions/checkout from 4 to 7",
           "url": "https://github.com/Arnold-RG/study-atlas/pull/5",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:27Z",
           "draft": false
         },
@@ -2558,7 +2558,7 @@
           "number": 4,
           "title": "Bump actions/deploy-pages from 4 to 5",
           "url": "https://github.com/Arnold-RG/study-atlas/pull/4",
-          "author": "dependabot[bot]",
+          "author": "automation",
           "createdAt": "2026-11-19T13:17:22Z",
           "draft": false
         }
@@ -2626,7 +2626,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:46:41.627Z"
+        "checkedAt": "2026-12-02T22:00:05.085Z"
       }
     }
   ]

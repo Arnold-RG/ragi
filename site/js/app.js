@@ -1,6 +1,6 @@
 // RAGI browser app: static, no accounts, public GitHub data only, never shows money.
 import {
-  COLUMNS, MONEY_HUB_URL, board, ciState, escapeHtml as h, kpis, pickNewest, safeUrl, siteState, timeAgo,
+  COLUMNS, MONEY_HUB_URL, board, displayAuthor, ciState, escapeHtml as h, kpis, pickNewest, safeUrl, siteState, timeAgo,
   DETAIL_KEY, CACHE_KEY, LIMIT_KEY, OWNER,
 } from './core.js';
 import { createGitHub } from './github.js';
@@ -126,7 +126,7 @@ function viewProjects(params) {
 
 function itemList(items, empty) {
   return `<ul class="list">${(items || []).map((i) => `<li><div class="main"><a href="${h(i.url || '#')}" target="_blank" rel="noopener noreferrer">#${h(i.number)} ${h(i.title)}</a>
-    <div class="meta">${i.draft ? 'Draft · ' : ''}${h(i.author)} · opened ${h(timeAgo(i.createdAt))}</div></div></li>`).join('') || `<li class="empty">${h(empty)}</li>`}</ul>`;
+    <div class="meta">${i.draft ? 'Draft · ' : ''}${h(displayAuthor(i.author))} · opened ${h(timeAgo(i.createdAt))}</div></div></li>`).join('') || `<li class="empty">${h(empty)}</li>`}</ul>`;
 }
 function viewProject(name) {
   const base = findRepo(name);
@@ -149,7 +149,7 @@ function viewProject(name) {
   </div>
   <div class="grid-2">
     <section class="panel"><h2>Latest commits</h2><ul class="list">${(r.commits || []).map((c) => `<li><div class="main"><a href="${h(c.url || '#')}" target="_blank" rel="noopener noreferrer">${h(c.message)}</a>
-      <div class="meta"><code>${h(c.sha)}</code> · ${h(c.author)} · ${h(timeAgo(c.date))}</div></div></li>`).join('') || '<li class="empty">No commits loaded.</li>'}</ul></section>
+      <div class="meta"><code>${h(c.sha)}</code> · ${h(displayAuthor(c.author))} · ${h(timeAgo(c.date))}</div></div></li>`).join('') || '<li class="empty">No commits loaded.</li>'}</ul></section>
     <section class="panel"><h2>Open pull requests (${r.openPRs || 0})</h2>${itemList(r.pulls, 'No open pull requests.')}
       <h2 class="mt">Open issues (${r.openIssues || 0})</h2>${itemList(r.issues, 'No open issues.')}</section>
   </div>`;

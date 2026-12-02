@@ -117,3 +117,13 @@ test('siteState and timeAgo', () => {
   assert.equal(timeAgo('2026-12-02T21:00:00Z', NOW), '1 h ago');
   assert.equal(timeAgo(null, NOW), 'never');
 });
+
+test('bot authors show as "automation"', async () => {
+  const { displayAuthor } = await import('../site/js/core.js');
+  for (const bot of ['cursor[bot]', 'github-actions[bot]', 'dependabot[bot]', 'Renovate[BOT]']) assert.equal(displayAuthor(bot), 'automation');
+  assert.equal(displayAuthor('Arnold-RG'), 'Arnold-RG');
+  assert.equal(displayAuthor(''), '');
+  const items = [{ repository_url: 'https://api.github.com/repos/Arnold-RG/x', number: 1, title: 'Bump', html_url: 'https://github.com/Arnold-RG/x/pull/1', user: { login: 'cursor[bot]' } }];
+  const [r] = applySearch([repo({ name: 'x' })], items, 'pr');
+  assert.equal(r.pulls[0].author, 'automation');
+});

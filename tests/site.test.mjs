@@ -49,3 +49,19 @@ test('no token or secret in the published folder', async () => {
     assert.ok(!/gh[pousr]_[A-Za-z0-9]{20,}|github_pat_|postgres(ql)?:\/\/|Authorization\s*:/i.test(t), f);
   }
 });
+
+test('snapshot shows no bot logins and no AI or Cursor credit', async () => {
+  const d = JSON.parse(await readFile(join(root, 'data/projects.json'), 'utf8'));
+  for (const r of d.repos) {
+    for (const x of [...(r.pulls || []), ...(r.issues || []), ...(r.commits || [])]) {
+      assert.ok(!/\[bot\]$/i.test(x.author || ''), `${r.name}: ${x.author}`);
+    }
+  }
+  assert.ok(!/cursor\[bot\]|cursoragent/i.test(JSON.stringify(d)));
+});
+
+test('the app passes every author through displayAuthor', async () => {
+  const t = await readFile(join(root, 'js/app.js'), 'utf8');
+  assert.ok(!/h\((i|c|p)\.author\)/.test(t), 'raw author rendered');
+  assert.ok(/displayAuthor\(i\.author\)/.test(t) && /displayAuthor\(c\.author\)/.test(t));
+});

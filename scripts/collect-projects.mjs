@@ -4,7 +4,7 @@
 // Only public endpoints are used: /users/:owner/repos never returns private repos, and anything
 // marked private is dropped again as a second guard. The token is never written anywhere.
 import { readFile, writeFile } from 'node:fs/promises';
-import { OWNER, fromApiRepo, safeUrl, frameableFromHeaders } from '../site/js/core.js';
+import { OWNER, fromApiRepo, safeUrl, frameableFromHeaders, displayAuthor } from '../site/js/core.js';
 
 const OUT = new URL('../site/data/projects.json', import.meta.url);
 const CONFIG = new URL('../site/data/config.json', import.meta.url);
@@ -36,7 +36,7 @@ async function checkSite(url) {
 }
 
 function mapItem(it) {
-  return { number: it.number, title: it.title, url: safeUrl(it.html_url), author: it.user?.login || '', createdAt: it.created_at, draft: !!it.draft };
+  return { number: it.number, title: it.title, url: safeUrl(it.html_url), author: displayAuthor(it.user?.login || ''), createdAt: it.created_at, draft: !!it.draft };
 }
 
 async function repoDetail(base) {
@@ -65,7 +65,7 @@ async function repoDetail(base) {
     issues: realIssues.slice(0, 10).map(mapItem),
     commits: (commits || []).map((x) => ({
       sha: (x.sha || '').slice(0, 7), message: (x.commit?.message || '').split('\n')[0],
-      url: safeUrl(x.html_url), author: x.author?.login || x.commit?.author?.name || '', date: x.commit?.author?.date || null,
+      url: safeUrl(x.html_url), author: displayAuthor(x.author?.login || x.commit?.author?.name || ''), date: x.commit?.author?.date || null,
     })),
     ci: run ? { name: run.name, status: run.status, conclusion: run.conclusion, url: safeUrl(run.html_url), branch: run.head_branch, createdAt: run.created_at } : null,
     pages: pages ? { status: pages.status || 'built', url: safeUrl(pages.html_url), source: pages.build_type || '' } : null,

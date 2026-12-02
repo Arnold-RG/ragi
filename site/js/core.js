@@ -27,6 +27,13 @@ export function safeUrl(raw) {
   }
 }
 
+/** Bot accounts (any GitHub user name ending in [bot]) are shown as the generic word 'automation'. */
+export function displayAuthor(name) {
+  const v = String(name ?? '').trim();
+  if (/\[bot\]$/i.test(v)) return 'automation';
+  return v;
+}
+
 export function escapeHtml(v) {
   return String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
@@ -155,7 +162,7 @@ export function applySearch(repos, items, kind) {
       number: it.number,
       title: it.title,
       url: safeUrl(it.html_url),
-      author: it.user?.login || '',
+      author: displayAuthor(it.user?.login || ''),
       createdAt: it.created_at,
       draft: !!it.draft,
     });

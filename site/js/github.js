@@ -2,7 +2,7 @@
 // There is no token anywhere in the browser app, by design.
 import {
   OWNER, CACHE_KEY, DETAIL_KEY, LIMIT_KEY, LIVE_TTL_MS, DETAIL_TTL_MS, MIN_REMAINING,
-  isRateLimited, resetTime, isFresh, mergeRepos, applySearch, fromApiRepo, safeUrl,
+  isRateLimited, resetTime, displayAuthor, isFresh, mergeRepos, applySearch, fromApiRepo, safeUrl,
 } from './core.js';
 
 const API = 'https://api.github.com';
@@ -77,7 +77,7 @@ export function createGitHub({ fetchImpl = globalThis.fetch?.bind(globalThis), s
       const commits = await get(`/repos/${OWNER}/${n}/commits?per_page=8`);
       detail.commits = commits.map((x) => ({
         sha: (x.sha || '').slice(0, 7), message: (x.commit?.message || '').split('\n')[0],
-        url: safeUrl(x.html_url), author: x.author?.login || x.commit?.author?.name || '', date: x.commit?.author?.date || null,
+        url: safeUrl(x.html_url), author: displayAuthor(x.author?.login || x.commit?.author?.name || ''), date: x.commit?.author?.date || null,
       }));
     } catch (e) { if (e.rateLimited) throw e; detail.commits = []; }
     try {
