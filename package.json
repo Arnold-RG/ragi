@@ -1,0 +1,17 @@
+{
+  "name": "ragi",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RAGI: a static, always-live dashboard of Arnold-RG's public GitHub projects.",
+  "scripts": {
+    "build": "node scripts/check-site.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "serve": "node scripts/serve.mjs",
+    "collect": "node scripts/collect-projects.mjs",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

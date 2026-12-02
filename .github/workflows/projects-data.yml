@@ -1,0 +1,35 @@
+name: projects-data
+# Refreshes site/data/projects.json from public GitHub data every 3 hours.
+# Uses only the built-in GITHUB_TOKEN, server-side in this job. No token ever reaches the site.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: projects-data
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect public repo data
+        run: node scripts/collect-projects.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check the site
+        run: node scripts/check-site.mjs && node --test tests/*.test.mjs
+      - name: Commit the snapshot if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/projects.json
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git commit -m "What's new: refreshed the projects snapshot"
+          git push

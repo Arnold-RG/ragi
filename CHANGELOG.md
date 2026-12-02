@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.0.0 — 2026-12-02
+RAGI is now a static, always-live dashboard of every public Arnold-RG project.
+- Opens straight to the dashboard; accounts, sessions and the API server are gone.
+- KPI row (repos, open PRs, open issues, failing CI, live sites) and a board of projects.
+- Project pages with commits, PRs, issues, CI, Pages, deploy and live-site status.
+- Sites open inside RAGI where allowed, otherwise in a new tab.
+- Snapshot refreshed by a scheduled Action; live GitHub data cached in the browser, with a clear note when GitHub's rate limit is reached.
+- Navy and sky-blue design with a bottom tab bar on phones.
+
 ## 2.0.0-alpha.1 — 2026-11-25
 First local build of RAGI v2 for owner review (clean slate; no v1 code reused).
 - Studio path: pipeline, clients, projects, tasks, time, retainers, quote/invoice requests for OMH, approvals, portal.
