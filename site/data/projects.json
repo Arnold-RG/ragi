@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "Arnold-RG",
-  "generatedAt": "2026-12-02T22:00:05.085Z",
+  "generatedAt": "2026-12-04T01:04:44.749Z",
   "source": "snapshot",
   "repos": [
     {
@@ -25,7 +25,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-02T15:08:31Z",
+      "pushedAt": "2026-12-03T17:18:58Z",
       "updatedAt": "2026-11-14T15:17:12Z",
       "createdAt": "2026-09-20T20:56:34Z",
       "openPRs": 5,
@@ -75,6 +75,13 @@
       "issues": [],
       "commits": [
         {
+          "sha": "efc54f2",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/efc54f2cdaf53438e8e92ed379e7f346e8109e39",
+          "author": "Arnold-RG",
+          "date": "2026-12-03T17:18:57Z"
+        },
+        {
           "sha": "8fcf597",
           "message": "Update repository index",
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/8fcf5974df44834d04bc4f92659752dce4a65868",
@@ -122,22 +129,15 @@
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/62ca0119e703eb1445c0ade5bbc542e82276086c",
           "author": "Arnold-RG",
           "date": "2026-11-29T07:27:07Z"
-        },
-        {
-          "sha": "29c85c2",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/29c85c22cf81c6e6a5b48590c1b10a9736d67cc9",
-          "author": "Arnold-RG",
-          "date": "2026-11-28T23:40:54Z"
         }
       ],
       "ci": {
         "name": "pages build and deployment",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/46910955207",
+        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/47160965793",
         "branch": "main",
-        "createdAt": "2026-12-02T15:08:33Z"
+        "createdAt": "2026-12-03T17:19:00Z"
       },
       "pages": {
         "status": "built",
@@ -148,14 +148,245 @@
         "environment": "github-pages",
         "state": "success",
         "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "createdAt": "2026-12-02T15:08:44Z"
+        "createdAt": "2026-12-03T17:19:14Z"
       },
       "site": {
         "url": "https://arnold-rg.github.io/Arnold-RG/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:39.785Z"
+        "checkedAt": "2026-12-04T01:04:26.063Z"
+      }
+    },
+    {
+      "name": "2daymovie",
+      "fullName": "Arnold-RG/2daymovie",
+      "description": "2DayMovie: a Netflix-style site to watch full movies, series, kids' shows, cartoons and nature documentaries free through official YouTube embeds, plus upcoming trailers.",
+      "url": "https://github.com/Arnold-RG/2daymovie",
+      "homepage": "https://twodaymovie-site.onrender.com/",
+      "language": "HTML",
+      "topics": [
+        "docker",
+        "flask",
+        "github-pages",
+        "movies",
+        "netflix-style",
+        "python",
+        "render",
+        "static-site",
+        "streaming",
+        "trailers",
+        "youtube-embed"
+      ],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-03T16:44:54Z",
+      "updatedAt": "2026-11-21T00:45:00Z",
+      "createdAt": "2026-09-25T06:55:45Z",
+      "openPRs": 12,
+      "pulls": [
+        {
+          "number": 46,
+          "title": "Update yt-dlp requirement from >=2026.10.26 to >=2026.11.23",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/46",
+          "author": "automation",
+          "createdAt": "2026-12-03T16:44:55Z",
+          "draft": false
+        },
+        {
+          "number": 45,
+          "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.0",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/45",
+          "author": "automation",
+          "createdAt": "2026-11-26T16:44:55Z",
+          "draft": false
+        },
+        {
+          "number": 44,
+          "title": "Bump actions/setup-python from 5.6.0 to 7.1.0",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/44",
+          "author": "automation",
+          "createdAt": "2026-11-26T16:44:52Z",
+          "draft": false
+        },
+        {
+          "number": 43,
+          "title": "Bump actions/deploy-pages from 4.0.5 to 5.0.1",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/43",
+          "author": "automation",
+          "createdAt": "2026-11-26T16:44:48Z",
+          "draft": false
+        },
+        {
+          "number": 42,
+          "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/42",
+          "author": "automation",
+          "createdAt": "2026-11-26T16:44:45Z",
+          "draft": false
+        },
+        {
+          "number": 36,
+          "title": "Hero carousel: clip-length timing, sound toggle, brightness, reduced motion",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/36",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T21:44:44Z",
+          "draft": false
+        },
+        {
+          "number": 34,
+          "title": "WIP: Today Movies cinematic rebuild, release radar and safer embeds",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/34",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T21:19:37Z",
+          "draft": true
+        },
+        {
+          "number": 29,
+          "title": "Development/streaming rebuild",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/29",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T12:28:24Z",
+          "draft": false
+        },
+        {
+          "number": 24,
+          "title": "Security: protect local monitoring credentials and endpoints",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/24",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T07:16:49Z",
+          "draft": true
+        },
+        {
+          "number": 20,
+          "title": "Bump prometheus-client from 0.21.1 to 0.26.0",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/20",
+          "author": "automation",
+          "createdAt": "2026-11-19T16:45:13Z",
+          "draft": false
+        }
+      ],
+      "openIssues": 4,
+      "issues": [
+        {
+          "number": 33,
+          "title": "[Harold / security & QA] Audit Flask, embedded media, CI and release safety",
+          "url": "https://github.com/Arnold-RG/2daymovie/issues/33",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T21:11:32Z",
+          "draft": false
+        },
+        {
+          "number": 32,
+          "title": "[Elvora / discovery] Research movie catalog, official trailers and Dec 2026–Mar 2027 releases",
+          "url": "https://github.com/Arnold-RG/2daymovie/issues/32",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T21:11:30Z",
+          "draft": false
+        },
+        {
+          "number": 31,
+          "title": "[Forge / engineering] Rebuild responsive cinema UX and in-page playback",
+          "url": "https://github.com/Arnold-RG/2daymovie/issues/31",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T21:11:29Z",
+          "draft": false
+        },
+        {
+          "number": 30,
+          "title": "[Jarvis / coordination] Integrate and review Today Movies rebuild",
+          "url": "https://github.com/Arnold-RG/2daymovie/issues/30",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T21:11:27Z",
+          "draft": false
+        }
+      ],
+      "commits": [
+        {
+          "sha": "9088c81",
+          "message": "Merge pull request #41 from Arnold-RG/fix/mobile-hero-cls",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/9088c81b4dbc41e59983e4930d0b639e10b58abd",
+          "author": "Arnold-RG",
+          "date": "2026-11-21T10:57:04Z"
+        },
+        {
+          "sha": "bece11b",
+          "message": "Hero: one keyboard Pause/Mute, proxies in the banner, cancel timers on park",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/bece11bc27d1ef41aaf2e1393d67d71f8ac5d954",
+          "author": "Arnold-RG",
+          "date": "2026-11-21T02:41:23Z"
+        },
+        {
+          "sha": "efcd0cc",
+          "message": "Hero: show the trailer on the first real time advance, stop after one dead cycle",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/efcd0cca37924f96019b035f958a89d7c188c3ed",
+          "author": "Arnold-RG",
+          "date": "2026-11-21T02:25:49Z"
+        },
+        {
+          "sha": "d14e542",
+          "message": "Desktop hero: play trailers under reduced motion, skip unplayable ones",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/d14e542c1e3b6840bdb0c60bd240006100cb0dc2",
+          "author": "Arnold-RG",
+          "date": "2026-11-21T02:03:10Z"
+        },
+        {
+          "sha": "c76bdba",
+          "message": "Phone first screen: no layout shift, earlier hero poster",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/c76bdbabb222832923305cb81fe07fe1cbd3bc2c",
+          "author": "Arnold-RG",
+          "date": "2026-11-21T01:42:04Z"
+        },
+        {
+          "sha": "609ee47",
+          "message": "Merge PR #40: phone hero band redo",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/609ee477c48ebf748c342e68a150306bdc635c28",
+          "author": "Arnold-RG",
+          "date": "2026-11-21T01:25:18Z"
+        },
+        {
+          "sha": "697e12c",
+          "message": "Hero band: always show a still under the video, reveal only real playback",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/697e12c21bc1fc74528e494007d28ba75b1dafca",
+          "author": "Arnold-RG",
+          "date": "2026-11-21T01:13:30Z"
+        },
+        {
+          "sha": "22200e2",
+          "message": "Mobile hero: a crisp 16:9 video band with the text below it",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/22200e2642818fa2bcc3e8a2953a4128adb72b75",
+          "author": "Arnold-RG",
+          "date": "2026-11-21T00:54:40Z"
+        }
+      ],
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/2daymovie/actions/runs/47154283979",
+        "branch": "dependabot/pip/yt-dlp-gte-2026.11.23",
+        "createdAt": "2026-12-03T16:45:02Z"
+      },
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/2daymovie/",
+        "source": "legacy"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/2daymovie/",
+        "createdAt": "2026-11-21T10:57:18Z"
+      },
+      "site": {
+        "url": "https://twodaymovie-site.onrender.com/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-04T01:04:27.622Z"
       }
     },
     {
@@ -183,7 +414,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-02T14:10:40Z",
+      "pushedAt": "2026-12-03T16:37:25Z",
       "updatedAt": "2026-11-13T00:41:21Z",
       "createdAt": "2025-06-06T09:23:47Z",
       "openPRs": 3,
@@ -216,6 +447,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "c6fbafe",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/c6fbafe1855b0faa4630de40f9c6240ac75432bf",
+          "author": "automation",
+          "date": "2026-12-03T16:37:24Z"
+        },
         {
           "sha": "da3b071",
           "message": "Update the public feed cache and SOC report",
@@ -264,22 +502,15 @@
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/18332dcee0052731ea6f08fb90cefcd5fb7fd391",
           "author": "automation",
           "date": "2026-11-29T11:59:13Z"
-        },
-        {
-          "sha": "fbdf867",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/fbdf8674823b0d6f1fcf6e5b2d7fcd5664d04f6b",
-          "author": "automation",
-          "date": "2026-11-29T03:03:53Z"
         }
       ],
       "ci": {
         "name": "Push on main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/46899593770",
+        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/47152782706",
         "branch": "main",
-        "createdAt": "2026-12-02T14:10:42Z"
+        "createdAt": "2026-12-03T16:37:27Z"
       },
       "pages": {
         "status": "built",
@@ -297,7 +528,199 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:41.228Z"
+        "checkedAt": "2026-12-04T01:04:28.485Z"
+      }
+    },
+    {
+      "name": "our-money-hub",
+      "fullName": "Arnold-RG/our-money-hub",
+      "description": "",
+      "url": "https://github.com/Arnold-RG/our-money-hub",
+      "homepage": "https://arnova-omh-live.onrender.com/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-02T22:44:26Z",
+      "updatedAt": "2026-12-02T23:44:33Z",
+      "createdAt": "2026-11-25T09:32:36Z",
+      "openPRs": 0,
+      "pulls": [],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "722d30e",
+          "message": "Merge pull request #1 from Arnold-RG/simple-redesign",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/722d30ed44fb44d3d0ede615aa564fdaa5c44f5e",
+          "author": "Arnold-RG",
+          "date": "2026-12-02T22:44:26Z"
+        },
+        {
+          "sha": "cd21588",
+          "message": "What's new: GitHub projects show automated accounts as 'automation'",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/cd21588c57f8d15cce703cc0e46bc3cde4ca12ad",
+          "author": "Arnold-RG",
+          "date": "2026-12-02T22:01:28Z"
+        },
+        {
+          "sha": "31cff03",
+          "message": "What's new: Our Money Hub is now a simple static dashboard with sample data",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/31cff031e0bfe303a8119d7525d94db8cc5c457d",
+          "author": "Arnold-RG",
+          "date": "2026-12-02T21:57:44Z"
+        },
+        {
+          "sha": "75d3b42",
+          "message": "Fit page headers and the search sheet on a phone",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/75d3b42458f2be6bac21a33c75dda161e3430cd6",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T21:10:42Z"
+        },
+        {
+          "sha": "ec321ef",
+          "message": "Add a Settings way to regenerate MFA recovery codes",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/ec321ef0bbbcb4d4cad5a4b3da0163df0a4621bf",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T17:05:00Z"
+        },
+        {
+          "sha": "48783bc",
+          "message": "Stand Our Money Hub alone, fit the phone layout, and add trusted-device unlock",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/48783bc387d67ceaec90866e3f85c29d8a4905ed",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T14:48:36Z"
+        },
+        {
+          "sha": "68f05f4",
+          "message": "Attach budgets to RAGI projects and deliver signed ecosystem events",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/68f05f4d19de8cf83666686c3bc9c221ed5cc5f4",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T13:21:29Z"
+        },
+        {
+          "sha": "75c062e",
+          "message": "Say when owner setup cannot reach the server",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/75c062e3614a60ec348a8619394709b3200945fd",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T12:28:06Z"
+        }
+      ],
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/46987981759",
+        "branch": "main",
+        "createdAt": "2026-12-02T22:44:30Z"
+      },
+      "pages": null,
+      "deploy": null,
+      "site": {
+        "url": "https://arnova-omh-live.onrender.com/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-04T01:04:29.333Z"
+      }
+    },
+    {
+      "name": "ragi",
+      "fullName": "Arnold-RG/ragi",
+      "description": "",
+      "url": "https://github.com/Arnold-RG/ragi",
+      "homepage": "https://arnova-ragi-live.onrender.com/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-02T22:44:06Z",
+      "updatedAt": "2026-12-02T23:44:12Z",
+      "createdAt": "2026-11-25T09:32:29Z",
+      "openPRs": 0,
+      "pulls": [],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "9b8ed01",
+          "message": "Merge pull request #1 from Arnold-RG/simple-redesign",
+          "url": "https://github.com/Arnold-RG/ragi/commit/9b8ed0185faee860af766abe67e9bfc7c98a931b",
+          "author": "Arnold-RG",
+          "date": "2026-12-02T22:44:06Z"
+        },
+        {
+          "sha": "3d7b42e",
+          "message": "What's new: bot accounts show as \"automation\"",
+          "url": "https://github.com/Arnold-RG/ragi/commit/3d7b42e4214f060e64914f07797f29bf625660b8",
+          "author": "Arnold-RG",
+          "date": "2026-12-02T22:00:11Z"
+        },
+        {
+          "sha": "4acb721",
+          "message": "What's new: RAGI is a static, always-live dashboard of every public project",
+          "url": "https://github.com/Arnold-RG/ragi/commit/4acb721d7388af55bb10434b9f91d845c53fc9da",
+          "author": "Arnold-RG",
+          "date": "2026-12-02T21:57:46Z"
+        },
+        {
+          "sha": "3f1b6a9",
+          "message": "Stand RAGI alone, fit the phone layout, and add trusted-device unlock",
+          "url": "https://github.com/Arnold-RG/ragi/commit/3f1b6a94507e779377932641d43839e1f5241112",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T14:48:36Z"
+        },
+        {
+          "sha": "32111bf",
+          "message": "Wire the project registry, GitHub sync and Our Money Hub into RAGI",
+          "url": "https://github.com/Arnold-RG/ragi/commit/32111bf5f918e85efeca83a2209b696724aa8279",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T13:21:24Z"
+        },
+        {
+          "sha": "4e10d63",
+          "message": "Say when owner setup cannot reach the server",
+          "url": "https://github.com/Arnold-RG/ragi/commit/4e10d63f2262210fd11deccbab80f7a1664cbb45",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T12:28:06Z"
+        },
+        {
+          "sha": "4bd7afa",
+          "message": "Lowercase usernames on the setup form so phones can submit",
+          "url": "https://github.com/Arnold-RG/ragi/commit/4bd7afaeba8e1a0362dc65a3debef9259d4cbe64",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T12:20:21Z"
+        },
+        {
+          "sha": "bc653be",
+          "message": "Show a disabled Create account form when sign-up is closed",
+          "url": "https://github.com/Arnold-RG/ragi/commit/bc653be15363b9455dadcdedd5c116827dc0c960",
+          "author": "Arnold-RG",
+          "date": "2026-11-25T11:57:34Z"
+        }
+      ],
+      "ci": {
+        "name": "projects-data",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/Arnold-RG/ragi/actions/runs/47240340379",
+        "branch": "main",
+        "createdAt": "2026-12-04T01:04:02Z"
+      },
+      "pages": null,
+      "deploy": null,
+      "site": {
+        "url": "https://arnova-ragi-live.onrender.com/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-04T01:04:30.141Z"
       }
     },
     {
@@ -423,7 +846,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:42.852Z"
+        "checkedAt": "2026-12-04T01:04:30.923Z"
       }
     },
     {
@@ -552,7 +975,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:44.208Z"
+        "checkedAt": "2026-12-04T01:04:33.169Z"
       }
     },
     {
@@ -709,7 +1132,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:45.600Z"
+        "checkedAt": "2026-12-04T01:04:33.923Z"
       }
     },
     {
@@ -944,430 +1367,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:48.200Z"
-      }
-    },
-    {
-      "name": "2daymovie",
-      "fullName": "Arnold-RG/2daymovie",
-      "description": "2DayMovie: a Netflix-style site to watch full movies, series, kids' shows, cartoons and nature documentaries free through official YouTube embeds, plus upcoming trailers.",
-      "url": "https://github.com/Arnold-RG/2daymovie",
-      "homepage": "https://twodaymovie-site.onrender.com/",
-      "language": "HTML",
-      "topics": [
-        "docker",
-        "flask",
-        "github-pages",
-        "movies",
-        "netflix-style",
-        "python",
-        "render",
-        "static-site",
-        "streaming",
-        "trailers",
-        "youtube-embed"
-      ],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": true,
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-26T16:44:53Z",
-      "updatedAt": "2026-11-21T00:45:00Z",
-      "createdAt": "2026-09-25T06:55:45Z",
-      "openPRs": 11,
-      "pulls": [
-        {
-          "number": 45,
-          "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.0",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/45",
-          "author": "automation",
-          "createdAt": "2026-11-26T16:44:55Z",
-          "draft": false
-        },
-        {
-          "number": 44,
-          "title": "Bump actions/setup-python from 5.6.0 to 7.1.0",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/44",
-          "author": "automation",
-          "createdAt": "2026-11-26T16:44:52Z",
-          "draft": false
-        },
-        {
-          "number": 43,
-          "title": "Bump actions/deploy-pages from 4.0.5 to 5.0.1",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/43",
-          "author": "automation",
-          "createdAt": "2026-11-26T16:44:48Z",
-          "draft": false
-        },
-        {
-          "number": 42,
-          "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/42",
-          "author": "automation",
-          "createdAt": "2026-11-26T16:44:45Z",
-          "draft": false
-        },
-        {
-          "number": 36,
-          "title": "Hero carousel: clip-length timing, sound toggle, brightness, reduced motion",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/36",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T21:44:44Z",
-          "draft": false
-        },
-        {
-          "number": 34,
-          "title": "WIP: Today Movies cinematic rebuild, release radar and safer embeds",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/34",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T21:19:37Z",
-          "draft": true
-        },
-        {
-          "number": 29,
-          "title": "Development/streaming rebuild",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/29",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T12:28:24Z",
-          "draft": false
-        },
-        {
-          "number": 24,
-          "title": "Security: protect local monitoring credentials and endpoints",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/24",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T07:16:49Z",
-          "draft": true
-        },
-        {
-          "number": 20,
-          "title": "Bump prometheus-client from 0.21.1 to 0.26.0",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/20",
-          "author": "automation",
-          "createdAt": "2026-11-19T16:45:13Z",
-          "draft": false
-        },
-        {
-          "number": 19,
-          "title": "Bump gunicorn from 23.0.0 to 27.0.1",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/19",
-          "author": "automation",
-          "createdAt": "2026-11-19T16:45:09Z",
-          "draft": false
-        }
-      ],
-      "openIssues": 4,
-      "issues": [
-        {
-          "number": 33,
-          "title": "[Harold / security & QA] Audit Flask, embedded media, CI and release safety",
-          "url": "https://github.com/Arnold-RG/2daymovie/issues/33",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T21:11:32Z",
-          "draft": false
-        },
-        {
-          "number": 32,
-          "title": "[Elvora / discovery] Research movie catalog, official trailers and Dec 2026–Mar 2027 releases",
-          "url": "https://github.com/Arnold-RG/2daymovie/issues/32",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T21:11:30Z",
-          "draft": false
-        },
-        {
-          "number": 31,
-          "title": "[Forge / engineering] Rebuild responsive cinema UX and in-page playback",
-          "url": "https://github.com/Arnold-RG/2daymovie/issues/31",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T21:11:29Z",
-          "draft": false
-        },
-        {
-          "number": 30,
-          "title": "[Jarvis / coordination] Integrate and review Today Movies rebuild",
-          "url": "https://github.com/Arnold-RG/2daymovie/issues/30",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T21:11:27Z",
-          "draft": false
-        }
-      ],
-      "commits": [
-        {
-          "sha": "9088c81",
-          "message": "Merge pull request #41 from Arnold-RG/fix/mobile-hero-cls",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/9088c81b4dbc41e59983e4930d0b639e10b58abd",
-          "author": "Arnold-RG",
-          "date": "2026-11-21T10:57:04Z"
-        },
-        {
-          "sha": "bece11b",
-          "message": "Hero: one keyboard Pause/Mute, proxies in the banner, cancel timers on park",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/bece11bc27d1ef41aaf2e1393d67d71f8ac5d954",
-          "author": "Arnold-RG",
-          "date": "2026-11-21T02:41:23Z"
-        },
-        {
-          "sha": "efcd0cc",
-          "message": "Hero: show the trailer on the first real time advance, stop after one dead cycle",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/efcd0cca37924f96019b035f958a89d7c188c3ed",
-          "author": "Arnold-RG",
-          "date": "2026-11-21T02:25:49Z"
-        },
-        {
-          "sha": "d14e542",
-          "message": "Desktop hero: play trailers under reduced motion, skip unplayable ones",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/d14e542c1e3b6840bdb0c60bd240006100cb0dc2",
-          "author": "Arnold-RG",
-          "date": "2026-11-21T02:03:10Z"
-        },
-        {
-          "sha": "c76bdba",
-          "message": "Phone first screen: no layout shift, earlier hero poster",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/c76bdbabb222832923305cb81fe07fe1cbd3bc2c",
-          "author": "Arnold-RG",
-          "date": "2026-11-21T01:42:04Z"
-        },
-        {
-          "sha": "609ee47",
-          "message": "Merge PR #40: phone hero band redo",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/609ee477c48ebf748c342e68a150306bdc635c28",
-          "author": "Arnold-RG",
-          "date": "2026-11-21T01:25:18Z"
-        },
-        {
-          "sha": "697e12c",
-          "message": "Hero band: always show a still under the video, reveal only real playback",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/697e12c21bc1fc74528e494007d28ba75b1dafca",
-          "author": "Arnold-RG",
-          "date": "2026-11-21T01:13:30Z"
-        },
-        {
-          "sha": "22200e2",
-          "message": "Mobile hero: a crisp 16:9 video band with the text below it",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/22200e2642818fa2bcc3e8a2953a4128adb72b75",
-          "author": "Arnold-RG",
-          "date": "2026-11-21T00:54:40Z"
-        }
-      ],
-      "ci": {
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/2daymovie/actions/runs/45861611605",
-        "branch": "dependabot/github_actions/actions/upload-pages-artifact-5.0.0",
-        "createdAt": "2026-11-26T16:45:02Z"
-      },
-      "pages": {
-        "status": "built",
-        "url": "https://arnold-rg.github.io/2daymovie/",
-        "source": "legacy"
-      },
-      "deploy": {
-        "environment": "github-pages",
-        "state": "success",
-        "url": "https://arnold-rg.github.io/2daymovie/",
-        "createdAt": "2026-11-21T10:57:18Z"
-      },
-      "site": {
-        "url": "https://twodaymovie-site.onrender.com/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-02T21:59:49.746Z"
-      }
-    },
-    {
-      "name": "our-money-hub",
-      "fullName": "Arnold-RG/our-money-hub",
-      "description": "",
-      "url": "https://github.com/Arnold-RG/our-money-hub",
-      "homepage": "https://arnova-omh.onrender.com/",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": false,
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-25T22:08:04Z",
-      "updatedAt": "2026-11-25T11:14:52Z",
-      "createdAt": "2026-11-25T09:32:36Z",
-      "openPRs": 0,
-      "pulls": [],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "75d3b42",
-          "message": "Fit page headers and the search sheet on a phone",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/75d3b42458f2be6bac21a33c75dda161e3430cd6",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T21:10:42Z"
-        },
-        {
-          "sha": "ec321ef",
-          "message": "Add a Settings way to regenerate MFA recovery codes",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/ec321ef0bbbcb4d4cad5a4b3da0163df0a4621bf",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T17:05:00Z"
-        },
-        {
-          "sha": "48783bc",
-          "message": "Stand Our Money Hub alone, fit the phone layout, and add trusted-device unlock",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/48783bc387d67ceaec90866e3f85c29d8a4905ed",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T14:48:36Z"
-        },
-        {
-          "sha": "68f05f4",
-          "message": "Attach budgets to RAGI projects and deliver signed ecosystem events",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/68f05f4d19de8cf83666686c3bc9c221ed5cc5f4",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T13:21:29Z"
-        },
-        {
-          "sha": "75c062e",
-          "message": "Say when owner setup cannot reach the server",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/75c062e3614a60ec348a8619394709b3200945fd",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T12:28:06Z"
-        },
-        {
-          "sha": "9a578ae",
-          "message": "Lowercase usernames on the setup form so phones can submit",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/9a578ae506adfb927a18557b3401394131984e31",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T12:20:21Z"
-        },
-        {
-          "sha": "15e52cf",
-          "message": "Show a disabled Create account form when sign-up is closed",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/15e52cff1212c092d2fe7f050f52c72e00cd6129",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T11:57:34Z"
-        },
-        {
-          "sha": "5118b00",
-          "message": "Show a scannable QR on authenticator enrolment",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/5118b00bcbf062c79a076049958a9e1e7ddf2292",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T11:41:52Z"
-        }
-      ],
-      "ci": {
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/45710581697",
-        "branch": "main",
-        "createdAt": "2026-11-25T22:08:07Z"
-      },
-      "pages": null,
-      "deploy": null,
-      "site": {
-        "url": "https://arnova-omh.onrender.com/",
-        "ok": true,
-        "status": 200,
-        "frameable": false,
-        "checkedAt": "2026-12-02T21:59:50.794Z"
-      }
-    },
-    {
-      "name": "ragi",
-      "fullName": "Arnold-RG/ragi",
-      "description": "",
-      "url": "https://github.com/Arnold-RG/ragi",
-      "homepage": "https://arnova-ragi.onrender.com/",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": false,
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-25T15:31:45Z",
-      "updatedAt": "2026-11-25T11:14:50Z",
-      "createdAt": "2026-11-25T09:32:29Z",
-      "openPRs": 0,
-      "pulls": [],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "3f1b6a9",
-          "message": "Stand RAGI alone, fit the phone layout, and add trusted-device unlock",
-          "url": "https://github.com/Arnold-RG/ragi/commit/3f1b6a94507e779377932641d43839e1f5241112",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T14:48:36Z"
-        },
-        {
-          "sha": "32111bf",
-          "message": "Wire the project registry, GitHub sync and Our Money Hub into RAGI",
-          "url": "https://github.com/Arnold-RG/ragi/commit/32111bf5f918e85efeca83a2209b696724aa8279",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T13:21:24Z"
-        },
-        {
-          "sha": "4e10d63",
-          "message": "Say when owner setup cannot reach the server",
-          "url": "https://github.com/Arnold-RG/ragi/commit/4e10d63f2262210fd11deccbab80f7a1664cbb45",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T12:28:06Z"
-        },
-        {
-          "sha": "4bd7afa",
-          "message": "Lowercase usernames on the setup form so phones can submit",
-          "url": "https://github.com/Arnold-RG/ragi/commit/4bd7afaeba8e1a0362dc65a3debef9259d4cbe64",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T12:20:21Z"
-        },
-        {
-          "sha": "bc653be",
-          "message": "Show a disabled Create account form when sign-up is closed",
-          "url": "https://github.com/Arnold-RG/ragi/commit/bc653be15363b9455dadcdedd5c116827dc0c960",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T11:57:34Z"
-        },
-        {
-          "sha": "0c463a7",
-          "message": "Fix owner setup username state and GitHub-only login fallback",
-          "url": "https://github.com/Arnold-RG/ragi/commit/0c463a7748ff62732fce1fed4621c62dc7204068",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T11:44:49Z"
-        },
-        {
-          "sha": "7f16f2a",
-          "message": "Show a scannable QR on authenticator enrolment",
-          "url": "https://github.com/Arnold-RG/ragi/commit/7f16f2af3099539da4f44f8c478bf81ba915af51",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T11:41:52Z"
-        },
-        {
-          "sha": "3e34891",
-          "message": "Keep RAGI private and owner-only with allowlisted GitHub sign-in.",
-          "url": "https://github.com/Arnold-RG/ragi/commit/3e3489199afe971cead82e25c81bea696cbb6d2b",
-          "author": "Arnold-RG",
-          "date": "2026-11-25T11:13:58Z"
-        }
-      ],
-      "ci": {
-        "name": "ci",
-        "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/Arnold-RG/ragi/actions/runs/45646179115",
-        "branch": "main",
-        "createdAt": "2026-11-25T15:31:47Z"
-      },
-      "pages": null,
-      "deploy": null,
-      "site": {
-        "url": "https://arnova-ragi.onrender.com/",
-        "ok": true,
-        "status": 200,
-        "frameable": false,
-        "checkedAt": "2026-12-02T21:59:51.845Z"
+        "checkedAt": "2026-12-04T01:04:35.555Z"
       }
     },
     {
@@ -1449,7 +1449,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:53.242Z"
+        "checkedAt": "2026-12-04T01:04:36.318Z"
       }
     },
     {
@@ -1636,7 +1636,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:54.766Z"
+        "checkedAt": "2026-12-04T01:04:37.182Z"
       }
     },
     {
@@ -1765,7 +1765,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T21:59:56.184Z"
+        "checkedAt": "2026-12-04T01:04:38.147Z"
       }
     },
     {
@@ -2355,7 +2355,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T22:00:01.862Z"
+        "checkedAt": "2026-12-04T01:04:42.633Z"
       }
     },
     {
@@ -2477,7 +2477,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T22:00:03.487Z"
+        "checkedAt": "2026-12-04T01:04:43.460Z"
       }
     },
     {
@@ -2626,7 +2626,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-02T22:00:05.085Z"
+        "checkedAt": "2026-12-04T01:04:44.749Z"
       }
     }
   ]
