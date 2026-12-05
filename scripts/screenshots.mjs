@@ -15,14 +15,15 @@ const pages = [
   ['dashboard', '#/'], ['projects', '#/projects'], ['project', '#/project/2daymovie'], ['activity', '#/activity'],
   ['sites', '#/sites'], ['viewer', '#/view/arnold-portfolio'], ['data', '#/data'],
 ];
-const sizes = [['phone-360', 360, 780, true], ['phone-390', 390, 844, true], ['desktop', 1440, 900, false]];
+const sizes = [['phone-360', 360, 780, true], ['phone-390', 390, 844, true], ['phone-412', 412, 915, true], ['desktop-1280', 1280, 800, false]];
 const problems = [];
 const browser = await chromium.launch();
 try {
   for (const [label, width, height, mobile] of sizes) {
-    const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: mobile ? 2 : 1, isMobile: mobile, hasTouch: mobile });
+    const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: mobile ? 2 : 1, isMobile: mobile, hasTouch: mobile, reducedMotion: 'reduce' });
     const page = await ctx.newPage();
     page.on('pageerror', (e) => problems.push(`${label}: page error ${e.message}`));
+    page.on('console', (m) => { if (/Refused to|Content Security Policy/i.test(m.text())) problems.push(`${label}: CSP ${m.text().slice(0, 140)}`); });
     for (const [name, hash] of pages) {
       await page.goto(base + hash, { waitUntil: 'networkidle' }).catch(() => {});
       await page.waitForTimeout(name === 'viewer' ? 4000 : 800);
@@ -31,7 +32,7 @@ try {
       const small = await page.evaluate(() => [...document.querySelectorAll('a.btn, button, .nav a, select, input')]
         .filter((e) => e.offsetParent !== null).filter((e) => { const r = e.getBoundingClientRect(); return r.height < 44 || r.width < 44; }).length);
       if (small) problems.push(`${label} ${name}: ${small} tap targets under 44px`);
-      if (label !== 'phone-390' || name === 'dashboard') {
+      {
         await page.screenshot({ path: `${out}/${label}-${name}.png`, fullPage: name !== 'viewer' });
       }
     }

@@ -1,12 +1,12 @@
-// RAGI browser app: static, no accounts, public GitHub data only, never shows money.
+// RAGI browser app: static, no accounts, public GitHub data only.
 import {
-  COLUMNS, MONEY_HUB_URL, board, displayAuthor, ciState, escapeHtml as h, kpis, pickNewest, safeUrl, siteState, timeAgo,
-  DETAIL_KEY, CACHE_KEY, LIMIT_KEY, OWNER,
+  COLUMNS, board, commitsByDay, displayAuthor, ciState, escapeHtml as h, kpis, languageShare, pickNewest, safeUrl, siteState, timeAgo,
+  DETAIL_KEY, CACHE_KEY, OWNER,
 } from './core.js';
 import { createGitHub } from './github.js';
 
 const gh = createGitHub();
-const COL_LIMIT = 5;
+const COL_LIMIT = 3;
 const state = { expanded: new Set(), data: null, from: 'none', config: { hiddenRepos: [] }, banner: null, busy: false, snapshotAt: null };
 const $view = document.getElementById('view');
 const $banner = document.getElementById('banner');
@@ -25,6 +25,24 @@ function withDetail(repo) {
   const newer = !repo.commits?.length || (d.commits?.[0]?.date && Date.parse(d.commits[0].date) >= Date.parse(repo.commits?.[0]?.date || 0));
   return { ...repo, commits: newer && d.commits?.length ? d.commits : repo.commits, ci: d.ci !== undefined && newer ? d.ci : repo.ci };
 }
+
+/* ---------- icons (soft 3D clay tiles) ---------- */
+const ICONS = {
+  repo: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  pr: '<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V10a3 3 0 0 0-3-3h-4m2-2-2 2 2 2"/>',
+  issue: '<circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5M12 16h.01"/>',
+  ci: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  alert: '<path d="M12 4 2.8 19.5h18.4zM12 10v4M12 17h.01"/>',
+  globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.8 3 2.8 14 0 17M12 3.5c-2.8 3-2.8 14 0 17"/>',
+  commit: '<circle cx="12" cy="12" r="3.5"/><path d="M3 12h5.5M15.5 12H21"/>',
+  code: '<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>',
+  health: '<path d="M3 12h4l2.5-6 5 12 2.5-6h4"/>',
+  refresh: '<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/>',
+  open: '<path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>',
+  search: '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>',
+};
+const icon = (name) => `<svg aria-hidden="true" viewBox="0 0 24 24">${ICONS[name] || ''}</svg>`;
+const tile = (name, tone = 'sky') => `<span class="ico ${tone}">${icon(name)}</span>`;
 
 /* ---------- small render helpers ---------- */
 function ciBadge(ci) {
@@ -50,78 +68,127 @@ function countBadges(repo) {
 function openButtons(repo, { compact = false } = {}) {
   const site = safeUrl(repo.homepage);
   const btns = [];
-  if (site) btns.push(`<a class="btn primary" href="#/view/${encodeURIComponent(repo.name)}">Open${compact ? '' : ' site'}</a>`);
+  if (site) btns.push(`<a class="btn primary" href="#/view/${encodeURIComponent(repo.name)}">${icon('open')}Open${compact ? '' : ' site'}</a>`);
   btns.push(`<a class="btn" href="#/project/${encodeURIComponent(repo.name)}">Details</a>`);
   return btns.join('');
 }
 function card(repo) {
   return `<li class="card">
-    <a class="title" href="#/project/${encodeURIComponent(repo.name)}">${h(repo.name)}</a>${repo.isNew ? '<span class="new-tag">NEW</span>' : ''}
+    <div class="card-top"><a class="title" href="#/project/${encodeURIComponent(repo.name)}">${h(repo.name)}</a>${repo.isNew ? '<span class="new-tag">NEW</span>' : ''}</div>
     <p>${h(repo.description || 'No description yet.')}</p>
     <div class="badges">${ciBadge(repo.ci)}${siteBadge(repo)}${countBadges(repo)}</div>
-    <div class="row small muted">Pushed ${h(timeAgo(repo.pushedAt))}${repo.language ? ' · ' + h(repo.language) : ''}</div>
+    <div class="small muted meta-line">Pushed ${h(timeAgo(repo.pushedAt))}${repo.language ? ' · ' + h(repo.language) : ''}</div>
     <div class="row">${openButtons(repo, { compact: true })}</div>
   </li>`;
 }
 function head(title, lede, extra = '') {
-  return `<div class="head"><div><h1>${h(title)}</h1>${lede ? `<p class="lede">${lede}</p>` : ''}</div><div class="row">${extra}</div></div>`;
+  return `<div class="head"><div class="head-text"><h1>${h(title)}</h1>${lede ? `<p class="lede">${lede}</p>` : ''}</div>${extra ? `<div class="row">${extra}</div>` : ''}</div>`;
 }
-const refreshBtn = () => `<button class="btn" type="button" data-action="refresh"${state.busy ? ' disabled' : ''}>${state.busy ? 'Refreshing…' : 'Refresh'}</button>`;
+const refreshBtn = () => `<button class="btn" type="button" data-action="refresh"${state.busy ? ' disabled' : ''}>${icon('refresh')}${state.busy ? 'Refreshing…' : 'Refresh'}</button>`;
 function updatedLine() {
   if (!state.data) return '';
   const src = { live: 'live from GitHub', snapshot: 'from the published snapshot', cache: 'from this browser’s cache' }[state.from] || '';
   return `${repos().length} public repos · updated ${h(timeAgo(state.data.generatedAt))} ${src}`;
+}
+function commitRow(c, { showRepo = true, showAuthor = false } = {}) {
+  return `<li><span class="dot" aria-hidden="true"></span><div class="main"><a href="${h(c.url || '#')}" target="_blank" rel="noopener noreferrer">${h(c.message)}</a>
+    <div class="meta">${showRepo ? `<a href="#/project/${encodeURIComponent(c.repo)}">${h(c.repo)}</a> · ` : ''}<code>${h(c.sha)}</code>${showAuthor ? ` · ${h(displayAuthor(c.author))}` : ''} · ${h(timeAgo(c.date))}</div></div></li>`;
+}
+
+/* ---------- charts (plain HTML, with a text summary for screen readers) ---------- */
+function commitChart(list) {
+  const days = commitsByDay(list, 14);
+  const max = Math.max(1, ...days.map((d) => d.count));
+  const total = days.reduce((n, d) => n + d.count, 0);
+  const busiest = days.reduce((a, b) => (b.count > a.count ? b : a), days[0]);
+  const label = (d) => new Date(d.date).toLocaleDateString([], { day: 'numeric', month: 'short' });
+  const summary = total ? `${total} commits in the last 14 days, busiest ${label(busiest)} with ${busiest.count}.` : 'No commits in the last 14 days.';
+  return `<section class="panel chart-panel" aria-labelledby="ch-commits">
+    <div class="panel-head">${tile('commit')}<div><h2 id="ch-commits">Commits, last 14 days</h2><p class="small muted m0">${h(summary)}</p></div></div>
+    <div class="bars" role="img" aria-label="${h(summary)}">
+      ${days.map((d, i) => `<div class="bar-col"><span class="bar-val">${d.count || ''}</span><span class="bar" data-v="${(d.count / max).toFixed(3)}"></span><span class="bar-day">${i % 2 === (days.length - 1) % 2 ? h(new Date(d.date).getDate()) : ''}</span></div>`).join('')}
+    </div>
+    <p class="small muted m0 note">From the latest commits RAGI has loaded for each project.</p>
+  </section>`;
+}
+function healthChart(cols) {
+  const total = COLUMNS.reduce((n, c) => n + cols[c.id].length, 0) || 1;
+  const summary = COLUMNS.map((c) => `${cols[c.id].length} ${c.title.toLowerCase()}`).join(', ');
+  return `<section class="panel chart-panel" aria-labelledby="ch-health">
+    <div class="panel-head">${tile('health')}<div><h2 id="ch-health">Project health</h2><p class="small muted m0">Where every active repo sits right now.</p></div></div>
+    <div class="stack" role="img" aria-label="${h(summary)}">${COLUMNS.map((c) => cols[c.id].length ? `<span class="seg ${c.id}" data-flex="${cols[c.id].length}"></span>` : '').join('')}</div>
+    <ul class="legend">${COLUMNS.map((c) => `<li><span class="swatch ${c.id}" aria-hidden="true"></span><span>${h(c.title)}</span><strong>${cols[c.id].length}</strong><span class="muted small">${Math.round((cols[c.id].length / total) * 100)}%</span></li>`).join('')}</ul>
+  </section>`;
+}
+function languageChart(list) {
+  const langs = languageShare(list, 5);
+  return `<section class="panel chart-panel" aria-labelledby="ch-lang">
+    <div class="panel-head">${tile('code')}<div><h2 id="ch-lang">Languages</h2><p class="small muted m0">Main language of each active repo.</p></div></div>
+    <ul class="hbars">${langs.map((l) => `<li><span class="hb-name">${h(l.name)}</span><span class="hb-track" aria-hidden="true"><span class="hb-fill" data-v="${(l.pct / 100).toFixed(3)}"></span></span><span class="hb-num">${l.count} <span class="muted">· ${l.pct}%</span></span></li>`).join('') || '<li class="empty">No repos yet.</li>'}</ul>
+  </section>`;
 }
 
 /* ---------- views ---------- */
 function viewDashboard() {
   const k = kpis(repos());
   const cols = board(repos());
-  const commits = repos().map(withDetail).flatMap((r) => (r.commits || []).slice(0, 3).map((c) => ({ ...c, repo: r.name })))
-    .sort((a, b) => Date.parse(b.date || 0) - Date.parse(a.date || 0)).slice(0, 8);
+  const detailed = repos().map(withDetail);
+  const commits = detailed.flatMap((r) => (r.commits || []).slice(0, 3).map((c) => ({ ...c, repo: r.name })))
+    .sort((a, b) => Date.parse(b.date || 0) - Date.parse(a.date || 0)).slice(0, 6);
+  const kpi = (href, ic, tone, label, value, extra = '') => `<a class="kpi ${extra}" href="${href}">${tile(ic, tone)}<span class="kpi-text"><span class="value">${value}</span><span class="label">${label}</span></span></a>`;
   return `${head('Dashboard', updatedLine(), refreshBtn())}
   <section class="kpis" aria-label="Key numbers">
-    <a class="kpi" href="#/projects"><div class="label">Repos</div><div class="value">${k.repos}</div></a>
-    <a class="kpi" href="#/projects?f=prs"><div class="label">Open PRs</div><div class="value">${k.openPRs}</div></a>
-    <a class="kpi" href="#/projects?f=issues"><div class="label">Open issues</div><div class="value">${k.openIssues}</div></a>
-    <a class="kpi ${k.failingCI ? 'bad' : 'good'}" href="#/projects?f=failing"><div class="label">Failing CI</div><div class="value">${k.failingCI}</div></a>
-    <a class="kpi" href="#/sites"><div class="label">Live sites</div><div class="value">${k.liveSites}</div></a>
+    ${kpi('#/projects', 'repo', 'sky', 'Public repos', k.repos, 'wide')}
+    ${kpi('#/sites', 'globe', 'ok', 'Live sites', k.liveSites)}
+    ${kpi('#/projects?f=prs', 'pr', 'sky', 'Open PRs', k.openPRs)}
+    ${kpi('#/projects?f=issues', 'issue', 'warn', 'Open issues', k.openIssues)}
+    ${kpi('#/projects?f=failing', k.failingCI ? 'alert' : 'ci', k.failingCI ? 'bad' : 'ok', 'Failing CI', k.failingCI, k.failingCI ? 'bad' : 'good')}
   </section>
+  <div class="charts">
+    ${commitChart(detailed)}
+    <div class="chart-stack">${healthChart(cols)}${languageChart(repos())}</div>
+  </div>
+  <h2 class="section-title">Projects board</h2>
   <section class="board" aria-label="Projects board">
-    ${COLUMNS.map((c) => `<div class="col"><div class="col-head"><h2>${h(c.title)}</h2><span class="count">${cols[c.id].length}</span></div>
+    ${COLUMNS.map((c) => `<div class="col ${c.id}"><div class="col-head"><h3><span class="swatch ${c.id}" aria-hidden="true"></span>${h(c.title)}</h3><span class="count">${cols[c.id].length}</span></div>
       <p class="col-hint">${h(c.hint)}</p>
       <ul class="cards">${(state.expanded.has(c.id) ? cols[c.id] : cols[c.id].slice(0, COL_LIMIT)).map(card).join('') || '<li class="empty">Nothing here.</li>'}</ul>
       ${cols[c.id].length > COL_LIMIT ? `<button class="btn more" type="button" data-action="toggle-col" data-col="${c.id}" aria-expanded="${state.expanded.has(c.id)}">${state.expanded.has(c.id) ? 'Show fewer' : `Show all ${cols[c.id].length}`}</button>` : ''}</div>`).join('')}
   </section>
-  <section class="panel mt"  aria-label="Latest commits">
-    <h2>Latest commits</h2>
-    <ul class="list">${commits.map((c) => `<li><div class="main"><a href="${h(c.url || '#')}" target="_blank" rel="noopener noreferrer">${h(c.message)}</a>
-      <div class="meta"><a href="#/project/${encodeURIComponent(c.repo)}">${h(c.repo)}</a> · <code>${h(c.sha)}</code> · ${h(timeAgo(c.date))}</div></div></li>`).join('') || '<li class="empty">No commits loaded yet.</li>'}</ul>
-    <p class="small"><a href="#/activity">All activity</a></p>
+  <section class="panel mt" aria-labelledby="latest">
+    <div class="panel-head">${tile('commit')}<h2 id="latest">Latest commits</h2></div>
+    <ul class="list timeline">${commits.map((c) => commitRow(c)).join('') || '<li class="empty">No commits loaded yet.</li>'}</ul>
+    <div class="row mt"><a class="btn" href="#/activity">All activity</a></div>
   </section>`;
 }
 
-const FILTERS = { all: 'All repos', prs: 'With open PRs', issues: 'With open issues', failing: 'Failing CI', live: 'With a live site', archived: 'Archived' };
+const FILTERS = { all: 'All', prs: 'Open PRs', issues: 'Open issues', failing: 'Failing CI', live: 'Live site', archived: 'Archived' };
 function viewProjects(params) {
   const f = FILTERS[params.get('f')] ? params.get('f') : 'all';
-  const q = (params.get('q') || '').toLowerCase();
+  const qRaw = params.get('q') || '';
+  const q = qRaw.toLowerCase();
   let list = repos().filter((r) => (f === 'archived' ? r.archived : !r.archived));
   if (f === 'prs') list = list.filter((r) => r.openPRs > 0);
   if (f === 'issues') list = list.filter((r) => r.openIssues > 0);
   if (f === 'failing') list = list.filter((r) => ciState(r.ci) === 'failing');
   if (f === 'live') list = list.filter((r) => safeUrl(r.homepage));
   if (q) list = list.filter((r) => (r.name + ' ' + r.description + ' ' + r.language + ' ' + (r.topics || []).join(' ')).toLowerCase().includes(q));
+  const chipHref = (v) => { const p = new URLSearchParams(); if (qRaw) p.set('q', qRaw); if (v !== 'all') p.set('f', v); return '#/projects' + (p.toString() ? '?' + p : ''); };
   return `${head('Projects', updatedLine(), refreshBtn())}
   <form class="toolbar" role="search" data-form="projects">
-    <input class="input" id="q" name="q" type="search" placeholder="Search projects" value="${h(params.get('q') || '')}" aria-label="Search projects">
-    <select class="input" name="f" aria-label="Filter">${Object.entries(FILTERS).map(([v, t]) => `<option value="${v}"${v === f ? ' selected' : ''}>${t}</option>`).join('')}</select>
+    <label class="search">${icon('search')}<input class="input" id="q" name="q" type="search" placeholder="Search projects" value="${h(qRaw)}" aria-label="Search projects"></label>
+    <input type="hidden" name="f" value="${h(f)}">
   </form>
-  <div class="panel"><table class="repo-table"><thead><tr><th>Project</th><th>Status</th><th class="mobile-only-hide">Last push</th><th>Open</th></tr></thead><tbody>
-  ${list.map((r) => `<tr><td><a href="#/project/${encodeURIComponent(r.name)}"><strong>${h(r.name)}</strong></a>${r.isNew ? '<span class="new-tag">NEW</span>' : ''}<div class="small muted">${h(r.description || '')}</div></td>
-    <td><div class="badges">${ciBadge(r.ci)}${siteBadge(r)}${countBadges(r)}</div></td>
-    <td class="small muted mobile-only-hide">${h(timeAgo(r.pushedAt))}</td>
-    <td><div class="row">${openButtons(r, { compact: true })}</div></td></tr>`).join('') || '<tr><td colspan="4" class="empty">No projects match.</td></tr>'}
-  </tbody></table></div>`;
+  <nav class="chips" aria-label="Filter projects">${Object.entries(FILTERS).map(([v, t]) => `<a class="chip" href="${chipHref(v)}"${v === f ? ' aria-current="true"' : ''}>${t}</a>`).join('')}</nav>
+  <p class="small muted">${list.length} project${list.length === 1 ? '' : 's'}</p>
+  <ul class="repo-list">
+  ${list.map((r) => `<li class="repo-row">
+    <div class="repo-main"><a class="title" href="#/project/${encodeURIComponent(r.name)}">${h(r.name)}</a>${r.isNew ? '<span class="new-tag">NEW</span>' : ''}
+      <div class="small muted desc">${h(r.description || 'No description yet.')}</div>
+      <div class="small muted">Pushed ${h(timeAgo(r.pushedAt))}${r.language ? ' · ' + h(r.language) : ''}</div></div>
+    <div class="badges">${ciBadge(r.ci)}${siteBadge(r)}${countBadges(r)}</div>
+    <div class="row repo-actions">${openButtons(r, { compact: true })}</div></li>`).join('') || '<li class="panel empty">No projects match.</li>'}
+  </ul>`;
 }
 
 function itemList(items, empty) {
@@ -135,9 +202,9 @@ function viewProject(name) {
   const site = safeUrl(r.homepage);
   const ci = r.ci;
   queueDetail(base);
-  return `<div class="crumbs"><a href="#/projects">← All projects</a></div>
+  return `<div class="crumbs"><a class="btn ghost" href="#/projects">← All projects</a></div>
   ${head(r.name, h(r.description || 'No description yet.'))}
-  <div class="row">${site ? `<a class="btn primary" href="#/view/${encodeURIComponent(r.name)}">Open site in RAGI</a><a class="btn" href="${h(site)}" target="_blank" rel="noopener noreferrer">New tab ↗</a>` : ''}
+  <div class="row">${site ? `<a class="btn primary" href="#/view/${encodeURIComponent(r.name)}">${icon('open')}Open site in RAGI</a><a class="btn" href="${h(site)}" target="_blank" rel="noopener noreferrer">New tab ↗</a>` : ''}
     <a class="btn" href="${h(safeUrl(r.url) || '#')}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
   <div class="facts">
     <div class="fact"><div class="k">Build (CI)</div><div class="v">${ciBadge(ci)}</div>${ci?.url ? `<a class="small" href="${h(ci.url)}" target="_blank" rel="noopener noreferrer">${h(ci.name || 'Last run')} · ${h(timeAgo(ci.createdAt))}</a>` : ''}</div>
@@ -148,33 +215,34 @@ function viewProject(name) {
     <div class="fact"><div class="k">Language</div><div class="v">${h(r.language || '—')}</div></div>
   </div>
   <div class="grid-2">
-    <section class="panel"><h2>Latest commits</h2><ul class="list">${(r.commits || []).map((c) => `<li><div class="main"><a href="${h(c.url || '#')}" target="_blank" rel="noopener noreferrer">${h(c.message)}</a>
-      <div class="meta"><code>${h(c.sha)}</code> · ${h(displayAuthor(c.author))} · ${h(timeAgo(c.date))}</div></div></li>`).join('') || '<li class="empty">No commits loaded.</li>'}</ul></section>
-    <section class="panel"><h2>Open pull requests (${r.openPRs || 0})</h2>${itemList(r.pulls, 'No open pull requests.')}
-      <h2 class="mt">Open issues (${r.openIssues || 0})</h2>${itemList(r.issues, 'No open issues.')}</section>
+    <section class="panel"><div class="panel-head">${tile('commit')}<h2>Latest commits</h2></div><ul class="list timeline">${(r.commits || []).map((c) => commitRow({ ...c, repo: r.name }, { showRepo: false, showAuthor: true })).join('') || '<li class="empty">No commits loaded.</li>'}</ul></section>
+    <section class="panel"><div class="panel-head">${tile('pr')}<h2>Open pull requests (${r.openPRs || 0})</h2></div>${itemList(r.pulls, 'No open pull requests.')}
+      <div class="panel-head mt">${tile('issue', 'warn')}<h2>Open issues (${r.openIssues || 0})</h2></div>${itemList(r.issues, 'No open issues.')}</section>
   </div>`;
 }
 
 function viewActivity() {
-  const all = repos().map(withDetail).flatMap((r) => (r.commits || []).map((c) => ({ ...c, repo: r.name })))
+  const detailed = repos().map(withDetail);
+  const all = detailed.flatMap((r) => (r.commits || []).map((c) => ({ ...c, repo: r.name })))
     .sort((a, b) => Date.parse(b.date || 0) - Date.parse(a.date || 0)).slice(0, 60);
   const prs = repos().flatMap((r) => (r.pulls || []).map((p) => ({ ...p, repo: r.name }))).sort((a, b) => Date.parse(b.createdAt || 0) - Date.parse(a.createdAt || 0)).slice(0, 20);
   return `${head('Activity', 'Latest commits and pull requests across every public repo.', refreshBtn())}
-  <div class="grid-2">
-  <section class="panel"><h2>Commits</h2><ul class="list">${all.map((c) => `<li><div class="main"><a href="${h(c.url || '#')}" target="_blank" rel="noopener noreferrer">${h(c.message)}</a>
-    <div class="meta"><a href="#/project/${encodeURIComponent(c.repo)}">${h(c.repo)}</a> · <code>${h(c.sha)}</code> · ${h(timeAgo(c.date))}</div></div></li>`).join('') || '<li class="empty">No commits loaded yet.</li>'}</ul></section>
-  <section class="panel"><h2>Open pull requests</h2><ul class="list">${prs.map((p) => `<li><div class="main"><a href="${h(p.url || '#')}" target="_blank" rel="noopener noreferrer">${h(p.title)}</a>
-    <div class="meta"><a href="#/project/${encodeURIComponent(p.repo)}">${h(p.repo)}</a> · #${h(p.number)} · ${h(timeAgo(p.createdAt))}</div></div></li>`).join('') || '<li class="empty">No open pull requests.</li>'}</ul></section>
+  ${commitChart(detailed)}
+  <div class="grid-2 mt">
+  <section class="panel"><div class="panel-head">${tile('commit')}<h2>Commits</h2></div><ul class="list timeline">${all.map((c) => commitRow(c)).join('') || '<li class="empty">No commits loaded yet.</li>'}</ul></section>
+  <section class="panel"><div class="panel-head">${tile('pr')}<h2>Open pull requests</h2></div><ul class="list">${prs.map((p) => `<li><div class="main"><a href="${h(p.url || '#')}" target="_blank" rel="noopener noreferrer">${h(p.title)}</a>
+    <div class="meta"><a href="#/project/${encodeURIComponent(p.repo)}">${h(p.repo)}</a> · #${h(p.number)} · ${h(displayAuthor(p.author))} · ${h(timeAgo(p.createdAt))}</div></div></li>`).join('') || '<li class="empty">No open pull requests.</li>'}</ul></section>
   </div>`;
 }
 
 function viewSites() {
   const list = repos().filter((r) => !r.archived && safeUrl(r.homepage));
+  const host = (u) => { try { const x = new URL(u); return x.host + x.pathname.replace(/\/$/, ''); } catch { return u; } };
   return `${head('Live sites', 'Every project with a website or demo. Open it inside RAGI or in a new tab.', refreshBtn())}
-  <div class="sites">${list.map((r) => `<article class="card"><a class="title" href="#/project/${encodeURIComponent(r.name)}">${h(r.name)}</a>
-    <div class="site-url">${h(safeUrl(r.homepage))}</div>
+  <div class="sites">${list.map((r) => `<article class="card site-card"><div class="card-top">${tile('globe', siteState(r) === 'down' ? 'bad' : 'ok')}<div class="min0"><a class="title" href="#/project/${encodeURIComponent(r.name)}">${h(r.name)}</a>
+    <div class="site-url">${h(host(safeUrl(r.homepage)))}</div></div></div>
     <div class="badges">${siteBadge(r)}${r.site?.frameable === false ? '<span class="badge plain">Opens in new tab</span>' : ''}</div>
-    <div class="row">${r.site?.frameable === false ? '' : `<a class="btn primary" href="#/view/${encodeURIComponent(r.name)}">Open in RAGI</a>`}
+    <div class="row">${r.site?.frameable === false ? '' : `<a class="btn primary" href="#/view/${encodeURIComponent(r.name)}">${icon('open')}Open in RAGI</a>`}
     <a class="btn" href="${h(safeUrl(r.homepage))}" target="_blank" rel="noopener noreferrer">New tab ↗</a></div></article>`).join('') || '<p class="empty">No live sites listed.</p>'}</div>`;
 }
 
@@ -184,7 +252,7 @@ function viewViewer(name) {
   if (!url) return `${head('Nothing to open', 'This project has no website link.')}<a class="btn" href="#/sites">Live sites</a>`;
   const bar = `<div class="viewer-bar"><a class="btn" href="#/project/${encodeURIComponent(r.name)}">← ${h(r.name)}</a>
     <span class="where">${h(url)}</span>
-    <button class="btn" type="button" data-action="reload-frame">Reload</button>
+    <button class="btn" type="button" data-action="reload-frame">${icon('refresh')}Reload</button>
     <a class="btn primary" href="${h(url)}" target="_blank" rel="noopener noreferrer">New tab ↗</a></div>`;
   if (r.site?.frameable === false) {
     return `<div class="viewer">${bar}<div class="fallback"><h2>This site can’t be shown inside RAGI</h2>
@@ -211,8 +279,7 @@ function viewData() {
     </ul>
     <div class="row mt"><button class="btn" type="button" data-action="clear-cache">Clear this browser’s cache</button></div></section>
     <section class="panel"><h2>Account owner</h2><p class="muted">GitHub user <a href="https://github.com/${OWNER}" target="_blank" rel="noopener noreferrer">${OWNER}</a>. Only public repositories are listed. New public repos appear automatically.</p>
-      <h2>Money</h2><p class="muted">RAGI never shows money. That lives in Our Money Hub.</p>
-      <a class="btn" href="${MONEY_HUB_URL}" target="_blank" rel="noopener noreferrer">Open Our Money Hub ↗</a></section>
+      <h2 class="mt">About</h2><p class="muted">RAGI is built by Arnold Rurangwa / Arnova Group.</p></section>
   </div>`;
 }
 
@@ -239,6 +306,9 @@ function render() {
     data: () => viewData(),
   }[route] || (() => viewDashboard());
   $view.innerHTML = html();
+  // Chart sizes go through the CSSOM so the strict CSP (no inline style attributes) still allows them.
+  $view.querySelectorAll('[data-v]').forEach((el) => el.style.setProperty('--v', el.dataset.v));
+  $view.querySelectorAll('[data-flex]').forEach((el) => { el.style.flexGrow = el.dataset.flex; });
   document.title = `RAGI · ${route === 'project' || route === 'view' ? parts[1] : nav[0].toUpperCase() + nav.slice(1)}`;
   $status.textContent = state.data ? `Updated ${timeAgo(state.data.generatedAt)}` : 'Loading…';
 }

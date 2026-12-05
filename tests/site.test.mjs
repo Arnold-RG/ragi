@@ -65,3 +65,18 @@ test('the app passes every author through displayAuthor', async () => {
   assert.ok(!/h\((i|c|p)\.author\)/.test(t), 'raw author rendered');
   assert.ok(/displayAuthor\(i\.author\)/.test(t) && /displayAuthor\(c\.author\)/.test(t));
 });
+
+test('no inline style attributes or inline scripts, so the strict CSP holds', async () => {
+  for (const f of ['index.html', 'js/app.js']) {
+    const t = await readFile(join(root, f), 'utf8');
+    assert.ok(!/\sstyle="/.test(t), `${f} has an inline style attribute`);
+    assert.ok(!/<script(?![^>]*\bsrc=)[^>]*>/.test(t), `${f} has an inline script`);
+  }
+});
+
+test('the old login-based RAGI and Money Hub server addresses are not linked', async () => {
+  for (const f of await files()) {
+    const t = await readFile(f, 'utf8');
+    assert.ok(!/arnova-(ragi|omh)\.onrender\.com/.test(t), `${f} links an old server address`);
+  }
+});

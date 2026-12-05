@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.1.0 — 2026-12-05
+Sky ops clay redesign: the same live dashboard, with a softer, clearer look.
+- Dark navy claymorphism: puffy rounded cards, chunky pill buttons and filter chips with a pressed state, and 3D icon tiles.
+- Simpler dashboard: big KPI tiles, a 14-day commits chart, a project-health bar and a languages chart, then the board and latest commits.
+- Projects page uses search plus filter chips and one clay row per project; Live sites shows the full site address.
+- Floating clay tab bar on phones, clay sidebar on desktop. Checked at 360, 390, 412 and 1280 px.
+- Charts are sized through the CSSOM, so the strict Content-Security-Policy still applies; the local preview server now sends the same policy.
+- Removed the links to the old login-based Money Hub server; RAGI shows project data only.
+
 ## 3.0.0 — 2026-12-02
 RAGI is now a static, always-live dashboard of every public Arnold-RG project.
 - Opens straight to the dashboard; accounts, sessions and the API server are gone.
