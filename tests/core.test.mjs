@@ -127,3 +127,25 @@ test('bot authors show as "automation"', async () => {
   const [r] = applySearch([repo({ name: 'x' })], items, 'pr');
   assert.equal(r.pulls[0].author, 'automation');
 });
+
+test('commitsByDay counts loaded commits into the last 14 days, oldest first', async () => {
+  const { commitsByDay } = await import('../site/js/core.js');
+  const now = Date.parse('2026-12-05T18:00:00');
+  const repos = [
+    { name: 'a', commits: [{ sha: '1', date: '2026-12-05T09:00:00' }, { sha: '2', date: '2026-12-05T10:00:00' }, { sha: '3', date: '2026-11-01T10:00:00' }] },
+    { name: 'b', commits: [{ sha: '1', date: '2026-11-22T12:00:00' }, { sha: 'x', date: 'not a date' }] },
+  ];
+  const days = commitsByDay(repos, 14, now);
+  assert.equal(days.length, 14);
+  assert.equal(days[13].count, 2);
+  assert.equal(days[0].count, 1);
+  assert.equal(days.reduce((n, d) => n + d.count, 0), 3);
+});
+
+test('languageShare ranks languages and folds the rest into More', async () => {
+  const { languageShare } = await import('../site/js/core.js');
+  const repos = [{ language: 'Python' }, { language: 'Python' }, { language: 'HTML' }, { language: '' }, { language: 'Go', archived: true }];
+  const out = languageShare(repos, 2);
+  assert.deepEqual(out.map((l) => l.name), ['Python', 'HTML', 'More']);
+  assert.equal(out[0].pct, 50);
+});

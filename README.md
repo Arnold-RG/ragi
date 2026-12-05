@@ -2,7 +2,10 @@
 
 A live dashboard of every public GitHub project by [Arnold-RG](https://github.com/Arnold-RG): latest commits, open pull requests and issues, the last CI run, Pages and deploy status, and each project's live site. It opens straight to the dashboard. There are no accounts.
 
-RAGI never shows money. That lives in [Our Money Hub](https://arnova-omh.onrender.com).
+RAGI shows project data only, never money.
+
+## Design
+Sky ops clay: dark navy claymorphism with a sky-blue accent. Soft, raised cards and pill buttons that press in when tapped, 3D icon tiles, big KPI numbers and three simple charts (commits over the last 14 days, project health, languages). A sidebar on desktop and a floating tab bar on phones. Text meets WCAG AA contrast, and motion is off for visitors who ask for reduced motion.
 
 ## How it works
 - `site/` is the whole app: plain HTML, CSS and JavaScript modules. No server and no database.
@@ -15,6 +18,7 @@ RAGI never shows money. That lives in [Our Money Hub](https://arnova-omh.onrende
 node scripts/serve.mjs        # http://127.0.0.1:4173/
 node --test tests/*.test.mjs  # tests
 node scripts/check-site.mjs   # build check used by Render
+node scripts/screenshots.mjs shots   # screenshots at 360, 390, 412 and 1280 px, with overflow, tap-target and CSP checks
 GITHUB_TOKEN=... node scripts/collect-projects.mjs   # optional: refresh the snapshot
 ```
 

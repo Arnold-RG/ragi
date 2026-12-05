@@ -2,7 +2,6 @@
 // No DOM access and no network access here.
 
 export const OWNER = 'Arnold-RG';
-export const MONEY_HUB_URL = 'https://arnova-omh.onrender.com';
 export const CACHE_KEY = 'ragi:data:v1';
 export const DETAIL_KEY = 'ragi:detail:v1:';
 export const LIMIT_KEY = 'ragi:ratelimit:v1';
@@ -220,4 +219,38 @@ export function frameableFromHeaders(xfo, csp) {
     }
   }
   return true;
+}
+
+/** Commits per day for the last `days` days (oldest first), from the commits RAGI has loaded. */
+export function commitsByDay(repos, days = 14, now = Date.now()) {
+  const end = new Date(now); end.setHours(0, 0, 0, 0);
+  const start = end.getTime() - (days - 1) * DAY_MS;
+  const out = Array.from({ length: days }, (_, i) => ({ day: new Date(start + i * DAY_MS).toISOString().slice(0, 10), date: start + i * DAY_MS, count: 0 }));
+  const seen = new Set();
+  for (const r of repos || []) {
+    for (const c of r.commits || []) {
+      const t = Date.parse(c.date || '');
+      if (Number.isNaN(t) || t > now) continue;
+      const key = (r.name || '') + ':' + (c.sha || c.url || t);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const d = new Date(t); d.setHours(0, 0, 0, 0);
+      const i = Math.round((d.getTime() - start) / DAY_MS);
+      if (i >= 0 && i < days) out[i].count += 1;
+    }
+  }
+  return out;
+}
+
+/** Most used languages across non-archived repos: [{ name, count, pct }], biggest first. */
+export function languageShare(repos, top = 5) {
+  const list = (repos || []).filter((r) => !r.archived);
+  const counts = new Map();
+  for (const r of list) { const l = r.language || 'Other'; counts.set(l, (counts.get(l) || 0) + 1); }
+  const total = list.length || 1;
+  const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const head = sorted.slice(0, top);
+  const rest = sorted.slice(top).reduce((n, [, c]) => n + c, 0);
+  if (rest) head.push(['More', rest]);
+  return head.map(([name, count]) => ({ name, count, pct: Math.round((count / total) * 100) }));
 }
