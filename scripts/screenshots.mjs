@@ -12,7 +12,7 @@ const server = spawn(process.execPath, [new URL('./serve.mjs', import.meta.url).
 await new Promise((r) => setTimeout(r, 600));
 const base = `http://127.0.0.1:${port}/`;
 const pages = [
-  ['dashboard', '#/'], ['projects', '#/projects'], ['project', '#/project/2daymovie'], ['activity', '#/activity'],
+  ['dashboard', '#/'], ['projects', '#/projects'], ['project', '#/project/2daymovie'], ['activity', '#/activity'], ['jobs', '#/jobs'],
   ['sites', '#/sites'], ['viewer', '#/view/arnold-portfolio'], ['data', '#/data'],
 ];
 const sizes = [['phone-360', 360, 780, true], ['phone-390', 390, 844, true], ['phone-412', 412, 915, true], ['desktop-1280', 1280, 800, false]];

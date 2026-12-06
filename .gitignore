@@ -22,3 +22,9 @@ test-results/
 playwright-report/
 *.log
 .DS_Store
+
+# Job-hunt data is private: never commit it (RAGI is a public repo)
+site/data/jobs.private.json
+site/data/jobs*.json
+jobs-private/
+*.jobs.json

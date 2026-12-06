@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.2.0 — unreleased
+Jobs: a private job-hunt analysis page, with no data in the public repository.
+- New Jobs page: KPI row, status funnel, applications per week, an interview and feedback timeline, and a searchable, filterable table.
+- Data is imported on the owner's device from a private export file and stays in that browser; the public site ships empty.
+- `scripts/export-jobs.mjs` builds the export from the application tracker and refuses to write inside the repo. Tests and the build check fail if job data ever lands in the repo or the publish folder.
+- Navigation: Home, Projects, Jobs, Activity, Sites, Data.
+
 ## 3.1.0 — 2026-12-05
 Sky ops clay redesign: the same live dashboard, with a softer, clearer look.
 - Dark navy claymorphism: puffy rounded cards, chunky pill buttons and filter chips with a pressed state, and 3D icon tiles.

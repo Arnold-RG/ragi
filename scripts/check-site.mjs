@@ -6,7 +6,7 @@ import { join } from 'node:path';
 
 const root = new URL('../site/', import.meta.url).pathname;
 const problems = [];
-const need = ['index.html', 'styles.css', 'icon.svg', 'js/app.js', 'js/core.js', 'js/github.js', 'data/projects.json', 'data/config.json'];
+const need = ['index.html', 'styles.css', 'icon.svg', 'js/app.js', 'js/core.js', 'js/github.js', 'js/jobs-core.js', 'js/jobs-view.js', 'data/projects.json', 'data/config.json'];
 for (const f of need) { try { await stat(join(root, f)); } catch { problems.push(`missing site/${f}`); } }
 
 async function walk(dir) {
@@ -26,6 +26,8 @@ for (const f of await walk(root)) {
   const text = await readFile(f, 'utf8').catch(() => '');
   for (const re of SECRET) if (re.test(text)) problems.push(`${f.replace(root, 'site/')}: matches ${re}`);
 }
+// Job-hunt data is private and must never be part of the public publish folder.
+for (const f of await walk(join(root, 'data'))) if (/jobs/i.test(f.split('/').pop())) problems.push(`private job data in the publish folder: ${f.replace(root, 'site/')}`);
 const data = JSON.parse(await readFile(join(root, 'data/projects.json'), 'utf8'));
 if (!Array.isArray(data.repos) || !data.repos.length) problems.push('snapshot has no repos');
 for (const r of data.repos || []) {

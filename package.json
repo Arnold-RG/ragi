@@ -1,6 +1,6 @@
 {
   "name": "ragi",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "private": true,
   "type": "module",
   "description": "RAGI: a static, always-live dashboard of Arnold-RG's public GitHub projects.",
