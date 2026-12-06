@@ -1,6 +1,6 @@
 // Turns a job-application tracker (CSV) plus an optional private overlay into the RAGI jobs file.
 // Nothing here talks to the network, and nothing here is ever committed with real data:
-// the input and the output live outside the repository. See docs/JOBS-PRIVACY.md.
+// the input and the output live outside the repository.
 
 /** Minimal RFC 4180 CSV parser (quotes, doubled quotes, newlines inside quotes). */
 export function parseCsv(text) {

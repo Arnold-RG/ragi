@@ -6,7 +6,7 @@ import {
 import { createGitHub } from './github.js';
 import { JOBS_KEY, demoJobs, validateJobs } from './jobs-core.js';
 import { viewJobs } from './jobs-view.js';
-import { REASON_TEXT, apiBase, cachedLive, fetchLive, forget, getKey, setKey } from './jobs-api.js';
+import { REASON_TEXT, apiBase, cachedLive, fetchLive } from './jobs-api.js';
 
 const gh = createGitHub();
 const COL_LIMIT = 3;
@@ -318,14 +318,7 @@ function render() {
     view: () => viewViewer(parts[1] || ''),
     data: () => viewData(),
   }[route] || (() => viewDashboard());
-  // Keep a half-typed access key (and its focus) when a background refresh redraws the page.
-  const keyEl = document.getElementById('jobs-key');
-  const typed = keyEl && !keyEl.disabled ? keyEl.value : '';
-  const keyFocused = keyEl && document.activeElement === keyEl;
   $view.innerHTML = html();
-  const keyNew = document.getElementById('jobs-key');
-  if (keyNew && typed) keyNew.value = typed;
-  if (keyNew && keyFocused) keyNew.focus();
   // Chart sizes go through the CSSOM so the strict CSP (no inline style attributes) still allows them.
   $view.querySelectorAll('[data-v]').forEach((el) => el.style.setProperty('--v', el.dataset.v));
   $view.querySelectorAll('[data-n]').forEach((el) => el.style.setProperty('--n', el.dataset.n));
@@ -382,7 +375,6 @@ document.addEventListener('click', (ev) => {
   if (a === 'toggle-col') { const id = t.dataset.col; if (state.expanded.has(id)) state.expanded.delete(id); else state.expanded.add(id); render(); document.querySelector(`[data-col="${id}"]`)?.focus(); }
   if (a === 'jobs-demo') { state.jobs = demoJobs(); state.jobsFrom = 'demo'; render(); }
   if (a === 'jobs-refresh') loadJobsLive(true);
-  if (a === 'jobs-forget') { forget(); state.live.message = 'This device is disconnected. The key was removed.'; state.jobs = null; state.jobsFrom = 'none'; loadJobsFromDevice(); render(); }
   if (a === 'jobs-clear') { try { localStorage.removeItem(JOBS_KEY); } catch { /* ignore */ } state.jobs = null; state.jobsFrom = 'none'; render(); }
   if (a === 'reload-frame') { const f = document.getElementById('site-frame'); if (f) f.src = f.src; }
   if (a === 'clear-cache') {
@@ -441,35 +433,24 @@ document.addEventListener('change', (ev) => {
   reader.onerror = () => jobsMessage('Could not read that file.');
   reader.readAsText(file);
 });
-document.addEventListener('submit', (ev) => {
-  if (ev.target.matches('form[data-form]')) ev.preventDefault();
-  if (ev.target.matches('form[data-jobs-key]')) {
-    ev.preventDefault();
-    const input = ev.target.querySelector('input[name="key"]');
-    const value = input?.value || '';
-    if (input) input.value = '';
-    if (!setKey(value)) { state.live.message = 'That does not look like your access key (it is at least 32 characters, no spaces).'; render(); return; }
-    loadJobsLive(true);
-  }
-});
-/* ---------- live job data from the owner's private service (only with the access key on this device) ---------- */
+document.addEventListener('submit', (ev) => { if (ev.target.matches('form[data-form]')) ev.preventDefault(); });
+/* ---------- live list from the RAGI data service ---------- */
 let liveTimer = null;
 async function loadJobsLive(manual = false) {
   const base = apiBase(state.config);
-  if (!base || !getKey() || state.live.busy) return;
+  if (!base || state.live.busy) return;
   state.live.busy = true; if (manual) state.live.message = ''; render();
-  const out = await fetchLive(base, getKey());
+  const out = await fetchLive(base);
   state.live.busy = false;
   if (out.ok) {
-    state.jobs = out.data; state.jobsFrom = 'live'; state.live.checkedAt = new Date().toISOString(); state.live.message = manual ? `Loaded ${out.data.applications.length} applications.` : '';
+    state.jobs = out.data; state.jobsFrom = 'live'; state.live.checkedAt = new Date().toISOString(); state.live.message = '';
   } else {
-    if (out.reason === 'key') { forget(); if (state.jobsFrom.startsWith('live')) { state.jobs = null; state.jobsFrom = 'none'; loadJobsFromDevice(); } }
     state.live.message = REASON_TEXT[out.reason] || REASON_TEXT.offline;
   }
   render();
 }
 function loadJobsFromLiveCache() {
-  const c = getKey() ? cachedLive() : null;
+  const c = cachedLive();
   if (c && (!state.jobs || Date.parse(c.data.generatedAt || 0) >= Date.parse(state.jobs.generatedAt || 0))) { state.jobs = c.data; state.jobsFrom = 'live-cache'; state.live.checkedAt = c.at; }
 }
 function startLivePolling() {

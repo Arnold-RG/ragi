@@ -4,7 +4,6 @@ import assert from 'node:assert/strict';
 const mem = new Map();
 globalThis.localStorage = { getItem: (k) => (mem.has(k) ? mem.get(k) : null), setItem: (k, v) => mem.set(k, String(v)), removeItem: (k) => mem.delete(k) };
 const api = await import('../site/js/jobs-api.js');
-const KEY = 'k'.repeat(40);
 beforeEach(() => mem.clear());
 
 const fake = (status, body) => { const calls = []; const f = async (url, init) => { calls.push({ url, init }); return { status, ok: status >= 200 && status < 300, json: async () => body }; }; f.calls = calls; return f; };
@@ -19,35 +18,22 @@ test('apiBase accepts only https or a local preview address', () => {
   assert.equal(api.apiBase({}), '');
 });
 
-test('without a key nothing is fetched', async () => {
+test('fetchLive calls the public read endpoint with no credential headers and caches the result', async () => {
   const f = fake(200, sample);
-  const out = await api.fetchLive('https://jobs.example.test', api.getKey(), { fetchImpl: f });
-  assert.equal(out.ok, false);
-  assert.equal(f.calls.length, 0);
-});
-
-test('short keys are refused; a good key is kept on the device and sent only as a header', async () => {
-  assert.equal(api.setKey('short'), false);
-  assert.equal(api.setKey(KEY), true);
-  const f = fake(200, sample);
-  const out = await api.fetchLive('https://jobs.example.test', api.getKey(), { fetchImpl: f });
+  const out = await api.fetchLive('https://jobs.example.test', { fetchImpl: f });
   assert.equal(out.ok, true);
   assert.equal(out.data.applications.length, 1);
   assert.equal(f.calls[0].url, 'https://jobs.example.test/v1/jobs');
-  assert.equal(f.calls[0].init.headers['X-RAGI-Key'], KEY);
   assert.equal(f.calls[0].init.credentials, 'omit');
-  assert.ok(!f.calls[0].url.includes(KEY));
+  assert.ok(!f.calls[0].init.headers || !Object.keys(f.calls[0].init.headers).some((k) => /key|auth/i.test(k)));
   assert.equal(api.cachedLive().data.applications[0].company, 'Example Company A');
 });
 
-test('a refused key and a rate limit are reported; forget() removes key and copy', async () => {
-  api.setKey(KEY);
-  assert.equal((await api.fetchLive('https://jobs.example.test', KEY, { fetchImpl: fake(401, {}) })).reason, 'key');
-  assert.equal((await api.fetchLive('https://jobs.example.test', KEY, { fetchImpl: fake(429, {}) })).reason, 'busy');
-  assert.equal((await api.fetchLive('https://jobs.example.test', KEY, { fetchImpl: async () => { throw new Error('down'); } })).reason, 'offline');
-  assert.equal((await api.fetchLive('https://jobs.example.test', KEY, { fetchImpl: fake(200, { ...sample, demo: true }) })).reason, 'bad');
-  await api.fetchLive('https://jobs.example.test', KEY, { fetchImpl: fake(200, sample) });
-  api.forget();
-  assert.equal(api.getKey(), '');
-  assert.equal(api.cachedLive(), null);
+test('busy, offline and unexpected payloads are reported; a missing address is not fetched', async () => {
+  assert.equal((await api.fetchLive('https://jobs.example.test', { fetchImpl: fake(429, {}) })).reason, 'busy');
+  assert.equal((await api.fetchLive('https://jobs.example.test', { fetchImpl: async () => { throw new Error('down'); } })).reason, 'offline');
+  assert.equal((await api.fetchLive('https://jobs.example.test', { fetchImpl: fake(200, { ...sample, demo: true }) })).reason, 'bad');
+  const f = fake(200, sample);
+  assert.equal((await api.fetchLive('', { fetchImpl: f })).ok, false);
+  assert.equal(f.calls.length, 0);
 });

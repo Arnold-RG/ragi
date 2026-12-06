@@ -1,4 +1,4 @@
-// Jobs page (private: live from the owner's service with a key, or an import kept on this device). Receives UI helpers from app.js so the look stays in one place.
+// Jobs page. Receives UI helpers from app.js so the look stays in one place. Receives UI helpers from app.js so the look stays in one place.
 import { escapeHtml as h } from './core.js';
 import { JOB_FILTERS, STATUS, ageDays, byWeek, filterEvents, filterJobs, jobStats, shortDay } from './jobs-core.js';
 
@@ -7,19 +7,6 @@ const TL_LIMIT = 8;
 const TYPE_LABEL = { rejected: 'Rejected', in_review: 'In review', assessment: 'Test sent', interview: 'Interview', offer: 'Offer', closed: 'Closed', update: 'Update' };
 const BADGE = { applied: '', in_review: 'sky', assessment: 'ok', interview: 'ok', offer: 'ok', rejected: 'bad', closed: '', pending: 'warn' };
 const badge = (status) => `<span class="badge ${BADGE[status] || ''}">${h(STATUS[status] || status)}</span>`;
-
-export function keyForm(live) {
-  if (!live?.configured) return '';
-  return `<form class="key-form mt" data-jobs-key novalidate>
-      <label class="small" for="jobs-key">Access key for live data</label>
-      <div class="row">
-        <input id="jobs-key" name="key" class="key-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="256" aria-describedby="jobs-key-help" ${live.busy ? 'disabled' : ''}>
-        <button class="btn primary" type="submit" ${live.busy ? 'disabled' : ''}>${live.busy ? 'Connecting…' : 'Connect live data'}</button>
-      </div>
-      <p id="jobs-key-help" class="small muted m0">Use the key saved on your phone. It stays on this device and is sent only to your private jobs service.</p>
-      ${live.message ? `<p class="small m0 key-msg" role="status">${h(live.message)}</p>` : ''}
-    </form>`;
-}
 
 function ago(iso) {
   const t = Date.parse(iso || '');
@@ -32,15 +19,22 @@ function ago(iso) {
 }
 
 export function emptyState({ icon, live }) {
+  if (live?.configured) {
+    return `<section class="panel empty-state" aria-labelledby="no-jobs">
+      <div class="panel-head"><span class="ico sky">${icon('pulse')}</span><h2 id="no-jobs">${live.busy ? 'Loading the list…' : 'The list is not available just now'}</h2></div>
+      <p class="muted">${h(live.message || (live.busy ? 'Please wait a moment.' : 'The service did not answer. Try again in a minute.'))}</p>
+      <div class="row mt"><button class="btn primary" type="button" data-action="jobs-refresh" ${live.busy ? 'disabled' : ''}>${icon('pulse')}${live.busy ? 'Checking…' : 'Try again'}</button></div>
+      <p class="small muted mt m0" id="jobs-msg" role="status"></p>
+    </section>`;
+  }
   return `<section class="panel empty-state" aria-labelledby="no-jobs">
-    <div class="panel-head"><span class="ico sky">${icon('lock')}</span><h2 id="no-jobs">No job data on this device</h2></div>
-    <p class="muted">Your job-hunt list is private, so it is not part of this public website. ${live?.configured ? 'Connect your private jobs service for live data, or import an export file.' : 'Import your latest export file to see it here. It stays on this device only.'}</p>
-    ${keyForm(live)}
+    <div class="panel-head"><span class="ico sky">${icon('pulse')}</span><h2 id="no-jobs">The list is not connected</h2></div>
+    <p class="muted">Nothing to show yet. For a local preview you can import an export file or use the demo data.</p>
     <div class="row mt">
-      <label class="btn ${live?.configured ? '' : 'primary '}file-btn">${icon('upload')}Import export file<input id="jobs-file" class="sr-file" type="file" accept="application/json,.json" data-jobs-file></label>
+      <label class="btn primary file-btn">${icon('upload')}Import export file<input id="jobs-file" class="sr-file" type="file" accept="application/json,.json" data-jobs-file></label>
       <button class="btn" type="button" data-action="jobs-demo">Preview with demo data</button>
     </div>
-    <p class="small muted mt m0" id="jobs-msg" role="status">${live?.configured ? '' : h(live?.message || '')}</p>
+    <p class="small muted mt m0" id="jobs-msg" role="status">${h(live?.message || '')}</p>
   </section>`;
 }
 
@@ -127,27 +121,20 @@ function table(apps, params, { tile, icon, expanded }) {
 
 export function viewJobs(ctx) {
   const { jobs, head, params, icon, live = {} } = ctx;
-  if (!jobs) return `${head('Jobs', 'Your private job-hunt analysis.')}${emptyState(ctx)}`;
+  if (!jobs) return `${head('Jobs', 'Applications and replies.')}${emptyState(ctx)}`;
   const s = jobStats(jobs.applications);
   const isLive = live.from === 'live' || live.from === 'live-cache';
-  let sub;
-  if (isLive) {
-    const syncAge = ageDays(jobs.generatedAt);
-    sub = `${live.from === 'live' ? 'Live' : 'Last live copy'} · synced ${ago(jobs.generatedAt)}${live.checkedAt ? ` · checked ${ago(live.checkedAt)}` : ''}${syncAge != null && syncAge >= 1 ? ' · the sync looks stuck' : ''}`;
-  } else {
-    const age = ageDays(jobs.generatedAt);
-    const asOf = jobs.generatedAt ? `Data as of ${new Date(jobs.generatedAt).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}` : 'Data date unknown';
-    sub = `${asOf}${age != null && age >= 2 ? ` · ${age} days old, import a fresh export` : ''} · private on this device`;
-  }
-  const actions = isLive
-    ? `<button class="btn" type="button" data-action="jobs-refresh" ${live.busy ? 'disabled' : ''}>${icon('pulse')}${live.busy ? 'Checking…' : 'Refresh'}</button>`
-    : `<label class="btn file-btn">${icon('upload')}Import newer<input class="sr-file" type="file" accept="application/json,.json" data-jobs-file></label>`;
+  const syncAge = ageDays(jobs.generatedAt);
+  const sub = isLive
+    ? `${live.from === 'live' ? 'Live' : 'Last saved copy'} · updated ${ago(jobs.generatedAt)}${live.checkedAt ? ` · checked ${ago(live.checkedAt)}` : ''}${syncAge != null && syncAge >= 1 ? ' · the update looks stuck' : ''}`
+    : (jobs.generatedAt ? `Data as of ${new Date(jobs.generatedAt).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}` : 'Data date unknown');
+  const actions = `<button class="btn" type="button" data-action="jobs-refresh" ${live.busy ? 'disabled' : ''}>${icon('pulse')}${live.busy ? 'Checking…' : 'Refresh'}</button>`;
   const foot = isLive
-    ? `<p class="small muted mt">Live from your private jobs service; it refreshes every few minutes while this page is open. The access key stays on this device. <button class="btn ghost link-btn" type="button" data-action="jobs-forget">Disconnect this device</button></p>`
-    : `<p class="small muted mt">This list is stored only on this device. <button class="btn ghost link-btn" type="button" data-action="jobs-clear">Remove it from this device</button></p>${jobs.demo ? '' : keyForm(live)}`;
-  return `${head('Jobs', h(sub), actions)}
+    ? `<p class="small muted mt">This list refreshes every few minutes while this page is open.</p>`
+    : (jobs.demo ? '' : `<p class="small muted mt"><button class="btn ghost link-btn" type="button" data-action="jobs-clear">Remove this preview from this device</button></p>`);
+  return `${head('Jobs', h(sub), live.configured || isLive ? actions : '')}
   ${jobs.demo ? '<p class="banner info" role="note">This is demo data, not real applications.</p>' : ''}
-  <p class="small muted m0" id="jobs-msg" role="status">${!isLive && live.configured && !jobs.demo ? '' : h(live.message || '')}</p>
+  <p class="small muted m0" id="jobs-msg" role="status">${h(live.message || '')}</p>
   ${kpiRow(s, ctx)}
   <div class="charts">${funnel(s, ctx)}${weekly(jobs.applications, ctx)}</div>
   ${timeline(jobs.events, params, ctx)}
