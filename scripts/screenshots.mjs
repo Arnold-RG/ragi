@@ -13,6 +13,7 @@ await new Promise((r) => setTimeout(r, 600));
 const base = `http://127.0.0.1:${port}/`;
 const pages = [
   ['dashboard', '#/'], ['projects', '#/projects'], ['project', '#/project/2daymovie'], ['activity', '#/activity'], ['jobs', '#/jobs'],
+  ['team', '#/team'], ['team-filtered', '#/team?a=forge&s=done'], ['agent', '#/agent/sentinel'],
   ['sites', '#/sites'], ['viewer', '#/view/arnold-portfolio'], ['data', '#/data'],
 ];
 const sizes = [['phone-360', 360, 780, true], ['phone-390', 390, 844, true], ['phone-412', 412, 915, true], ['desktop-1280', 1280, 800, false]];

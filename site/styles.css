@@ -390,3 +390,56 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 
 .mt { margin-top: 18px; }
 .m0 { margin: 0; }
+
+/* ---------- Team: all work and agent reports ---------- */
+.kpis.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.w-open { --tone: #94a3b8; } .w-in_progress { --tone: #38bdf8; } .w-review { --tone: #fcd34d; }
+.w-blocked { --tone: #f87171; } .w-done { --tone: #4ade80; } .w-report { --tone: #c4b5fd; }
+.events .dot.w-open, .events .dot.w-in_progress, .events .dot.w-review, .events .dot.w-blocked, .events .dot.w-done, .events .dot.w-report { background: linear-gradient(145deg, #e2e8f0, var(--tone)); }
+.hbars a.hb-name { color: var(--text); text-decoration: none; min-height: var(--tap); display: flex; align-items: center; }
+.hbars a.hb-name:hover { color: var(--sky-2); text-decoration: underline; }
+.agents { margin-bottom: 8px; }
+.agent-card p { color: var(--text); }
+.avatar {
+  display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 15px; flex: none; font-weight: 800; letter-spacing: .02em;
+  color: var(--sky-ink); background: linear-gradient(145deg, #bae6fd, #38bdf8 60%, #0284c7);
+  box-shadow: 4px 6px 12px rgba(2, 7, 20, .45), inset 2px 3px 3px rgba(255, 255, 255, .45), inset -3px -4px 8px rgba(3, 60, 100, .35);
+}
+.avatar.big { width: 64px; height: 64px; border-radius: 20px; font-size: 1.3rem; }
+.a-forge { background: linear-gradient(145deg, #fed7aa, #fb923c 60%, #c2410c); color: #431407; }
+.a-sentinel { background: linear-gradient(145deg, #bbf7d0, #4ade80 60%, #15803d); color: #052e16; }
+.a-nova { background: linear-gradient(145deg, #ddd6fe, #a78bfa 60%, #6d28d9); color: #1e1b4b; }
+.a-mentor { background: linear-gradient(145deg, #fde68a, #fbbf24 60%, #b45309); color: #422006; }
+.agent-hero .card-top { display: flex; gap: 16px; align-items: center; }
+.text { color: var(--text); }
+.filters { gap: 12px; }
+.field { display: flex; flex-direction: column; gap: 4px; flex: 1 1 160px; min-width: 0; color: var(--muted); font-size: .8rem; font-weight: 650; }
+.select {
+  min-height: var(--tap); padding: 8px 12px; border: 0; border-radius: 14px; font: inherit; font-size: .95rem; color: var(--text);
+  background: var(--well); box-shadow: var(--pressed); min-width: 0; width: 100%;
+}
+.select:focus-visible { outline: 3px solid var(--sky-2); outline-offset: 3px; }
+.team-table td[data-label="Task"] { min-width: 16em; }
+.team-table td[data-label="Started"], .team-table td[data-label="Updated"] { white-space: nowrap; }
+.minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 4px 0 8px; }
+.mini {
+  display: flex; flex-direction: column; padding: 12px 14px; border-radius: 16px; text-decoration: none; color: var(--text); min-height: var(--tap);
+  background: var(--well); box-shadow: var(--pressed);
+}
+.mini .value { font-size: 1.6rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.mini .label { color: var(--muted); font-size: .8rem; font-weight: 650; }
+.mini.good .value { color: var(--ok); }
+@media (max-width: 1180px) { .kpis.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .kpis.four .kpi { padding: 14px 12px; gap: 10px; }
+  .kpis.four .kpi .value { font-size: 1.7rem; }
+  .minis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .field { flex: 1 1 calc(50% - 12px); }
+  .team-table td[data-label="Task"], .team-table td[data-label="Status"] { grid-column: 1 / -1; }
+  .team-table td[data-label="Task"] { order: 1; min-width: 0; }
+  .team-table td[data-label="Status"] { order: 2; padding: 2px 0 4px; }
+  .team-table td[data-label="Task"]::before, .team-table td[data-label="Status"]::before { display: none; }
+  .team-table td[data-label="Project"] { order: 3; } .team-table td[data-label="Agent"] { order: 4; }
+  .team-table td[data-label="Started"] { order: 5; } .team-table td[data-label="Updated"] { order: 6; }
+  .agent-hero .card-top { align-items: flex-start; }
+}

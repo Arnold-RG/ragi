@@ -25,7 +25,7 @@ test('no sign-in, password or session UI anywhere', async () => {
 });
 
 test('app UI shows no money amounts or currency', async () => {
-  const ui = ['index.html', 'js/app.js', 'js/core.js'];
+  const ui = ['index.html', 'js/app.js', 'js/core.js', 'js/team-view.js', 'js/team-core.js', 'js/team-api.js'];
   for (const f of ui) {
     const t = await readFile(join(root, f), 'utf8');
     assert.ok(!/(\b(RWF|PLN|USD|EUR|GBP)\b|€|£|\$\s?\d|\binvoice|\bbalance|\bincome\b|\bexpense)/i.test(t), `${f} has money wording`);
@@ -67,7 +67,7 @@ test('the app passes every author through displayAuthor', async () => {
 });
 
 test('no inline style attributes or inline scripts, so the strict CSP holds', async () => {
-  for (const f of ['index.html', 'js/app.js']) {
+  for (const f of ['index.html', 'js/app.js', 'js/team-view.js']) {
     const t = await readFile(join(root, f), 'utf8');
     assert.ok(!/\sstyle="/.test(t), `${f} has an inline style attribute`);
     assert.ok(!/<script(?![^>]*\bsrc=)[^>]*>/.test(t), `${f} has an inline script`);

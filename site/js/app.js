@@ -7,10 +7,12 @@ import { createGitHub } from './github.js';
 import { JOBS_KEY, demoJobs, validateJobs } from './jobs-core.js';
 import { viewJobs } from './jobs-view.js';
 import { REASON_TEXT, apiBase, cachedLive, fetchLive } from './jobs-api.js';
+import { cachedTeam, fetchTeam } from './team-api.js';
+import { teamTodayPanel, viewAgent, viewTeam } from './team-view.js';
 
 const gh = createGitHub();
 const COL_LIMIT = 3;
-const state = { jobs: null, jobsFrom: 'none', live: { busy: false, message: '', checkedAt: null }, expanded: new Set(), data: null, from: 'none', config: { hiddenRepos: [] }, banner: null, busy: false, snapshotAt: null };
+const state = { team: null, teamLive: { busy: false, message: '', checkedAt: null, from: 'none' }, jobs: null, jobsFrom: 'none', live: { busy: false, message: '', checkedAt: null }, expanded: new Set(), data: null, from: 'none', config: { hiddenRepos: [] }, banner: null, busy: false, snapshotAt: null };
 const $view = document.getElementById('view');
 const $banner = document.getElementById('banner');
 const $status = document.getElementById('side-status');
@@ -156,7 +158,8 @@ function viewDashboard() {
     ${kpi('#/projects?f=issues', 'issue', 'warn', 'Open issues', k.openIssues)}
     ${kpi('#/projects?f=failing', k.failingCI ? 'alert' : 'ci', k.failingCI ? 'bad' : 'ok', 'Failing CI', k.failingCI, k.failingCI ? 'bad' : 'good')}
   </section>
-  <div class="charts">
+  ${teamTodayPanel(state.team, { tile })}
+  <div class="charts${state.team ? ' mt' : ''}">
     ${commitChart(detailed)}
     <div class="chart-stack">${healthChart(cols)}${languageChart(repos())}</div>
   </div>
@@ -186,7 +189,7 @@ function viewProjects(params) {
   if (f === 'live') list = list.filter((r) => safeUrl(r.homepage));
   if (q) list = list.filter((r) => (r.name + ' ' + r.description + ' ' + r.language + ' ' + (r.topics || []).join(' ')).toLowerCase().includes(q));
   const chipHref = (v) => { const p = new URLSearchParams(); if (qRaw) p.set('q', qRaw); if (v !== 'all') p.set('f', v); return '#/projects' + (p.toString() ? '?' + p : ''); };
-  return `${head('Projects', updatedLine(), refreshBtn())}
+  return `${head('Projects', updatedLine(), `<a class="btn" href="#/sites">${icon('globe')}Live sites</a>${refreshBtn()}`)}
   <form class="toolbar" role="search" data-form="projects">
     <label class="search">${icon('search')}<input class="input" id="q" name="q" type="search" placeholder="Search projects" value="${h(qRaw)}" aria-label="Search projects"></label>
     <input type="hidden" name="f" value="${h(f)}">
@@ -302,10 +305,11 @@ function parseHash() {
   const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
   return { parts, params: new URLSearchParams(qs || '') };
 }
+const teamCtx = (params) => ({ team: state.team, head, params, icon, tile, expanded: state.expanded, live: { ...state.teamLive, configured: !!apiBase(state.config) } });
 function render() {
   const { parts, params } = parseHash();
   const route = parts[0] || 'dashboard';
-  const nav = { dashboard: 'dashboard', projects: 'projects', project: 'projects', activity: 'activity', jobs: 'jobs', sites: 'sites', view: 'sites', data: 'data' }[route] || 'dashboard';
+  const nav = { dashboard: 'dashboard', projects: 'projects', project: 'projects', activity: 'activity', jobs: 'jobs', team: 'team', agent: 'team', sites: 'projects', view: 'projects', data: 'data' }[route] || 'dashboard';
   document.querySelectorAll('#nav a').forEach((a) => { if (a.dataset.route === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   if (!state.data) { $view.innerHTML = head('Loading projects…', 'Reading the published snapshot.'); return; }
   const html = {
@@ -314,6 +318,8 @@ function render() {
     project: () => viewProject(parts[1] || ''),
     activity: () => viewActivity(),
     jobs: () => viewJobs({ jobs: state.jobs, head, params, icon, tile, expanded: state.expanded, live: { ...state.live, configured: !!apiBase(state.config), from: state.jobsFrom } }),
+    team: () => viewTeam(teamCtx(params)),
+    agent: () => viewAgent(teamCtx(params), parts[1] || ''),
     sites: () => viewSites(),
     view: () => viewViewer(parts[1] || ''),
     data: () => viewData(),
@@ -323,7 +329,8 @@ function render() {
   $view.querySelectorAll('[data-v]').forEach((el) => el.style.setProperty('--v', el.dataset.v));
   $view.querySelectorAll('[data-n]').forEach((el) => el.style.setProperty('--n', el.dataset.n));
   $view.querySelectorAll('[data-flex]').forEach((el) => { el.style.flexGrow = el.dataset.flex; });
-  document.title = `RAGI · ${route === 'project' || route === 'view' ? parts[1] : nav[0].toUpperCase() + nav.slice(1)}`;
+  const titled = { project: parts[1], view: parts[1], sites: 'Live sites', agent: state.team?.agents.find((a) => a.id === parts[1])?.name || 'Agent' }[route];
+  document.title = `RAGI · ${titled || nav[0].toUpperCase() + nav.slice(1)}`;
   $status.textContent = state.data ? `Updated ${timeAgo(state.data.generatedAt)}` : 'Loading…';
 }
 function showBanner(text, kind = '') {
@@ -375,6 +382,7 @@ document.addEventListener('click', (ev) => {
   if (a === 'toggle-col') { const id = t.dataset.col; if (state.expanded.has(id)) state.expanded.delete(id); else state.expanded.add(id); render(); document.querySelector(`[data-col="${id}"]`)?.focus(); }
   if (a === 'jobs-demo') { state.jobs = demoJobs(); state.jobsFrom = 'demo'; render(); }
   if (a === 'jobs-refresh') loadJobsLive(true);
+  if (a === 'team-refresh') loadTeamLive(true);
   if (a === 'jobs-clear') { try { localStorage.removeItem(JOBS_KEY); } catch { /* ignore */ } state.jobs = null; state.jobsFrom = 'none'; render(); }
   if (a === 'reload-frame') { const f = document.getElementById('site-frame'); if (f) f.src = f.src; }
   if (a === 'clear-cache') {
@@ -386,8 +394,16 @@ document.addEventListener('click', (ev) => {
 document.addEventListener('input', (ev) => {
   const form = ev.target.closest('form[data-form]');
   if (!form) return;
-  const base = form.dataset.form === 'jobs' ? 'jobs' : 'projects';
+  const base = ['jobs', 'team'].includes(form.dataset.form) ? form.dataset.form : 'projects';
   const fd = new FormData(form);
+  if (base === 'team') {
+    const p = new URLSearchParams();
+    for (const k of ['a', 's', 'p', 'd']) if (fd.get(k)) p.set(k, fd.get(k));
+    history.replaceState(null, '', '#/team' + (p.toString() ? '?' + p : ''));
+    render();
+    document.querySelector(`select[name="${ev.target.name}"]`)?.focus();
+    return;
+  }
   const p = new URLSearchParams(base === 'jobs' ? parseHash().params : '');
   if (fd.get('q')) p.set('q', fd.get('q')); else p.delete('q');
   if (fd.get('f') && fd.get('f') !== 'all') p.set('f', fd.get('f')); else p.delete('f');
@@ -449,13 +465,33 @@ async function loadJobsLive(manual = false) {
   }
   render();
 }
+async function loadTeamLive(manual = false) {
+  const base = apiBase(state.config);
+  if (!base || state.teamLive.busy) return;
+  state.teamLive.busy = true; if (manual) state.teamLive.message = ''; render();
+  const out = await fetchTeam(base);
+  state.teamLive.busy = false;
+  if (out.ok) { state.team = out.data; state.teamLive.from = 'live'; state.teamLive.checkedAt = new Date().toISOString(); state.teamLive.message = ''; }
+  else state.teamLive.message = (REASON_TEXT[out.reason] || REASON_TEXT.offline).replace('The list', 'The work log');
+  render();
+}
+function loadTeamFromCache() {
+  const c = cachedTeam();
+  if (c) { state.team = c.data; state.teamLive.from = 'live-cache'; state.teamLive.checkedAt = c.at; }
+}
 function loadJobsFromLiveCache() {
   const c = cachedLive();
   if (c && (!state.jobs || Date.parse(c.data.generatedAt || 0) >= Date.parse(state.jobs.generatedAt || 0))) { state.jobs = c.data; state.jobsFrom = 'live-cache'; state.live.checkedAt = c.at; }
 }
 function startLivePolling() {
   clearInterval(liveTimer);
-  liveTimer = setInterval(() => { if (document.visibilityState === 'visible' && parseHash().parts[0] === 'jobs') loadJobsLive(false); }, 5 * 60 * 1000);
+  const onTeam = () => ['team', 'agent', 'dashboard', undefined].includes(parseHash().parts[0]);
+  liveTimer = setInterval(() => {
+    if (document.visibilityState !== 'visible') return;
+    if (parseHash().parts[0] === 'jobs') loadJobsLive(false);
+    if (onTeam()) loadTeamLive(false);
+  }, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && onTeam() && Date.now() - Date.parse(state.teamLive.checkedAt || 0) > 60000) loadTeamLive(false); });
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && parseHash().parts[0] === 'jobs' && Date.now() - Date.parse(state.live.checkedAt || 0) > 60000) loadJobsLive(false); });
 }
 window.addEventListener('hashchange', () => { render(); document.getElementById('main').focus({ preventScroll: true }); window.scrollTo(0, 0); });
@@ -463,6 +499,7 @@ window.addEventListener('hashchange', () => { render(); document.getElementById(
 (async function start() {
   loadJobsFromDevice();
   loadJobsFromLiveCache();
+  loadTeamFromCache();
   render();
   const snapshot = await loadSnapshot();
   const picked = pickNewest(snapshot, gh.cached());
@@ -473,6 +510,7 @@ window.addEventListener('hashchange', () => { render(); document.getElementById(
   if (!state.jobsFrom.startsWith('live')) await loadJobsFromPreviewServer();
   render();
   loadJobsLive(false);
+  loadTeamLive(false);
   startLivePolling();
   if (!limit) refreshLive(false);
 })();
