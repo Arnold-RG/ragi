@@ -1,6 +1,7 @@
 // Postgres storage. Works with `pg` (Neon in production) and with PGlite (tests, local preview).
 import { formatResult, syncStatements } from './sync-sql.mjs';
 import { APP_COLS, DATE_COLS, EV_COLS, SCHEMA } from './schema.mjs';
+import { TEAM_SCHEMA, readTeam, syncTeam } from './team.mjs';
 export { appKey, eventKey, APP_COLS, EV_COLS, SCHEMA, SCHEMA_STATEMENTS } from './schema.mjs';
 
 const sel = (cols) => cols.map((c) => (DATE_COLS.has(c) ? `to_char(${c}, 'YYYY-MM-DD') AS ${c}` : c)).join(', ');
@@ -30,7 +31,9 @@ export function pgliteAdapter(db) {
 
 export function createStore(db) {
   return {
-    migrate: () => db.exec(SCHEMA),
+    migrate: () => db.exec(SCHEMA + TEAM_SCHEMA),
+    readTeam: () => readTeam(db),
+    syncTeam: (snap, now) => syncTeam(db, snap, now),
     async read() {
       const apps = (await db.query(`SELECT ${sel(APP_COLS)} FROM jobs_applications ORDER BY applied DESC NULLS LAST, company`)).rows;
       const events = (await db.query(`SELECT ${sel(EV_COLS)} FROM jobs_events ORDER BY date DESC, company`)).rows;

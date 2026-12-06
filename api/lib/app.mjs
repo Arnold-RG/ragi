@@ -1,6 +1,7 @@
 // HTTP handler. No framework: fewer moving parts to review.
 //   GET /health  -> { ok: true }
 //   GET /v1/jobs -> applications + events (public, read-only, CORS limited to ALLOWED_ORIGIN)
+//   GET /v1/team -> agents, work items and agent reports (same rules)
 import { createLimiter } from './ratelimit.mjs';
 
 export function createApp({ store, cfg, now = () => Date.now() }) {
@@ -32,7 +33,8 @@ export function createApp({ store, cfg, now = () => Date.now() }) {
       if (url.pathname === '/health' && req.method === 'GET') return send(res, 200, { ok: true });
       if (cfg.requireHttps && req.headers['x-forwarded-proto'] !== 'https') return send(res, 403, { error: 'HTTPS only.' });
 
-      if (url.pathname === '/v1/jobs') {
+      const reader = { '/v1/jobs': () => store.read(), '/v1/team': () => store.readTeam() }[url.pathname];
+      if (reader) {
         if (origin && origin !== cfg.allowedOrigin) return send(res, 403, { error: 'Origin not allowed.' }, { Vary: 'Origin' });
         if (req.method === 'OPTIONS') {
           return send(res, 204, null, { ...corsFor(origin), 'Access-Control-Allow-Methods': 'GET' });
@@ -40,7 +42,7 @@ export function createApp({ store, cfg, now = () => Date.now() }) {
         if (req.method !== 'GET') return send(res, 405, { error: 'Method not allowed.' }, { Allow: 'GET, OPTIONS', ...corsFor(origin) });
         const lim = readLimit.hit(ip);
         if (!lim.ok) return send(res, 429, { error: 'Too many requests.' }, { 'Retry-After': String(lim.retryAfter), ...corsFor(origin) });
-        return send(res, 200, await store.read(), corsFor(origin));
+        return send(res, 200, await reader(), corsFor(origin));
       }
       return send(res, 404, { error: 'Not found.' }, corsFor(origin));
     } catch (e) {
