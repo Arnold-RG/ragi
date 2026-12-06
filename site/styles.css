@@ -332,5 +332,61 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 @media (forced-colors: active) {
   .panel, .kpi, .col, .card, .fact, .btn, .chip, .repo-row, .sidebar { border: 1px solid CanvasText; }
 }
+/* ---------- Jobs: private on-device job-hunt analysis ---------- */
+.kpis.six { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.kpi .sub { color: var(--muted); font-size: .8rem; margin-top: 2px; }
+.kpi-top { display: flex; }
+.t-applied { --tone: #94a3b8; } .t-in_review { --tone: #38bdf8; } .t-assessment, .t-interview { --tone: #4ade80; }
+.t-offer { --tone: #fcd34d; } .t-rejected { --tone: #f87171; } .t-closed { --tone: #64748b; } .t-update { --tone: #7dd3fc; }
+.seg.t-applied, .swatch.t-applied, .seg.t-in_review, .swatch.t-in_review, .seg.t-interview, .swatch.t-interview, .seg.t-offer, .swatch.t-offer,
+.seg.t-rejected, .swatch.t-rejected, .seg.t-closed, .swatch.t-closed { background: var(--tone); }
+.legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.funnel .hb-fill { background: linear-gradient(90deg, #0ea5e9, #7dd3fc); }
+.funnel li { grid-template-columns: minmax(0, 8.5em) minmax(0, 1fr) 3.2em; }
+.bars.weeks { grid-template-columns: repeat(var(--n, 18), minmax(0, 1fr)); gap: 4px; }
+.bars.weeks .bar { max-width: 22px; }
+.bars.weeks .bar-val, .bars.weeks .bar-day { font-size: .66rem; }
+.bars.weeks .bar-day { white-space: nowrap; }
+.events .dot { background: linear-gradient(145deg, #cbd5e1, var(--tone, #94a3b8)); }
+.events .dot.t-rejected { background: linear-gradient(145deg, #fecaca, #f87171); }
+.events .dot.t-interview, .events .dot.t-assessment { background: linear-gradient(145deg, #bbf7d0, #22c55e); }
+.events .dot.t-in_review, .events .dot.t-update { background: linear-gradient(145deg, #8ddcfd, #0ea5e9); }
+.ev-text { color: var(--muted); font-size: .88rem; margin-top: 2px; }
+.empty-state { max-width: 640px; }
+.link-btn { min-height: var(--tap); padding: 6px 10px; text-decoration: underline; }
+.file-btn { position: relative; cursor: pointer; }
+.sr-file { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 0; }
+.file-btn:focus-within { outline: 3px solid var(--sky-2); outline-offset: 3px; }
+.table-panel { padding: 8px 12px; overflow-x: auto; }
+.job-table { width: 100%; border-collapse: collapse; }
+.job-table th { text-align: left; color: var(--muted); font-size: .8rem; font-weight: 700; padding: 12px 10px; white-space: nowrap; }
+.job-table td { padding: 12px 10px; border-top: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; font-size: .92rem; }
+.job-table tbody tr:hover td { background: rgba(125, 211, 252, .05); }
+.job-table td:first-child { min-width: 9em; }
+.job-table td[data-label="Applied"], .job-table td[data-label="Last update"] { white-space: nowrap; }
+@media (max-width: 1180px) { .kpis.six { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .kpis.six { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kpis.six .kpi { padding: 14px 12px; gap: 10px; }
+  .kpis.six .kpi .value { font-size: 1.7rem; }
+  .table-panel { padding: 8px; overflow: visible; }
+  .job-table, .job-table tbody { display: block; width: 100%; }
+  .job-table thead { position: absolute; left: -9999px; }
+  .job-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 14px; padding: 14px 8px; border-top: 1px solid var(--line); }
+  .job-table tr:first-child { border-top: 0; }
+  .job-table td { display: block; border: 0; padding: 0; min-width: 0; }
+  .job-table td::before { content: attr(data-label); display: block; color: var(--muted); font-size: .72rem; font-weight: 650; }
+  .job-table td[data-label="Company"], .job-table td[data-label="Role"], .job-table td[data-label="Status"] { grid-column: 1 / -1; }
+  .job-table td[data-label="Company"] { font-size: 1.05rem; order: 1; }
+  .job-table td[data-label="Role"] { color: var(--muted); order: 2; }
+  .job-table td[data-label="Status"] { order: 3; padding: 2px 0 4px; }
+  .job-table td[data-label="Company"]::before, .job-table td[data-label="Role"]::before, .job-table td[data-label="Status"]::before { display: none; }
+  .job-table td[data-label="Where"] { order: 4; } .job-table td[data-label="Board"] { order: 5; }
+  .job-table td[data-label="Applied"] { order: 6; } .job-table td[data-label="Last update"] { order: 7; }
+  .funnel li { grid-template-columns: minmax(0, 9.5em) minmax(0, 1fr) 2.6em; gap: 8px; }
+  .legend { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: .85rem; }
+}
+@media (max-width: 370px) { .nav a { font-size: .62rem; } }
+
 .mt { margin-top: 18px; }
 .m0 { margin: 0; }

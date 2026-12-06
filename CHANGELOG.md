@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.2.0 — unreleased
+Site and API updates. Details live in the web app.
+
 ## 3.1.0 — 2026-12-05
 Sky ops clay redesign: the same live dashboard, with a softer, clearer look.
 - Dark navy claymorphism: puffy rounded cards, chunky pill buttons and filter chips with a pressed state, and 3D icon tiles.

@@ -1,0 +1,21 @@
+# Blueprint for the RAGI data API. Secrets are never written here (sync: false means "ask in the dashboard").
+services:
+  - type: web
+    name: arnova-ragi-jobs-api
+    runtime: node
+    plan: free
+    region: frankfurt
+    rootDir: api
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: ALLOWED_ORIGIN
+        value: https://arnova-ragi-live.onrender.com
+      - key: DATABASE_URL
+        sync: false

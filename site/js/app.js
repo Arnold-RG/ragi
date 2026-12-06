@@ -4,10 +4,13 @@ import {
   DETAIL_KEY, CACHE_KEY, OWNER,
 } from './core.js';
 import { createGitHub } from './github.js';
+import { JOBS_KEY, demoJobs, validateJobs } from './jobs-core.js';
+import { viewJobs } from './jobs-view.js';
+import { REASON_TEXT, apiBase, cachedLive, fetchLive } from './jobs-api.js';
 
 const gh = createGitHub();
 const COL_LIMIT = 3;
-const state = { expanded: new Set(), data: null, from: 'none', config: { hiddenRepos: [] }, banner: null, busy: false, snapshotAt: null };
+const state = { jobs: null, jobsFrom: 'none', live: { busy: false, message: '', checkedAt: null }, expanded: new Set(), data: null, from: 'none', config: { hiddenRepos: [] }, banner: null, busy: false, snapshotAt: null };
 const $view = document.getElementById('view');
 const $banner = document.getElementById('banner');
 const $status = document.getElementById('side-status');
@@ -40,6 +43,15 @@ const ICONS = {
   refresh: '<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/>',
   open: '<path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>',
+  send: '<path d="M21 3 3 10.5l6.5 2.5L12 20zM9.5 13 21 3"/>',
+  eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/>',
+  chat: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 9.5h7M8.5 12.5h4"/>',
+  award: '<circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7 5-2.7 5 2.7-1.5-7"/>',
+  cross: '<path d="m6 6 12 12M18 6 6 18"/>',
+  pulse: '<path d="M3 13h4l2-6 4 12 2-6h6"/>',
+  upload: '<path d="M12 16V4m-4.5 4.5L12 4l4.5 4.5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>',
+  lock: '<rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+  funnel: '<path d="M4 5h16l-6 7.5V19l-4-2v-4.5z"/>',
 };
 const icon = (name) => `<svg aria-hidden="true" viewBox="0 0 24 24">${ICONS[name] || ''}</svg>`;
 const tile = (name, tone = 'sky') => `<span class="ico ${tone}">${icon(name)}</span>`;
@@ -293,7 +305,7 @@ function parseHash() {
 function render() {
   const { parts, params } = parseHash();
   const route = parts[0] || 'dashboard';
-  const nav = { dashboard: 'dashboard', projects: 'projects', project: 'projects', activity: 'activity', sites: 'sites', view: 'sites', data: 'data' }[route] || 'dashboard';
+  const nav = { dashboard: 'dashboard', projects: 'projects', project: 'projects', activity: 'activity', jobs: 'jobs', sites: 'sites', view: 'sites', data: 'data' }[route] || 'dashboard';
   document.querySelectorAll('#nav a').forEach((a) => { if (a.dataset.route === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   if (!state.data) { $view.innerHTML = head('Loading projects…', 'Reading the published snapshot.'); return; }
   const html = {
@@ -301,6 +313,7 @@ function render() {
     projects: () => viewProjects(params),
     project: () => viewProject(parts[1] || ''),
     activity: () => viewActivity(),
+    jobs: () => viewJobs({ jobs: state.jobs, head, params, icon, tile, expanded: state.expanded, live: { ...state.live, configured: !!apiBase(state.config), from: state.jobsFrom } }),
     sites: () => viewSites(),
     view: () => viewViewer(parts[1] || ''),
     data: () => viewData(),
@@ -308,6 +321,7 @@ function render() {
   $view.innerHTML = html();
   // Chart sizes go through the CSSOM so the strict CSP (no inline style attributes) still allows them.
   $view.querySelectorAll('[data-v]').forEach((el) => el.style.setProperty('--v', el.dataset.v));
+  $view.querySelectorAll('[data-n]').forEach((el) => el.style.setProperty('--n', el.dataset.n));
   $view.querySelectorAll('[data-flex]').forEach((el) => { el.style.flexGrow = el.dataset.flex; });
   document.title = `RAGI · ${route === 'project' || route === 'view' ? parts[1] : nav[0].toUpperCase() + nav.slice(1)}`;
   $status.textContent = state.data ? `Updated ${timeAgo(state.data.generatedAt)}` : 'Loading…';
@@ -359,6 +373,9 @@ document.addEventListener('click', (ev) => {
   const a = t.dataset.action;
   if (a === 'refresh') refreshLive(true);
   if (a === 'toggle-col') { const id = t.dataset.col; if (state.expanded.has(id)) state.expanded.delete(id); else state.expanded.add(id); render(); document.querySelector(`[data-col="${id}"]`)?.focus(); }
+  if (a === 'jobs-demo') { state.jobs = demoJobs(); state.jobsFrom = 'demo'; render(); }
+  if (a === 'jobs-refresh') loadJobsLive(true);
+  if (a === 'jobs-clear') { try { localStorage.removeItem(JOBS_KEY); } catch { /* ignore */ } state.jobs = null; state.jobsFrom = 'none'; render(); }
   if (a === 'reload-frame') { const f = document.getElementById('site-frame'); if (f) f.src = f.src; }
   if (a === 'clear-cache') {
     Object.keys(localStorage).filter((k) => k.startsWith('ragi:')).forEach((k) => localStorage.removeItem(k));
@@ -367,22 +384,85 @@ document.addEventListener('click', (ev) => {
   }
 });
 document.addEventListener('input', (ev) => {
-  const form = ev.target.closest('form[data-form="projects"]');
+  const form = ev.target.closest('form[data-form]');
   if (!form) return;
+  const base = form.dataset.form === 'jobs' ? 'jobs' : 'projects';
   const fd = new FormData(form);
-  const p = new URLSearchParams();
-  if (fd.get('q')) p.set('q', fd.get('q'));
-  if (fd.get('f') && fd.get('f') !== 'all') p.set('f', fd.get('f'));
+  const p = new URLSearchParams(base === 'jobs' ? parseHash().params : '');
+  if (fd.get('q')) p.set('q', fd.get('q')); else p.delete('q');
+  if (fd.get('f') && fd.get('f') !== 'all') p.set('f', fd.get('f')); else p.delete('f');
   const pos = ev.target.selectionStart;
-  history.replaceState(null, '', '#/projects' + (p.toString() ? '?' + p : ''));
+  history.replaceState(null, '', '#/' + base + (p.toString() ? '?' + p : ''));
   render();
   const q = document.getElementById('q');
   if (q && ev.target.id === 'q') { q.focus(); try { q.setSelectionRange(pos, pos); } catch { /* ignore */ } }
 });
+/* ---------- private job data: imported on this device, never part of the public site ---------- */
+function loadJobsFromDevice() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(JOBS_KEY) || 'null');
+    const ok = saved && validateJobs(saved);
+    if (ok) { state.jobs = ok; state.jobsFrom = 'device'; }
+  } catch { /* ignore a damaged copy */ }
+}
+// Local preview only: the preview server can hand over a private file. A public host never has this file.
+async function loadJobsFromPreviewServer() {
+  if (!['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname)) return;
+  try {
+    const res = await fetch('data/jobs.private.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    const ok = validateJobs(await res.json());
+    if (ok && (!state.jobs || Date.parse(ok.generatedAt || 0) >= Date.parse(state.jobs.generatedAt || 0))) { state.jobs = ok; state.jobsFrom = 'preview'; }
+  } catch { /* no private file: fine */ }
+}
+function jobsMessage(text) { const el = document.getElementById('jobs-msg'); if (el) el.textContent = text; }
+document.addEventListener('change', (ev) => {
+  const input = ev.target.closest('[data-jobs-file]');
+  if (!input || !input.files?.[0]) return;
+  const file = input.files[0];
+  if (file.size > 3 * 1024 * 1024) { jobsMessage('That file is too large to be a job export.'); return; }
+  const reader = new FileReader();
+  reader.onload = () => {
+    let ok = null;
+    try { ok = validateJobs(JSON.parse(String(reader.result))); } catch { /* not JSON */ }
+    if (!ok || ok.demo) { jobsMessage('That file is not a RAGI job export, so nothing was changed.'); return; }
+    try { localStorage.setItem(JOBS_KEY, JSON.stringify(ok)); } catch { /* storage blocked: keep it for this visit only */ }
+    state.jobs = ok; state.jobsFrom = 'device'; render();
+    jobsMessage(`Imported ${ok.applications.length} applications.`);
+  };
+  reader.onerror = () => jobsMessage('Could not read that file.');
+  reader.readAsText(file);
+});
 document.addEventListener('submit', (ev) => { if (ev.target.matches('form[data-form]')) ev.preventDefault(); });
+/* ---------- live list from the RAGI data service ---------- */
+let liveTimer = null;
+async function loadJobsLive(manual = false) {
+  const base = apiBase(state.config);
+  if (!base || state.live.busy) return;
+  state.live.busy = true; if (manual) state.live.message = ''; render();
+  const out = await fetchLive(base);
+  state.live.busy = false;
+  if (out.ok) {
+    state.jobs = out.data; state.jobsFrom = 'live'; state.live.checkedAt = new Date().toISOString(); state.live.message = '';
+  } else {
+    state.live.message = REASON_TEXT[out.reason] || REASON_TEXT.offline;
+  }
+  render();
+}
+function loadJobsFromLiveCache() {
+  const c = cachedLive();
+  if (c && (!state.jobs || Date.parse(c.data.generatedAt || 0) >= Date.parse(state.jobs.generatedAt || 0))) { state.jobs = c.data; state.jobsFrom = 'live-cache'; state.live.checkedAt = c.at; }
+}
+function startLivePolling() {
+  clearInterval(liveTimer);
+  liveTimer = setInterval(() => { if (document.visibilityState === 'visible' && parseHash().parts[0] === 'jobs') loadJobsLive(false); }, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && parseHash().parts[0] === 'jobs' && Date.now() - Date.parse(state.live.checkedAt || 0) > 60000) loadJobsLive(false); });
+}
 window.addEventListener('hashchange', () => { render(); document.getElementById('main').focus({ preventScroll: true }); window.scrollTo(0, 0); });
 
 (async function start() {
+  loadJobsFromDevice();
+  loadJobsFromLiveCache();
   render();
   const snapshot = await loadSnapshot();
   const picked = pickNewest(snapshot, gh.cached());
@@ -390,6 +470,9 @@ window.addEventListener('hashchange', () => { render(); document.getElementById(
   if (!state.data) state.data = { repos: [], generatedAt: null };
   const limit = gh.limitState();
   if (limit) showBanner(`GitHub rate limit reached, showing cached data. Live refresh resumes at ${fmtTime(limit.until)}.`);
+  if (!state.jobsFrom.startsWith('live')) await loadJobsFromPreviewServer();
   render();
+  loadJobsLive(false);
+  startLivePolling();
   if (!limit) refreshLive(false);
 })();
