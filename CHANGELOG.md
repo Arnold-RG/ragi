@@ -6,6 +6,8 @@ Jobs: a private job-hunt analysis page, with no data in the public repository.
 - Data is imported on the owner's device from a private export file and stays in that browser; the public site ships empty.
 - `scripts/export-jobs.mjs` builds the export from the application tracker and refuses to write inside the repo. Tests and the build check fail if job data ever lands in the repo or the publish folder.
 - Navigation: Home, Projects, Jobs, Activity, Sites, Data.
+- Live data (not deployed yet): a private, single-owner Jobs API in `api/` (Node, Postgres). Reading needs the owner's access key, entered once on the Jobs page and kept on that device; syncing needs a separate key. Keys are stored only as scrypt hashes, compared in constant time, with rate limits, strict CORS and HTTPS only. The public site still ships no job data.
+- `scripts/sync-jobs.mjs` sends the tracker plus Gmail-verified replies to the API as one idempotent snapshot; `scripts/jobs-gmail-match.mjs` turns reply envelopes into status changes without storing e-mail text.
 
 ## 3.1.0 — 2026-12-05
 Sky ops clay redesign: the same live dashboard, with a softer, clearer look.

@@ -1,0 +1,26 @@
+# Blueprint for the private RAGI Jobs API. NOT applied: create it only after Arnold's OK.
+# Secrets are never written here (sync: false means "ask in the dashboard").
+services:
+  - type: web
+    name: arnova-ragi-jobs-api
+    runtime: node
+    plan: free
+    region: frankfurt
+    rootDir: api
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: ALLOWED_ORIGIN
+        value: https://arnova-ragi-live.onrender.com
+      - key: DATABASE_URL          # Neon connection string (pooled, sslmode=require)
+        sync: false
+      - key: RAGI_JOBS_READ_KEY_HASH   # scrypt hash of the phone key, from api/scripts/hash-key.mjs
+        sync: false
+      - key: RAGI_JOBS_WRITE_KEY_HASH  # scrypt hash of the sync key
+        sync: false

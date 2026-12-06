@@ -6,7 +6,7 @@ import { join } from 'node:path';
 
 const root = new URL('../site/', import.meta.url).pathname;
 const problems = [];
-const need = ['index.html', 'styles.css', 'icon.svg', 'js/app.js', 'js/core.js', 'js/github.js', 'js/jobs-core.js', 'js/jobs-view.js', 'data/projects.json', 'data/config.json'];
+const need = ['index.html', 'styles.css', 'icon.svg', 'js/app.js', 'js/core.js', 'js/github.js', 'js/jobs-core.js', 'js/jobs-view.js', 'js/jobs-api.js', 'data/projects.json', 'data/config.json'];
 for (const f of need) { try { await stat(join(root, f)); } catch { problems.push(`missing site/${f}`); } }
 
 async function walk(dir) {

@@ -1,0 +1,20 @@
+{
+  "name": "ragi-jobs-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Private, single-owner API for RAGI's Jobs page. Created by Arnold Rurangwa / Arnova Group.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "dev:db": "node dev-db.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@electric-sql/pglite-socket": "^0.3.1"
+  }
+}

@@ -6,10 +6,11 @@ import {
 import { createGitHub } from './github.js';
 import { JOBS_KEY, demoJobs, validateJobs } from './jobs-core.js';
 import { viewJobs } from './jobs-view.js';
+import { REASON_TEXT, apiBase, cachedLive, fetchLive, forget, getKey, setKey } from './jobs-api.js';
 
 const gh = createGitHub();
 const COL_LIMIT = 3;
-const state = { jobs: null, jobsFrom: 'none', expanded: new Set(), data: null, from: 'none', config: { hiddenRepos: [] }, banner: null, busy: false, snapshotAt: null };
+const state = { jobs: null, jobsFrom: 'none', live: { busy: false, message: '', checkedAt: null }, expanded: new Set(), data: null, from: 'none', config: { hiddenRepos: [] }, banner: null, busy: false, snapshotAt: null };
 const $view = document.getElementById('view');
 const $banner = document.getElementById('banner');
 const $status = document.getElementById('side-status');
@@ -312,12 +313,19 @@ function render() {
     projects: () => viewProjects(params),
     project: () => viewProject(parts[1] || ''),
     activity: () => viewActivity(),
-    jobs: () => viewJobs({ jobs: state.jobs, head, params, icon, tile, expanded: state.expanded }),
+    jobs: () => viewJobs({ jobs: state.jobs, head, params, icon, tile, expanded: state.expanded, live: { ...state.live, configured: !!apiBase(state.config), from: state.jobsFrom } }),
     sites: () => viewSites(),
     view: () => viewViewer(parts[1] || ''),
     data: () => viewData(),
   }[route] || (() => viewDashboard());
+  // Keep a half-typed access key (and its focus) when a background refresh redraws the page.
+  const keyEl = document.getElementById('jobs-key');
+  const typed = keyEl && !keyEl.disabled ? keyEl.value : '';
+  const keyFocused = keyEl && document.activeElement === keyEl;
   $view.innerHTML = html();
+  const keyNew = document.getElementById('jobs-key');
+  if (keyNew && typed) keyNew.value = typed;
+  if (keyNew && keyFocused) keyNew.focus();
   // Chart sizes go through the CSSOM so the strict CSP (no inline style attributes) still allows them.
   $view.querySelectorAll('[data-v]').forEach((el) => el.style.setProperty('--v', el.dataset.v));
   $view.querySelectorAll('[data-n]').forEach((el) => el.style.setProperty('--n', el.dataset.n));
@@ -373,6 +381,8 @@ document.addEventListener('click', (ev) => {
   if (a === 'refresh') refreshLive(true);
   if (a === 'toggle-col') { const id = t.dataset.col; if (state.expanded.has(id)) state.expanded.delete(id); else state.expanded.add(id); render(); document.querySelector(`[data-col="${id}"]`)?.focus(); }
   if (a === 'jobs-demo') { state.jobs = demoJobs(); state.jobsFrom = 'demo'; render(); }
+  if (a === 'jobs-refresh') loadJobsLive(true);
+  if (a === 'jobs-forget') { forget(); state.live.message = 'This device is disconnected. The key was removed.'; state.jobs = null; state.jobsFrom = 'none'; loadJobsFromDevice(); render(); }
   if (a === 'jobs-clear') { try { localStorage.removeItem(JOBS_KEY); } catch { /* ignore */ } state.jobs = null; state.jobsFrom = 'none'; render(); }
   if (a === 'reload-frame') { const f = document.getElementById('site-frame'); if (f) f.src = f.src; }
   if (a === 'clear-cache') {
@@ -431,11 +441,47 @@ document.addEventListener('change', (ev) => {
   reader.onerror = () => jobsMessage('Could not read that file.');
   reader.readAsText(file);
 });
-document.addEventListener('submit', (ev) => { if (ev.target.matches('form[data-form]')) ev.preventDefault(); });
+document.addEventListener('submit', (ev) => {
+  if (ev.target.matches('form[data-form]')) ev.preventDefault();
+  if (ev.target.matches('form[data-jobs-key]')) {
+    ev.preventDefault();
+    const input = ev.target.querySelector('input[name="key"]');
+    const value = input?.value || '';
+    if (input) input.value = '';
+    if (!setKey(value)) { state.live.message = 'That does not look like your access key (it is at least 32 characters, no spaces).'; render(); return; }
+    loadJobsLive(true);
+  }
+});
+/* ---------- live job data from the owner's private service (only with the access key on this device) ---------- */
+let liveTimer = null;
+async function loadJobsLive(manual = false) {
+  const base = apiBase(state.config);
+  if (!base || !getKey() || state.live.busy) return;
+  state.live.busy = true; if (manual) state.live.message = ''; render();
+  const out = await fetchLive(base, getKey());
+  state.live.busy = false;
+  if (out.ok) {
+    state.jobs = out.data; state.jobsFrom = 'live'; state.live.checkedAt = new Date().toISOString(); state.live.message = manual ? `Loaded ${out.data.applications.length} applications.` : '';
+  } else {
+    if (out.reason === 'key') { forget(); if (state.jobsFrom.startsWith('live')) { state.jobs = null; state.jobsFrom = 'none'; loadJobsFromDevice(); } }
+    state.live.message = REASON_TEXT[out.reason] || REASON_TEXT.offline;
+  }
+  render();
+}
+function loadJobsFromLiveCache() {
+  const c = getKey() ? cachedLive() : null;
+  if (c && (!state.jobs || Date.parse(c.data.generatedAt || 0) >= Date.parse(state.jobs.generatedAt || 0))) { state.jobs = c.data; state.jobsFrom = 'live-cache'; state.live.checkedAt = c.at; }
+}
+function startLivePolling() {
+  clearInterval(liveTimer);
+  liveTimer = setInterval(() => { if (document.visibilityState === 'visible' && parseHash().parts[0] === 'jobs') loadJobsLive(false); }, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && parseHash().parts[0] === 'jobs' && Date.now() - Date.parse(state.live.checkedAt || 0) > 60000) loadJobsLive(false); });
+}
 window.addEventListener('hashchange', () => { render(); document.getElementById('main').focus({ preventScroll: true }); window.scrollTo(0, 0); });
 
 (async function start() {
   loadJobsFromDevice();
+  loadJobsFromLiveCache();
   render();
   const snapshot = await loadSnapshot();
   const picked = pickNewest(snapshot, gh.cached());
@@ -443,7 +489,9 @@ window.addEventListener('hashchange', () => { render(); document.getElementById(
   if (!state.data) state.data = { repos: [], generatedAt: null };
   const limit = gh.limitState();
   if (limit) showBanner(`GitHub rate limit reached, showing cached data. Live refresh resumes at ${fmtTime(limit.until)}.`);
-  await loadJobsFromPreviewServer();
+  if (!state.jobsFrom.startsWith('live')) await loadJobsFromPreviewServer();
   render();
+  loadJobsLive(false);
+  startLivePolling();
   if (!limit) refreshLive(false);
 })();

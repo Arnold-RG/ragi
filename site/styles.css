@@ -390,3 +390,11 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 
 .mt { margin-top: 18px; }
 .m0 { margin: 0; }
+
+/* Live jobs: access key form */
+.key-form { display: grid; gap: .45rem; max-width: 40rem; }
+.key-form .row { flex-wrap: nowrap; }
+.key-input { flex: 1 1 auto; min-width: 0; font: inherit; letter-spacing: .08em; padding: .65rem .85rem; border-radius: 12px; border: 1px solid var(--line, rgba(255,255,255,.14)); background: var(--well, rgba(0,0,0,.18)); color: inherit; -webkit-text-security: disc; text-security: disc; }
+.key-input:focus-visible { outline: 2px solid var(--sky, #6cc4ff); outline-offset: 2px; }
+@media (max-width: 520px) { .key-form .row { flex-wrap: wrap; } .key-form .row .btn { width: 100%; justify-content: center; } }
+.key-msg { color: var(--warn, #fbbf24); }

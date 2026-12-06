@@ -82,6 +82,9 @@ export function buildJobs(csvText, overlay = {}, now = new Date()) {
   for (const e of overlay.events || []) {
     const hit = apps.filter((a) => matches(a, e.match));
     if (hit.length !== 1) { log.push(`overlay event matched ${hit.length} rows: ${e.match.company} / ${e.match.role}`); continue; }
+    const dup = `${hit[0].company}|${hit[0].role}|${e.date}|${e.type}`;
+    if (manualKeys.has(dup)) continue; // the same reply from two overlays (curated first, then Gmail): keep the first
+    manualKeys.add(dup);
     events.push({ date: e.date, company: hit[0].company, role: hit[0].role, type: e.type, text: e.text || '', source: e.source || 'email' });
     manualKeys.add(`${hit[0].company}|${hit[0].role}|${e.type}`);
   }

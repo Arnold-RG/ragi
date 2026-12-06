@@ -113,12 +113,16 @@ test('no job data file is inside the publish folder or the repository', async ()
     assert.ok(!/(^|\/)jobs[^/]*\.json$/i.test(f) && !/\.jobs\.json$/i.test(f), `job data file in repo tree: ${f}`);
   }
 });
-test('the Jobs page never loads data from the network', async () => {
+test('only jobs-api.js talks to the network, and only to the jobs service with the key header', async () => {
   const root = new URL('../site/js/', import.meta.url).pathname;
   for (const f of ['jobs-core.js', 'jobs-view.js']) {
     const t = await readFile(join(root, f), 'utf8');
-    assert.ok(!/\bfetch\(|XMLHttpRequest|WebSocket|sendBeacon/.test(t), `${f} talks to the network`);
+    assert.ok(!/\bfetch\(|fetchImpl\(|XMLHttpRequest|WebSocket|sendBeacon/.test(t), `${f} talks to the network`);
   }
+  const api = await readFile(join(root, 'jobs-api.js'), 'utf8');
+  assert.equal((api.match(/fetchImpl\(/g) || []).length, 1);
+  assert.match(api, /credentials: 'omit'/);
+  assert.doesNotMatch(api, /XMLHttpRequest|WebSocket|sendBeacon|console\./);
 });
 test('the export script refuses to write inside the repository', async () => {
   const t = await readFile(new URL('../scripts/export-jobs.mjs', import.meta.url), 'utf8');
