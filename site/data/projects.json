@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "Arnold-RG",
-  "generatedAt": "2026-12-06T17:52:32.270Z",
+  "generatedAt": "2026-12-07T00:12:48.763Z",
   "source": "snapshot",
   "repos": [
     {
@@ -29,7 +29,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-06T16:36:54Z",
+      "pushedAt": "2026-12-06T22:57:34Z",
       "updatedAt": "2026-11-13T00:41:21Z",
       "createdAt": "2025-06-06T09:23:47Z",
       "openPRs": 3,
@@ -62,6 +62,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "6174277",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/61742774856e49cce010d7d405287128292c9caf",
+          "author": "automation",
+          "date": "2026-12-06T22:57:32Z"
+        },
         {
           "sha": "81fdb69",
           "message": "Update the public feed cache and SOC report",
@@ -110,22 +117,15 @@
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/f22223f69f0769c446ff5187664fce8963272e5d",
           "author": "automation",
           "date": "2026-12-04T18:00:42Z"
-        },
-        {
-          "sha": "b306a3b",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/b306a3b5bc299c990487fa7783832d5046e346c9",
-          "author": "automation",
-          "date": "2026-12-04T09:02:02Z"
         }
       ],
       "ci": {
         "name": "Push on main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/47674115982",
+        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/47713231535",
         "branch": "main",
-        "createdAt": "2026-12-06T16:36:56Z"
+        "createdAt": "2026-12-06T22:57:35Z"
       },
       "pages": {
         "status": "built",
@@ -143,353 +143,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:21.840Z"
-      }
-    },
-    {
-      "name": "Arnold-RG",
-      "fullName": "Arnold-RG/Arnold-RG",
-      "description": "Computer Engineer. Public profile for Arnold Rurangwa — software, Linux, IT support, and cybersecurity / SOC.",
-      "url": "https://github.com/Arnold-RG/Arnold-RG",
-      "homepage": "https://arnold-rg.github.io/Arnold-RG/",
-      "language": "HTML",
-      "topics": [
-        "computer-engineer",
-        "cybersecurity",
-        "github-pages",
-        "it-support",
-        "linux",
-        "profile",
-        "systems"
-      ],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": true,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-06T11:53:49Z",
-      "updatedAt": "2026-11-14T15:17:12Z",
-      "createdAt": "2026-09-20T20:56:34Z",
-      "openPRs": 5,
-      "pulls": [
-        {
-          "number": 11,
-          "title": "Security standard: risk-based controls for all 22 repositories and new projects",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/11",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T01:01:48Z",
-          "draft": true
-        },
-        {
-          "number": 10,
-          "title": "Policy: risk-based security controls for all owned repositories",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/10",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T00:57:05Z",
-          "draft": true
-        },
-        {
-          "number": 9,
-          "title": "Add global Rederive setup for all Arnold-RG repositories",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/9",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T00:34:33Z",
-          "draft": true
-        },
-        {
-          "number": 8,
-          "title": "Bump actions/setup-python from 5 to 7",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/8",
-          "author": "automation",
-          "createdAt": "2026-11-19T13:17:29Z",
-          "draft": false
-        },
-        {
-          "number": 7,
-          "title": "Bump actions/checkout from 4 to 7",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/7",
-          "author": "automation",
-          "createdAt": "2026-11-19T13:17:25Z",
-          "draft": false
-        }
-      ],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "1ff59a3",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/1ff59a30f696f28722af453410eb398410a36d21",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T11:53:48Z"
-        },
-        {
-          "sha": "37a2a55",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/37a2a559e566576c3e4d718be49a545b57770c4f",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T02:21:12Z"
-        },
-        {
-          "sha": "cb7ff30",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/cb7ff3045601f8e8c4015f64c12319fcb3b9d9d1",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T11:56:36Z"
-        },
-        {
-          "sha": "92d6a16",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/92d6a16fd813a2267b08de79092105bfccd63ce8",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T02:54:43Z"
-        },
-        {
-          "sha": "632d2e6",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/632d2e6a66e089392e06cfc336376a48d3257e16",
-          "author": "Arnold-RG",
-          "date": "2026-12-04T20:50:30Z"
-        },
-        {
-          "sha": "6500064",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/65000649e8a451243ed9875c4580089100fce7c6",
-          "author": "Arnold-RG",
-          "date": "2026-12-04T09:40:59Z"
-        },
-        {
-          "sha": "efc54f2",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/efc54f2cdaf53438e8e92ed379e7f346e8109e39",
-          "author": "Arnold-RG",
-          "date": "2026-12-03T17:18:57Z"
-        },
-        {
-          "sha": "8fcf597",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/8fcf5974df44834d04bc4f92659752dce4a65868",
-          "author": "Arnold-RG",
-          "date": "2026-12-02T15:08:29Z"
-        }
-      ],
-      "ci": {
-        "name": "Update profile dashboard",
-        "status": "completed",
-        "conclusion": "skipped",
-        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/47663390254",
-        "branch": "main",
-        "createdAt": "2026-12-06T14:51:55Z"
-      },
-      "pages": {
-        "status": "built",
-        "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "source": "legacy"
-      },
-      "deploy": {
-        "environment": "github-pages",
-        "state": "success",
-        "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "createdAt": "2026-12-06T11:54:02Z"
-      },
-      "site": {
-        "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-06T17:52:22.432Z"
-      }
-    },
-    {
-      "name": "our-money-hub",
-      "fullName": "Arnold-RG/our-money-hub",
-      "description": "",
-      "url": "https://github.com/Arnold-RG/our-money-hub",
-      "homepage": "https://arnova-omh-live.onrender.com/",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": false,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-06T07:37:00Z",
-      "updatedAt": "2026-12-05T19:33:01Z",
-      "createdAt": "2026-11-25T09:32:36Z",
-      "openPRs": 0,
-      "pulls": [],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "87f191f",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/87f191fbfe4830e9a086e5d2b09cd43327d831f5",
-          "author": "automation",
-          "date": "2026-12-06T07:36:59Z"
-        },
-        {
-          "sha": "55f574b",
-          "message": "Merge pull request #4 from Arnold-RG/omh-fx-fix-2026-12-05",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/55f574bce8f9ede3b27e2329f3c76949c796e7f6",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T20:31:20Z"
-        },
-        {
-          "sha": "92f6510",
-          "message": "Convert every amount when the display currency changes",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/92f65103a336db5c9c6f7ae8d57ad71e3265338f",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T20:03:07Z"
-        },
-        {
-          "sha": "72bc1f3",
-          "message": "Merge pull request #3 from Arnold-RG/omh-clay-2026-12-05",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/72bc1f3c160b435238733733e0ecfe9513e7a145",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T19:45:49Z"
-        },
-        {
-          "sha": "fa7f4fe",
-          "message": "Restyle OMH in Emerald clay and simplify the dashboards",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/fa7f4fe06f7feef01ce4cbf38ff37136db26c52e",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T19:43:16Z"
-        },
-        {
-          "sha": "0fc9df3",
-          "message": "Merge pull request #2 from Arnold-RG/omh-rebuild-2026-12-05",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/0fc9df30ab4d85a09398105aa481f8b493f3908c",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T18:32:56Z"
-        },
-        {
-          "sha": "ca6291b",
-          "message": "Rebuild Our Money Hub from scratch with an advisor, spending alerts and easy navigation",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/ca6291bb3c1d7551efc6fe3b2b1504cd2500b228",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T17:09:47Z"
-        },
-        {
-          "sha": "03ca1ca",
-          "message": "What's new: refreshed public project and rate snapshots",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/03ca1caa8f318e0015bb32f5846b2dae6bb98ea8",
-          "author": "automation",
-          "date": "2026-12-05T15:43:55Z"
-        }
-      ],
-      "ci": {
-        "name": "Refresh rate snapshot",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/47623723769",
-        "branch": "main",
-        "createdAt": "2026-12-06T07:36:46Z"
-      },
-      "pages": null,
-      "deploy": null,
-      "site": {
-        "url": "https://arnova-omh-live.onrender.com/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-06T17:52:22.953Z"
-      }
-    },
-    {
-      "name": "ragi",
-      "fullName": "Arnold-RG/ragi",
-      "description": "",
-      "url": "https://github.com/Arnold-RG/ragi",
-      "homepage": "https://arnova-ragi-live.onrender.com/",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": false,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-06T07:29:15Z",
-      "updatedAt": "2026-12-02T23:44:12Z",
-      "createdAt": "2026-11-25T09:32:29Z",
-      "openPRs": 0,
-      "pulls": [],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "54f8b86",
-          "message": "What's new: refreshed the projects snapshot",
-          "url": "https://github.com/Arnold-RG/ragi/commit/54f8b8653f03c40a9c7726cbeafb7a2503144df9",
-          "author": "automation",
-          "date": "2026-12-06T07:29:14Z"
-        },
-        {
-          "sha": "2b98218",
-          "message": "Merge pull request #5 from Arnold-RG/ragi-team-2026-12-06",
-          "url": "https://github.com/Arnold-RG/ragi/commit/2b98218642453e5087b01a44d5a4db95ab987dcf",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:43:20Z"
-        },
-        {
-          "sha": "f49bcc7",
-          "message": "Team page: all work and agent reports, served read-only by the data service",
-          "url": "https://github.com/Arnold-RG/ragi/commit/f49bcc7bff772b0ea0ce100e96043c6c63507971",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:38:47Z"
-        },
-        {
-          "sha": "76b8321",
-          "message": "Merge pull request #4 from Arnold-RG/ragi-jobs-api-url-2026-12-06",
-          "url": "https://github.com/Arnold-RG/ragi/commit/76b83215929f678899775e18c82def0c929ec610",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:19:05Z"
-        },
-        {
-          "sha": "075d253",
-          "message": "Point the web app at the live read-only data API",
-          "url": "https://github.com/Arnold-RG/ragi/commit/075d253740e7032b0fac13b93df9610294d2b278",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:18:25Z"
-        },
-        {
-          "sha": "bae8de8",
-          "message": "Merge pull request #3 from Arnold-RG/ragi-jobs-2026-12-06",
-          "url": "https://github.com/Arnold-RG/ragi/commit/bae8de850ce3bb0fe50756f332a40a6eed327d88",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:15:06Z"
-        },
-        {
-          "sha": "208d306",
-          "message": "Serve the applications list from a public read-only API",
-          "url": "https://github.com/Arnold-RG/ragi/commit/208d3064f20d27252c55ab9fe4bb2b970137ff29",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:14:27Z"
-        },
-        {
-          "sha": "91d9f30",
-          "message": "Jobs: private live API, Gmail reply matching and key-based live loading",
-          "url": "https://github.com/Arnold-RG/ragi/commit/91d9f30c265bb4ac97f0e44952879e18c33a2ece",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:04:23Z"
-        }
-      ],
-      "ci": {
-        "name": "projects-data",
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/Arnold-RG/ragi/actions/runs/47681728444",
-        "branch": "main",
-        "createdAt": "2026-12-06T17:52:14Z"
-      },
-      "pages": null,
-      "deploy": null,
-      "site": {
-        "url": "https://arnova-ragi-live.onrender.com/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-06T17:52:23.391Z"
+        "checkedAt": "2026-12-07T00:12:36.967Z"
       }
     },
     {
@@ -517,7 +171,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-06T03:44:53Z",
+      "pushedAt": "2026-12-06T22:51:10Z",
       "updatedAt": "2026-11-21T00:45:00Z",
       "createdAt": "2026-09-25T06:55:45Z",
       "openPRs": 12,
@@ -607,6 +261,20 @@
       "issues": [],
       "commits": [
         {
+          "sha": "857922b",
+          "message": "Merge pull request #51 from Arnold-RG/feat/marimar-french-complete-2026-12-06",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/857922b1bfcedad2114353fe33b558d55b419a47",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T22:51:09Z"
+        },
+        {
+          "sha": "38b14ed",
+          "message": "Add 36 French Marimar episodes (Novelas Avenue); remove recap videos and chapter-level duplicates",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/38b14ede11c40f364161698a92e88545ea094b45",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T22:40:43Z"
+        },
+        {
           "sha": "6c2af8b",
           "message": "Merge pull request #50 from Arnold-RG/feat/marimar-french-2026-12-06",
           "url": "https://github.com/Arnold-RG/2daymovie/commit/6c2af8bb56e4f75b52386aaacb7f286347bc4fee",
@@ -647,29 +315,15 @@
           "url": "https://github.com/Arnold-RG/2daymovie/commit/5e4414ef848644b7769b38485c569075a75f6bd0",
           "author": "Arnold-RG",
           "date": "2026-12-06T01:26:39Z"
-        },
-        {
-          "sha": "d5d4b17",
-          "message": "Merge pull request #47 from Arnold-RG/feat/category-sections-2026-12-06",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/d5d4b17f9a46892a2b04e28fe428c54a6f4fbb28",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:12:43Z"
-        },
-        {
-          "sha": "74b7f8a",
-          "message": "Drop the featured header slideshow and keep only already-released movies",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/74b7f8a718ff05a339bebad8c44a99199830171d",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T00:59:26Z"
         }
       ],
       "ci": {
-        "name": "Pages",
+        "name": "CI",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/2daymovie/actions/runs/47604800747",
+        "url": "https://github.com/Arnold-RG/2daymovie/actions/runs/47712603386",
         "branch": "main",
-        "createdAt": "2026-12-06T03:44:56Z"
+        "createdAt": "2026-12-06T22:51:12Z"
       },
       "pages": {
         "status": "built",
@@ -680,14 +334,360 @@
         "environment": "github-pages",
         "state": "success",
         "url": "https://arnold-rg.github.io/2daymovie/",
-        "createdAt": "2026-12-06T03:45:05Z"
+        "createdAt": "2026-12-06T22:51:22Z"
       },
       "site": {
         "url": "https://twodaymovie-site.onrender.com/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:24.077Z"
+        "checkedAt": "2026-12-07T00:12:37.821Z"
+      }
+    },
+    {
+      "name": "our-money-hub",
+      "fullName": "Arnold-RG/our-money-hub",
+      "description": "",
+      "url": "https://github.com/Arnold-RG/our-money-hub",
+      "homepage": "https://arnova-omh-live.onrender.com/",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-06T20:33:31Z",
+      "updatedAt": "2026-12-05T19:33:01Z",
+      "createdAt": "2026-11-25T09:32:36Z",
+      "openPRs": 0,
+      "pulls": [],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "72ff6de",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/72ff6de13cd1f4cc65fdb53fa128fd6012bf8c50",
+          "author": "automation",
+          "date": "2026-12-06T20:33:30Z"
+        },
+        {
+          "sha": "87f191f",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/87f191fbfe4830e9a086e5d2b09cd43327d831f5",
+          "author": "automation",
+          "date": "2026-12-06T07:36:59Z"
+        },
+        {
+          "sha": "55f574b",
+          "message": "Merge pull request #4 from Arnold-RG/omh-fx-fix-2026-12-05",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/55f574bce8f9ede3b27e2329f3c76949c796e7f6",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T20:31:20Z"
+        },
+        {
+          "sha": "92f6510",
+          "message": "Convert every amount when the display currency changes",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/92f65103a336db5c9c6f7ae8d57ad71e3265338f",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T20:03:07Z"
+        },
+        {
+          "sha": "72bc1f3",
+          "message": "Merge pull request #3 from Arnold-RG/omh-clay-2026-12-05",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/72bc1f3c160b435238733733e0ecfe9513e7a145",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T19:45:49Z"
+        },
+        {
+          "sha": "fa7f4fe",
+          "message": "Restyle OMH in Emerald clay and simplify the dashboards",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/fa7f4fe06f7feef01ce4cbf38ff37136db26c52e",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T19:43:16Z"
+        },
+        {
+          "sha": "0fc9df3",
+          "message": "Merge pull request #2 from Arnold-RG/omh-rebuild-2026-12-05",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/0fc9df30ab4d85a09398105aa481f8b493f3908c",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T18:32:56Z"
+        },
+        {
+          "sha": "ca6291b",
+          "message": "Rebuild Our Money Hub from scratch with an advisor, spending alerts and easy navigation",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/ca6291bb3c1d7551efc6fe3b2b1504cd2500b228",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T17:09:47Z"
+        }
+      ],
+      "ci": {
+        "name": "Refresh rate snapshot",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/47698356640",
+        "branch": "main",
+        "createdAt": "2026-12-06T20:33:18Z"
+      },
+      "pages": null,
+      "deploy": null,
+      "site": {
+        "url": "https://arnova-omh-live.onrender.com/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-07T00:12:38.371Z"
+      }
+    },
+    {
+      "name": "Arnold-RG",
+      "fullName": "Arnold-RG/Arnold-RG",
+      "description": "Computer Engineer. Public profile for Arnold Rurangwa — software, Linux, IT support, and cybersecurity / SOC.",
+      "url": "https://github.com/Arnold-RG/Arnold-RG",
+      "homepage": "https://arnold-rg.github.io/Arnold-RG/",
+      "language": "HTML",
+      "topics": [
+        "computer-engineer",
+        "cybersecurity",
+        "github-pages",
+        "it-support",
+        "linux",
+        "profile",
+        "systems"
+      ],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-06T20:30:39Z",
+      "updatedAt": "2026-11-14T15:17:12Z",
+      "createdAt": "2026-09-20T20:56:34Z",
+      "openPRs": 5,
+      "pulls": [
+        {
+          "number": 11,
+          "title": "Security standard: risk-based controls for all 22 repositories and new projects",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/11",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T01:01:48Z",
+          "draft": true
+        },
+        {
+          "number": 10,
+          "title": "Policy: risk-based security controls for all owned repositories",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/10",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T00:57:05Z",
+          "draft": true
+        },
+        {
+          "number": 9,
+          "title": "Add global Rederive setup for all Arnold-RG repositories",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/9",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T00:34:33Z",
+          "draft": true
+        },
+        {
+          "number": 8,
+          "title": "Bump actions/setup-python from 5 to 7",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/8",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:29Z",
+          "draft": false
+        },
+        {
+          "number": 7,
+          "title": "Bump actions/checkout from 4 to 7",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/pull/7",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:25Z",
+          "draft": false
+        }
+      ],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "48f9dcc",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/48f9dccf9b86d1cd4628bfbede2aef51c62d8f25",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T20:30:38Z"
+        },
+        {
+          "sha": "1ff59a3",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/1ff59a30f696f28722af453410eb398410a36d21",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T11:53:48Z"
+        },
+        {
+          "sha": "37a2a55",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/37a2a559e566576c3e4d718be49a545b57770c4f",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T02:21:12Z"
+        },
+        {
+          "sha": "cb7ff30",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/cb7ff3045601f8e8c4015f64c12319fcb3b9d9d1",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T11:56:36Z"
+        },
+        {
+          "sha": "92d6a16",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/92d6a16fd813a2267b08de79092105bfccd63ce8",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T02:54:43Z"
+        },
+        {
+          "sha": "632d2e6",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/632d2e6a66e089392e06cfc336376a48d3257e16",
+          "author": "Arnold-RG",
+          "date": "2026-12-04T20:50:30Z"
+        },
+        {
+          "sha": "6500064",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/65000649e8a451243ed9875c4580089100fce7c6",
+          "author": "Arnold-RG",
+          "date": "2026-12-04T09:40:59Z"
+        },
+        {
+          "sha": "efc54f2",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/efc54f2cdaf53438e8e92ed379e7f346e8109e39",
+          "author": "Arnold-RG",
+          "date": "2026-12-03T17:18:57Z"
+        }
+      ],
+      "ci": {
+        "name": "Update profile dashboard",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/47717995771",
+        "branch": "main",
+        "createdAt": "2026-12-06T23:44:26Z"
+      },
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/Arnold-RG/",
+        "source": "legacy"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/Arnold-RG/",
+        "createdAt": "2026-12-06T20:30:51Z"
+      },
+      "site": {
+        "url": "https://arnold-rg.github.io/Arnold-RG/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-07T00:12:39.057Z"
+      }
+    },
+    {
+      "name": "ragi",
+      "fullName": "Arnold-RG/ragi",
+      "description": "",
+      "url": "https://github.com/Arnold-RG/ragi",
+      "homepage": "https://arnova-ragi-live.onrender.com/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-06T17:52:33Z",
+      "updatedAt": "2026-12-02T23:44:12Z",
+      "createdAt": "2026-11-25T09:32:29Z",
+      "openPRs": 0,
+      "pulls": [],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "33f8f6c",
+          "message": "What's new: refreshed the projects snapshot",
+          "url": "https://github.com/Arnold-RG/ragi/commit/33f8f6ccbd60c0c6d61f5f14519a4f78c81e41d8",
+          "author": "automation",
+          "date": "2026-12-06T17:52:32Z"
+        },
+        {
+          "sha": "54f8b86",
+          "message": "What's new: refreshed the projects snapshot",
+          "url": "https://github.com/Arnold-RG/ragi/commit/54f8b8653f03c40a9c7726cbeafb7a2503144df9",
+          "author": "automation",
+          "date": "2026-12-06T07:29:14Z"
+        },
+        {
+          "sha": "2b98218",
+          "message": "Merge pull request #5 from Arnold-RG/ragi-team-2026-12-06",
+          "url": "https://github.com/Arnold-RG/ragi/commit/2b98218642453e5087b01a44d5a4db95ab987dcf",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:43:20Z"
+        },
+        {
+          "sha": "f49bcc7",
+          "message": "Team page: all work and agent reports, served read-only by the data service",
+          "url": "https://github.com/Arnold-RG/ragi/commit/f49bcc7bff772b0ea0ce100e96043c6c63507971",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:38:47Z"
+        },
+        {
+          "sha": "76b8321",
+          "message": "Merge pull request #4 from Arnold-RG/ragi-jobs-api-url-2026-12-06",
+          "url": "https://github.com/Arnold-RG/ragi/commit/76b83215929f678899775e18c82def0c929ec610",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:19:05Z"
+        },
+        {
+          "sha": "075d253",
+          "message": "Point the web app at the live read-only data API",
+          "url": "https://github.com/Arnold-RG/ragi/commit/075d253740e7032b0fac13b93df9610294d2b278",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:18:25Z"
+        },
+        {
+          "sha": "bae8de8",
+          "message": "Merge pull request #3 from Arnold-RG/ragi-jobs-2026-12-06",
+          "url": "https://github.com/Arnold-RG/ragi/commit/bae8de850ce3bb0fe50756f332a40a6eed327d88",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:15:06Z"
+        },
+        {
+          "sha": "208d306",
+          "message": "Serve the applications list from a public read-only API",
+          "url": "https://github.com/Arnold-RG/ragi/commit/208d3064f20d27252c55ab9fe4bb2b970137ff29",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:14:27Z"
+        }
+      ],
+      "ci": {
+        "name": "projects-data",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/Arnold-RG/ragi/actions/runs/47720844938",
+        "branch": "main",
+        "createdAt": "2026-12-07T00:12:28Z"
+      },
+      "pages": null,
+      "deploy": null,
+      "site": {
+        "url": "https://arnova-ragi-live.onrender.com/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-07T00:12:39.534Z"
       }
     },
     {
@@ -835,7 +835,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:24.769Z"
+        "checkedAt": "2026-12-07T00:12:40.293Z"
       }
     },
     {
@@ -964,7 +964,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:25.353Z"
+        "checkedAt": "2026-12-07T00:12:40.973Z"
       }
     },
     {
@@ -1103,7 +1103,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:25.928Z"
+        "checkedAt": "2026-12-07T00:12:41.624Z"
       }
     },
     {
@@ -1229,7 +1229,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:26.548Z"
+        "checkedAt": "2026-12-07T00:12:42.285Z"
       }
     },
     {
@@ -1407,7 +1407,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:27.663Z"
+        "checkedAt": "2026-12-07T00:12:43.681Z"
       }
     },
     {
@@ -1594,7 +1594,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:28.282Z"
+        "checkedAt": "2026-12-07T00:12:44.374Z"
       }
     },
     {
@@ -1723,7 +1723,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:29.064Z"
+        "checkedAt": "2026-12-07T00:12:45.208Z"
       }
     },
     {
@@ -2313,7 +2313,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:31.132Z"
+        "checkedAt": "2026-12-07T00:12:47.550Z"
       }
     },
     {
@@ -2435,7 +2435,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:31.695Z"
+        "checkedAt": "2026-12-07T00:12:48.157Z"
       }
     },
     {
@@ -2584,7 +2584,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-06T17:52:32.270Z"
+        "checkedAt": "2026-12-07T00:12:48.763Z"
       }
     }
   ]
