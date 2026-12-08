@@ -1,61 +1,50 @@
 {
   "schema": 1,
   "owner": "Arnold-RG",
-  "generatedAt": "2026-12-08T10:55:04.655Z",
+  "generatedAt": "2026-12-08T23:32:07.917Z",
   "source": "snapshot",
   "repos": [
     {
-      "name": "worldshield-soc",
-      "fullName": "Arnold-RG/worldshield-soc",
-      "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
-      "url": "https://github.com/Arnold-RG/worldshield-soc",
-      "homepage": "https://arnold-rg.github.io/worldshield-soc/",
-      "language": "Python",
+      "name": "arnova-group",
+      "fullName": "Arnold-RG/arnova-group",
+      "description": "Websites, mobile apps, Google Maps profile and search visibility for businesses in Rwanda and Africa",
+      "url": "https://github.com/Arnold-RG/arnova-group",
+      "homepage": "https://arnold-rg.github.io/arnova-group/",
+      "language": "CSS",
       "topics": [
-        "cybersecurity",
-        "dashboard",
-        "github-actions",
+        "africa",
+        "agency",
+        "css",
+        "github-pages",
         "html",
-        "incident-response",
-        "open-source-intelligence",
-        "security-operations",
-        "soc",
-        "threat-feeds",
-        "threat-intelligence",
-        "threat-map"
+        "javascript",
+        "rwanda",
+        "website"
       ],
       "stars": 0,
       "archived": false,
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-08T05:27:52Z",
-      "updatedAt": "2026-11-13T00:41:21Z",
-      "createdAt": "2025-06-06T09:23:47Z",
-      "openPRs": 3,
+      "pushedAt": "2026-12-08T20:11:50Z",
+      "updatedAt": "2026-11-24T16:33:58Z",
+      "createdAt": "2026-11-24T16:33:41Z",
+      "openPRs": 2,
       "pulls": [
         {
-          "number": 15,
-          "title": "security: require draft review for generated SOC updates",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-23T07:24:22Z",
-          "draft": true
-        },
-        {
-          "number": 14,
-          "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
+          "number": 2,
+          "title": "Bump actions/setup-node from 4 to 7",
+          "url": "https://github.com/Arnold-RG/arnova-group/pull/2",
           "author": "automation",
-          "createdAt": "2026-11-19T13:17:10Z",
+          "createdAt": "2026-11-24T16:34:35Z",
           "draft": false
         },
         {
-          "number": 13,
-          "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
+          "number": 1,
+          "title": "Bump actions/checkout from 4 to 7",
+          "url": "https://github.com/Arnold-RG/arnova-group/pull/1",
           "author": "automation",
-          "createdAt": "2026-11-19T13:17:07Z",
+          "createdAt": "2026-11-24T16:34:31Z",
           "draft": false
         }
       ],
@@ -63,87 +52,213 @@
       "issues": [],
       "commits": [
         {
-          "sha": "9a87e43",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/9a87e43dd2e17a5078ce1ee1f61900b0e7856f05",
-          "author": "automation",
-          "date": "2026-12-08T05:27:51Z"
+          "sha": "39b80ee",
+          "message": "Merge pull request #3 from Arnold-RG/add-uzi-collections-concept",
+          "url": "https://github.com/Arnold-RG/arnova-group/commit/39b80ee17286cbd9cbe5c37553fccb10fbf9cabc",
+          "author": "Arnold-RG",
+          "date": "2026-12-08T20:11:50Z"
         },
         {
-          "sha": "ad5a09e",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/ad5a09e9ebf30c51c7ba9aaae6abd0710e6708db",
-          "author": "automation",
-          "date": "2026-12-07T16:22:49Z"
+          "sha": "b344999",
+          "message": "Add the UZI Collections concept demo to the concept gallery",
+          "url": "https://github.com/Arnold-RG/arnova-group/commit/b344999fc25d70fa90d0796ac07119cab03d3fb9",
+          "author": "Arnold-RG",
+          "date": "2026-12-08T20:10:48Z"
         },
         {
-          "sha": "55d2dd7",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/55d2dd72f78cf2dced9f934da60ce51a87055e0b",
-          "author": "automation",
-          "date": "2026-12-07T04:18:06Z"
-        },
-        {
-          "sha": "6174277",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/61742774856e49cce010d7d405287128292c9caf",
-          "author": "automation",
-          "date": "2026-12-06T22:57:32Z"
-        },
-        {
-          "sha": "81fdb69",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/81fdb69fe9bf0ca2d53d761b6201bac62cdc840f",
-          "author": "automation",
-          "date": "2026-12-06T16:36:52Z"
-        },
-        {
-          "sha": "654bda1",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/654bda1a234645643c29d4a7f3dd76255a6dcadc",
-          "author": "automation",
-          "date": "2026-12-06T07:37:53Z"
-        },
-        {
-          "sha": "4c048f0",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/4c048f0cfb80a329eda67c1d8fed77154b276b44",
-          "author": "automation",
-          "date": "2026-12-06T00:08:17Z"
-        },
-        {
-          "sha": "fd5294d",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/fd5294dbd67842a64ecb262e1d4beb9bf4ef5912",
-          "author": "automation",
-          "date": "2026-12-05T18:02:11Z"
+          "sha": "6cfc67a",
+          "message": "What's new: Arnova Group Agency site, clean start",
+          "url": "https://github.com/Arnold-RG/arnova-group/commit/6cfc67ad68f88e0a1b344b413e9036903ce5b9aa",
+          "author": "Arnold-RG",
+          "date": "2026-11-24T16:33:30Z"
         }
       ],
       "ci": {
-        "name": "Push on main",
+        "name": "pages build and deployment",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/47994460074",
+        "url": "https://github.com/Arnold-RG/arnova-group/actions/runs/48150935862",
         "branch": "main",
-        "createdAt": "2026-12-08T05:27:54Z"
+        "createdAt": "2026-12-08T20:11:53Z"
       },
       "pages": {
         "status": "built",
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "source": "workflow"
+        "url": "https://arnold-rg.github.io/arnova-group/",
+        "source": "legacy"
       },
       "deploy": {
         "environment": "github-pages",
         "state": "success",
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "createdAt": "2026-11-19T13:18:25Z"
+        "url": "https://arnold-rg.github.io/arnova-group/",
+        "createdAt": "2026-12-08T20:12:03Z"
       },
       "site": {
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "url": "https://arnold-rg.github.io/arnova-group/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:52.164Z"
+        "checkedAt": "2026-12-08T23:31:55.937Z"
+      }
+    },
+    {
+      "name": "uzi-collections-demo",
+      "fullName": "Arnold-RG/uzi-collections-demo",
+      "description": "Unofficial concept website demo for UZI Collections, a Kigali clothing store and design studio in Kicukiro, by Arnova Group.",
+      "url": "https://github.com/Arnold-RG/uzi-collections-demo",
+      "homepage": "https://arnold-rg.github.io/uzi-collections-demo/",
+      "language": "CSS",
+      "topics": [
+        "clothing-store",
+        "concept-demo",
+        "css",
+        "fashion",
+        "github-pages",
+        "html",
+        "kigali",
+        "rwanda"
+      ],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-08T20:00:42Z",
+      "updatedAt": "2026-12-08T20:00:55Z",
+      "createdAt": "2026-12-08T20:00:29Z",
+      "openPRs": 0,
+      "pulls": [],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "d04d505",
+          "message": "UZI Collections concept demo with runway hero",
+          "url": "https://github.com/Arnold-RG/uzi-collections-demo/commit/d04d505b2f51a2897447fa9749a1de2f3e42eb1d",
+          "author": "Arnold-RG",
+          "date": "2026-12-08T20:00:41Z"
+        }
+      ],
+      "ci": {
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/uzi-collections-demo/actions/runs/48148801802",
+        "branch": "main",
+        "createdAt": "2026-12-08T20:00:56Z"
+      },
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/uzi-collections-demo/",
+        "source": "legacy"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/uzi-collections-demo/",
+        "createdAt": "2026-12-08T20:01:13Z"
+      },
+      "site": {
+        "url": "https://arnold-rg.github.io/uzi-collections-demo/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-08T23:31:56.433Z"
+      }
+    },
+    {
+      "name": "our-money-hub",
+      "fullName": "Arnold-RG/our-money-hub",
+      "description": "",
+      "url": "https://github.com/Arnold-RG/our-money-hub",
+      "homepage": "https://arnova-omh-live.onrender.com/",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-08T18:29:58Z",
+      "updatedAt": "2026-12-05T19:33:01Z",
+      "createdAt": "2026-11-25T09:32:36Z",
+      "openPRs": 0,
+      "pulls": [],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "2ff12f3",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/2ff12f34a7dffb2197ab058cc6f68260cee92859",
+          "author": "automation",
+          "date": "2026-12-08T18:29:57Z"
+        },
+        {
+          "sha": "73a2ba6",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/73a2ba68f962d47caa05839be4f443feae920b3e",
+          "author": "automation",
+          "date": "2026-12-08T02:02:07Z"
+        },
+        {
+          "sha": "b7c0705",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/b7c070526913de6521984a48536d67d218aa87e9",
+          "author": "automation",
+          "date": "2026-12-07T08:16:13Z"
+        },
+        {
+          "sha": "72ff6de",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/72ff6de13cd1f4cc65fdb53fa128fd6012bf8c50",
+          "author": "automation",
+          "date": "2026-12-06T20:33:30Z"
+        },
+        {
+          "sha": "87f191f",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/87f191fbfe4830e9a086e5d2b09cd43327d831f5",
+          "author": "automation",
+          "date": "2026-12-06T07:36:59Z"
+        },
+        {
+          "sha": "55f574b",
+          "message": "Merge pull request #4 from Arnold-RG/omh-fx-fix-2026-12-05",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/55f574bce8f9ede3b27e2329f3c76949c796e7f6",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T20:31:20Z"
+        },
+        {
+          "sha": "92f6510",
+          "message": "Convert every amount when the display currency changes",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/92f65103a336db5c9c6f7ae8d57ad71e3265338f",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T20:03:07Z"
+        },
+        {
+          "sha": "72bc1f3",
+          "message": "Merge pull request #3 from Arnold-RG/omh-clay-2026-12-05",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/72bc1f3c160b435238733733e0ecfe9513e7a145",
+          "author": "Arnold-RG",
+          "date": "2026-12-05T19:45:49Z"
+        }
+      ],
+      "ci": {
+        "name": "Refresh rate snapshot",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/48130860911",
+        "branch": "main",
+        "createdAt": "2026-12-08T18:29:44Z"
+      },
+      "pages": null,
+      "deploy": null,
+      "site": {
+        "url": "https://arnova-omh-live.onrender.com/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-08T23:31:57.126Z"
       }
     },
     {
@@ -167,7 +282,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-08T04:23:14Z",
+      "pushedAt": "2026-12-08T18:24:26Z",
       "updatedAt": "2026-11-14T15:17:12Z",
       "createdAt": "2026-09-20T20:56:34Z",
       "openPRs": 5,
@@ -217,6 +332,13 @@
       "issues": [],
       "commits": [
         {
+          "sha": "9648025",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/9648025fb6b96267c9604dac08a1c379ca3bc5a7",
+          "author": "Arnold-RG",
+          "date": "2026-12-08T18:24:24Z"
+        },
+        {
           "sha": "dc28b62",
           "message": "Update repository index",
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/dc28b6264ac52e05c60e41c7c5c6c76bf45d22ee",
@@ -264,22 +386,15 @@
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/cb7ff3045601f8e8c4015f64c12319fcb3b9d9d1",
           "author": "Arnold-RG",
           "date": "2026-12-05T11:56:36Z"
-        },
-        {
-          "sha": "92d6a16",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/92d6a16fd813a2267b08de79092105bfccd63ce8",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T02:54:43Z"
         }
       ],
       "ci": {
-        "name": "Update profile dashboard",
+        "name": "pages build and deployment",
         "status": "completed",
-        "conclusion": "skipped",
-        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/47997781887",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/48129809822",
         "branch": "main",
-        "createdAt": "2026-12-08T05:53:31Z"
+        "createdAt": "2026-12-08T18:24:28Z"
       },
       "pages": {
         "status": "built",
@@ -290,110 +405,156 @@
         "environment": "github-pages",
         "state": "success",
         "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "createdAt": "2026-12-08T04:23:26Z"
+        "createdAt": "2026-12-08T18:24:38Z"
       },
       "site": {
         "url": "https://arnold-rg.github.io/Arnold-RG/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:52.976Z"
+        "checkedAt": "2026-12-08T23:31:57.878Z"
       }
     },
     {
-      "name": "our-money-hub",
-      "fullName": "Arnold-RG/our-money-hub",
-      "description": "",
-      "url": "https://github.com/Arnold-RG/our-money-hub",
-      "homepage": "https://arnova-omh-live.onrender.com/",
-      "language": "TypeScript",
-      "topics": [],
+      "name": "worldshield-soc",
+      "fullName": "Arnold-RG/worldshield-soc",
+      "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
+      "url": "https://github.com/Arnold-RG/worldshield-soc",
+      "homepage": "https://arnold-rg.github.io/worldshield-soc/",
+      "language": "Python",
+      "topics": [
+        "cybersecurity",
+        "dashboard",
+        "github-actions",
+        "html",
+        "incident-response",
+        "open-source-intelligence",
+        "security-operations",
+        "soc",
+        "threat-feeds",
+        "threat-intelligence",
+        "threat-map"
+      ],
       "stars": 0,
       "archived": false,
       "fork": false,
-      "hasPages": false,
+      "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-08T02:02:08Z",
-      "updatedAt": "2026-12-05T19:33:01Z",
-      "createdAt": "2026-11-25T09:32:36Z",
-      "openPRs": 0,
-      "pulls": [],
+      "pushedAt": "2026-12-08T17:13:36Z",
+      "updatedAt": "2026-11-13T00:41:21Z",
+      "createdAt": "2025-06-06T09:23:47Z",
+      "openPRs": 3,
+      "pulls": [
+        {
+          "number": 15,
+          "title": "security: require draft review for generated SOC updates",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-23T07:24:22Z",
+          "draft": true
+        },
+        {
+          "number": 14,
+          "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:10Z",
+          "draft": false
+        },
+        {
+          "number": 13,
+          "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:07Z",
+          "draft": false
+        }
+      ],
       "openIssues": 0,
       "issues": [],
       "commits": [
         {
-          "sha": "73a2ba6",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/73a2ba68f962d47caa05839be4f443feae920b3e",
+          "sha": "7ce7923",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/7ce792338082cdf2cd296778804bb8a8481121f4",
           "author": "automation",
-          "date": "2026-12-08T02:02:07Z"
+          "date": "2026-12-08T17:13:35Z"
         },
         {
-          "sha": "b7c0705",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/b7c070526913de6521984a48536d67d218aa87e9",
+          "sha": "9a87e43",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/9a87e43dd2e17a5078ce1ee1f61900b0e7856f05",
           "author": "automation",
-          "date": "2026-12-07T08:16:13Z"
+          "date": "2026-12-08T05:27:51Z"
         },
         {
-          "sha": "72ff6de",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/72ff6de13cd1f4cc65fdb53fa128fd6012bf8c50",
+          "sha": "ad5a09e",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/ad5a09e9ebf30c51c7ba9aaae6abd0710e6708db",
           "author": "automation",
-          "date": "2026-12-06T20:33:30Z"
+          "date": "2026-12-07T16:22:49Z"
         },
         {
-          "sha": "87f191f",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/87f191fbfe4830e9a086e5d2b09cd43327d831f5",
+          "sha": "55d2dd7",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/55d2dd72f78cf2dced9f934da60ce51a87055e0b",
           "author": "automation",
-          "date": "2026-12-06T07:36:59Z"
+          "date": "2026-12-07T04:18:06Z"
         },
         {
-          "sha": "55f574b",
-          "message": "Merge pull request #4 from Arnold-RG/omh-fx-fix-2026-12-05",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/55f574bce8f9ede3b27e2329f3c76949c796e7f6",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T20:31:20Z"
+          "sha": "6174277",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/61742774856e49cce010d7d405287128292c9caf",
+          "author": "automation",
+          "date": "2026-12-06T22:57:32Z"
         },
         {
-          "sha": "92f6510",
-          "message": "Convert every amount when the display currency changes",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/92f65103a336db5c9c6f7ae8d57ad71e3265338f",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T20:03:07Z"
+          "sha": "81fdb69",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/81fdb69fe9bf0ca2d53d761b6201bac62cdc840f",
+          "author": "automation",
+          "date": "2026-12-06T16:36:52Z"
         },
         {
-          "sha": "72bc1f3",
-          "message": "Merge pull request #3 from Arnold-RG/omh-clay-2026-12-05",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/72bc1f3c160b435238733733e0ecfe9513e7a145",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T19:45:49Z"
+          "sha": "654bda1",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/654bda1a234645643c29d4a7f3dd76255a6dcadc",
+          "author": "automation",
+          "date": "2026-12-06T07:37:53Z"
         },
         {
-          "sha": "fa7f4fe",
-          "message": "Restyle OMH in Emerald clay and simplify the dashboards",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/fa7f4fe06f7feef01ce4cbf38ff37136db26c52e",
-          "author": "Arnold-RG",
-          "date": "2026-12-05T19:43:16Z"
+          "sha": "4c048f0",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/4c048f0cfb80a329eda67c1d8fed77154b276b44",
+          "author": "automation",
+          "date": "2026-12-06T00:08:17Z"
         }
       ],
       "ci": {
-        "name": "Refresh rate snapshot",
+        "name": "Push on main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/47967476115",
+        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/48115685052",
         "branch": "main",
-        "createdAt": "2026-12-08T02:01:56Z"
+        "createdAt": "2026-12-08T17:13:38Z"
       },
-      "pages": null,
-      "deploy": null,
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "source": "workflow"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "createdAt": "2026-11-19T13:18:25Z"
+      },
       "site": {
-        "url": "https://arnova-omh-live.onrender.com/",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:53.612Z"
+        "checkedAt": "2026-12-08T23:31:58.458Z"
       }
     },
     {
@@ -409,7 +570,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-07T22:51:09Z",
+      "pushedAt": "2026-12-08T10:55:06Z",
       "updatedAt": "2026-12-02T23:44:12Z",
       "createdAt": "2026-11-25T09:32:29Z",
       "openPRs": 0,
@@ -417,6 +578,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "1382390",
+          "message": "What's new: refreshed the projects snapshot",
+          "url": "https://github.com/Arnold-RG/ragi/commit/1382390b251dd5fe75416fed4307af48ce0b3048",
+          "author": "automation",
+          "date": "2026-12-08T10:55:05Z"
+        },
         {
           "sha": "9dd65df",
           "message": "What's new: refreshed the projects snapshot",
@@ -465,22 +633,15 @@
           "url": "https://github.com/Arnold-RG/ragi/commit/f49bcc7bff772b0ea0ce100e96043c6c63507971",
           "author": "Arnold-RG",
           "date": "2026-12-06T01:38:47Z"
-        },
-        {
-          "sha": "76b8321",
-          "message": "Merge pull request #4 from Arnold-RG/ragi-jobs-api-url-2026-12-06",
-          "url": "https://github.com/Arnold-RG/ragi/commit/76b83215929f678899775e18c82def0c929ec610",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:19:05Z"
         }
       ],
       "ci": {
         "name": "projects-data",
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/Arnold-RG/ragi/actions/runs/48044499547",
+        "url": "https://github.com/Arnold-RG/ragi/actions/runs/48187550456",
         "branch": "main",
-        "createdAt": "2026-12-08T10:54:45Z"
+        "createdAt": "2026-12-08T23:31:48Z"
       },
       "pages": null,
       "deploy": null,
@@ -489,7 +650,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:54.431Z"
+        "checkedAt": "2026-12-08T23:31:59.054Z"
       }
     },
     {
@@ -687,7 +848,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:55.334Z"
+        "checkedAt": "2026-12-08T23:31:59.984Z"
       }
     },
     {
@@ -835,7 +996,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:56.032Z"
+        "checkedAt": "2026-12-08T23:32:00.685Z"
       }
     },
     {
@@ -964,7 +1125,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:56.634Z"
+        "checkedAt": "2026-12-08T23:32:01.284Z"
       }
     },
     {
@@ -1103,7 +1264,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:57.254Z"
+        "checkedAt": "2026-12-08T23:32:01.927Z"
       }
     },
     {
@@ -1229,7 +1390,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:57.917Z"
+        "checkedAt": "2026-12-08T23:32:02.493Z"
       }
     },
     {
@@ -1327,88 +1488,6 @@
       "pages": null,
       "deploy": null,
       "site": null
-    },
-    {
-      "name": "arnova-group",
-      "fullName": "Arnold-RG/arnova-group",
-      "description": "Websites, mobile apps, Google Maps profile and search visibility for businesses in Rwanda and Africa",
-      "url": "https://github.com/Arnold-RG/arnova-group",
-      "homepage": "https://arnold-rg.github.io/arnova-group/",
-      "language": "CSS",
-      "topics": [
-        "africa",
-        "agency",
-        "css",
-        "github-pages",
-        "html",
-        "javascript",
-        "rwanda",
-        "website"
-      ],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": true,
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-24T16:34:33Z",
-      "updatedAt": "2026-11-24T16:33:58Z",
-      "createdAt": "2026-11-24T16:33:41Z",
-      "openPRs": 2,
-      "pulls": [
-        {
-          "number": 2,
-          "title": "Bump actions/setup-node from 4 to 7",
-          "url": "https://github.com/Arnold-RG/arnova-group/pull/2",
-          "author": "automation",
-          "createdAt": "2026-11-24T16:34:35Z",
-          "draft": false
-        },
-        {
-          "number": 1,
-          "title": "Bump actions/checkout from 4 to 7",
-          "url": "https://github.com/Arnold-RG/arnova-group/pull/1",
-          "author": "automation",
-          "createdAt": "2026-11-24T16:34:31Z",
-          "draft": false
-        }
-      ],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "6cfc67a",
-          "message": "What's new: Arnova Group Agency site, clean start",
-          "url": "https://github.com/Arnold-RG/arnova-group/commit/6cfc67ad68f88e0a1b344b413e9036903ce5b9aa",
-          "author": "Arnold-RG",
-          "date": "2026-11-24T16:33:30Z"
-        }
-      ],
-      "ci": {
-        "name": "github_actions in /. - Update #1763827769",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/arnova-group/actions/runs/47769767964",
-        "branch": "main",
-        "createdAt": "2026-12-07T07:11:06Z"
-      },
-      "pages": {
-        "status": "built",
-        "url": "https://arnold-rg.github.io/arnova-group/",
-        "source": "legacy"
-      },
-      "deploy": {
-        "environment": "github-pages",
-        "state": "success",
-        "url": "https://arnold-rg.github.io/arnova-group/",
-        "createdAt": "2026-11-24T16:41:13Z"
-      },
-      "site": {
-        "url": "https://arnold-rg.github.io/arnova-group/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-08T10:54:59.177Z"
-      }
     },
     {
       "name": "elvora",
@@ -1594,7 +1673,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:54:59.866Z"
+        "checkedAt": "2026-12-08T23:32:03.762Z"
       }
     },
     {
@@ -1723,7 +1802,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:55:00.560Z"
+        "checkedAt": "2026-12-08T23:32:04.385Z"
       }
     },
     {
@@ -2313,7 +2392,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:55:03.328Z"
+        "checkedAt": "2026-12-08T23:32:06.715Z"
       }
     },
     {
@@ -2435,7 +2514,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:55:04.014Z"
+        "checkedAt": "2026-12-08T23:32:07.310Z"
       }
     },
     {
@@ -2584,7 +2663,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-08T10:55:04.655Z"
+        "checkedAt": "2026-12-08T23:32:07.917Z"
       }
     }
   ]
