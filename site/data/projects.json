@@ -1,9 +1,349 @@
 {
   "schema": 1,
   "owner": "Arnold-RG",
-  "generatedAt": "2026-12-17T09:46:38.040Z",
+  "generatedAt": "2026-12-17T17:55:35.452Z",
   "source": "snapshot",
   "repos": [
+    {
+      "name": "worldshield-soc",
+      "fullName": "Arnold-RG/worldshield-soc",
+      "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
+      "url": "https://github.com/Arnold-RG/worldshield-soc",
+      "homepage": "https://arnold-rg.github.io/worldshield-soc/",
+      "language": "Python",
+      "topics": [
+        "cybersecurity",
+        "dashboard",
+        "github-actions",
+        "html",
+        "incident-response",
+        "open-source-intelligence",
+        "security-operations",
+        "soc",
+        "threat-feeds",
+        "threat-intelligence",
+        "threat-map"
+      ],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-17T16:57:32Z",
+      "updatedAt": "2026-11-13T00:41:21Z",
+      "createdAt": "2025-06-06T09:23:47Z",
+      "openPRs": 3,
+      "pulls": [
+        {
+          "number": 15,
+          "title": "security: require draft review for generated SOC updates",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-23T07:24:22Z",
+          "draft": true
+        },
+        {
+          "number": 14,
+          "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:10Z",
+          "draft": false
+        },
+        {
+          "number": 13,
+          "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:07Z",
+          "draft": false
+        }
+      ],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "6be1a41",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/6be1a411f6757322ac2707ec30a5aaf32030d1cd",
+          "author": "automation",
+          "date": "2026-12-17T16:57:30Z"
+        },
+        {
+          "sha": "45ac93d",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/45ac93d3ab0649eff0fe6ebe8d98461d9c6b4e84",
+          "author": "automation",
+          "date": "2026-12-17T10:36:42Z"
+        },
+        {
+          "sha": "9c189a9",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/9c189a9aa5b2806d1f75e4433977715a98601c33",
+          "author": "automation",
+          "date": "2026-12-17T03:33:40Z"
+        },
+        {
+          "sha": "587914d",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/587914d1c7ea7e51ea3bb39c77bd1e700d4a07c8",
+          "author": "automation",
+          "date": "2026-12-16T23:36:12Z"
+        },
+        {
+          "sha": "ca770df",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/ca770df0c01547c16eae5444ca4df25d3d5d133e",
+          "author": "automation",
+          "date": "2026-12-16T17:37:31Z"
+        },
+        {
+          "sha": "33141d9",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/33141d9540cfec312f15f71d2ad01348c3bc094b",
+          "author": "automation",
+          "date": "2026-12-16T06:35:09Z"
+        },
+        {
+          "sha": "acb7eb6",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/acb7eb6f8df21decfb228a1ee357107051c412a0",
+          "author": "automation",
+          "date": "2026-12-15T13:03:03Z"
+        },
+        {
+          "sha": "2612686",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/26126862f0e8e423039455ba7b0ecb9390b32211",
+          "author": "automation",
+          "date": "2026-12-14T16:23:48Z"
+        }
+      ],
+      "ci": {
+        "name": "Push on main",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/50107503574",
+        "branch": "main",
+        "createdAt": "2026-12-17T16:57:35Z"
+      },
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "source": "workflow"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "createdAt": "2026-11-19T13:18:25Z"
+      },
+      "site": {
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-17T17:55:20.562Z"
+      }
+    },
+    {
+      "name": "2daymovie",
+      "fullName": "Arnold-RG/2daymovie",
+      "description": "2DayMovie: a Netflix-style site to watch full movies, series, kids' shows, cartoons and nature documentaries free through official YouTube embeds, plus upcoming trailers.",
+      "url": "https://github.com/Arnold-RG/2daymovie",
+      "homepage": "https://twodaymovie-site.onrender.com/",
+      "language": "HTML",
+      "topics": [
+        "docker",
+        "flask",
+        "github-pages",
+        "movies",
+        "netflix-style",
+        "python",
+        "render",
+        "static-site",
+        "streaming",
+        "trailers",
+        "youtube-embed"
+      ],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-17T16:44:10Z",
+      "updatedAt": "2026-11-21T00:45:00Z",
+      "createdAt": "2026-09-25T06:55:45Z",
+      "openPRs": 12,
+      "pulls": [
+        {
+          "number": 53,
+          "title": "Update yt-dlp requirement from >=2026.10.26 to >=2026.12.12",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/53",
+          "author": "automation",
+          "createdAt": "2026-12-17T16:44:03Z",
+          "draft": false
+        },
+        {
+          "number": 45,
+          "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.0",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/45",
+          "author": "automation",
+          "createdAt": "2026-11-26T16:44:55Z",
+          "draft": false
+        },
+        {
+          "number": 44,
+          "title": "Bump actions/setup-python from 5.6.0 to 7.1.0",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/44",
+          "author": "automation",
+          "createdAt": "2026-11-26T16:44:52Z",
+          "draft": false
+        },
+        {
+          "number": 43,
+          "title": "Bump actions/deploy-pages from 4.0.5 to 5.0.1",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/43",
+          "author": "automation",
+          "createdAt": "2026-11-26T16:44:48Z",
+          "draft": false
+        },
+        {
+          "number": 42,
+          "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/42",
+          "author": "automation",
+          "createdAt": "2026-11-26T16:44:45Z",
+          "draft": false
+        },
+        {
+          "number": 36,
+          "title": "Hero carousel: clip-length timing, sound toggle, brightness, reduced motion",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/36",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T21:44:44Z",
+          "draft": false
+        },
+        {
+          "number": 34,
+          "title": "WIP: Today Movies cinematic rebuild, release radar and safer embeds",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/34",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T21:19:37Z",
+          "draft": true
+        },
+        {
+          "number": 29,
+          "title": "Development/streaming rebuild",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/29",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T12:28:24Z",
+          "draft": false
+        },
+        {
+          "number": 24,
+          "title": "Security: protect local monitoring credentials and endpoints",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/24",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-20T07:16:49Z",
+          "draft": true
+        },
+        {
+          "number": 20,
+          "title": "Bump prometheus-client from 0.21.1 to 0.26.0",
+          "url": "https://github.com/Arnold-RG/2daymovie/pull/20",
+          "author": "automation",
+          "createdAt": "2026-11-19T16:45:13Z",
+          "draft": false
+        }
+      ],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "857922b",
+          "message": "Merge pull request #51 from Arnold-RG/feat/marimar-french-complete-2026-12-06",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/857922b1bfcedad2114353fe33b558d55b419a47",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T22:51:09Z"
+        },
+        {
+          "sha": "38b14ed",
+          "message": "Add 36 French Marimar episodes (Novelas Avenue); remove recap videos and chapter-level duplicates",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/38b14ede11c40f364161698a92e88545ea094b45",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T22:40:43Z"
+        },
+        {
+          "sha": "6c2af8b",
+          "message": "Merge pull request #50 from Arnold-RG/feat/marimar-french-2026-12-06",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/6c2af8bb56e4f75b52386aaacb7f286347bc4fee",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T03:44:53Z"
+        },
+        {
+          "sha": "0c541c3",
+          "message": "Add six missing French Marimar episodes to the catalog",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/0c541c351462b5ec62ee6a4b9d22a5169d0c6747",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T03:34:52Z"
+        },
+        {
+          "sha": "c2f978b",
+          "message": "Merge pull request #49 from Arnold-RG/feat/youtube-player-2026-12-06",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/c2f978b5166b69ec2d4c0a351bb19aeac00048fe",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:52:20Z"
+        },
+        {
+          "sha": "971ba5e",
+          "message": "Use the standard YouTube player instead of the privacy-mode embed",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/971ba5e05598db74bc1ea10f77d3e8ff56d396e3",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:42:25Z"
+        },
+        {
+          "sha": "1685e14",
+          "message": "Merge pull request #48 from Arnold-RG/feat/simple-header-2026-12-06",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/1685e14438d71041573958150df56757ee13bd2f",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:39:39Z"
+        },
+        {
+          "sha": "5e4414e",
+          "message": "Simplify the header to the 2DayMovie title and search only",
+          "url": "https://github.com/Arnold-RG/2daymovie/commit/5e4414ef848644b7769b38485c569075a75f6bd0",
+          "author": "Arnold-RG",
+          "date": "2026-12-06T01:26:39Z"
+        }
+      ],
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/2daymovie/actions/runs/50104683727",
+        "branch": "dependabot/pip/yt-dlp-gte-2026.12.12",
+        "createdAt": "2026-12-17T16:44:09Z"
+      },
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/2daymovie/",
+        "source": "legacy"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/2daymovie/",
+        "createdAt": "2026-12-06T22:51:22Z"
+      },
+      "site": {
+        "url": "https://twodaymovie-site.onrender.com/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-17T17:55:21.409Z"
+      }
+    },
     {
       "name": "our-money-hub",
       "fullName": "Arnold-RG/our-money-hub",
@@ -17,7 +357,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-17T05:54:04Z",
+      "pushedAt": "2026-12-17T13:08:15Z",
       "updatedAt": "2026-12-05T19:33:01Z",
       "createdAt": "2026-11-25T09:32:36Z",
       "openPRs": 0,
@@ -25,6 +365,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "4e0fe4d",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/4e0fe4d35368d619db434c3e361b2a8f1fc844df",
+          "author": "automation",
+          "date": "2026-12-17T13:08:14Z"
+        },
         {
           "sha": "6dd882e",
           "message": "Refresh exchange rate snapshot",
@@ -73,22 +420,15 @@
           "url": "https://github.com/Arnold-RG/our-money-hub/commit/b3ff45fc2396a118e7d869aba85724494ec223d1",
           "author": "automation",
           "date": "2026-12-13T04:29:06Z"
-        },
-        {
-          "sha": "8ddf7ba",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/8ddf7ba49ee748bd5c555ac7ce96dcfdfe8293ee",
-          "author": "automation",
-          "date": "2026-12-12T09:37:20Z"
         }
       ],
       "ci": {
         "name": "Refresh rate snapshot",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/49987366433",
+        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/50060132610",
         "branch": "main",
-        "createdAt": "2026-12-17T05:53:50Z"
+        "createdAt": "2026-12-17T13:08:01Z"
       },
       "pages": null,
       "deploy": null,
@@ -97,7 +437,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:23.359Z"
+        "checkedAt": "2026-12-17T17:55:21.939Z"
       }
     },
     {
@@ -121,7 +461,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-17T05:51:20Z",
+      "pushedAt": "2026-12-17T13:02:01Z",
       "updatedAt": "2026-11-14T15:17:12Z",
       "createdAt": "2026-09-20T20:56:34Z",
       "openPRs": 5,
@@ -171,6 +511,13 @@
       "issues": [],
       "commits": [
         {
+          "sha": "d1a9ca2",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/d1a9ca209164cf3bd30110971766fb75b9534b02",
+          "author": "Arnold-RG",
+          "date": "2026-12-17T13:02:00Z"
+        },
+        {
           "sha": "7903038",
           "message": "Update repository index",
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/7903038be6d5525472060c353390b4e9d4b8885a",
@@ -218,22 +565,15 @@
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/6db73a69b256a87fbb16858510dc843478079884",
           "author": "Arnold-RG",
           "date": "2026-12-13T21:34:20Z"
-        },
-        {
-          "sha": "26876dc",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/26876dc8677cec8a97a68ff55e7769f952e0d8a0",
-          "author": "Arnold-RG",
-          "date": "2026-12-13T05:57:56Z"
         }
       ],
       "ci": {
         "name": "pages build and deployment",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/49987035299",
+        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/50058997090",
         "branch": "main",
-        "createdAt": "2026-12-17T05:51:22Z"
+        "createdAt": "2026-12-17T13:02:03Z"
       },
       "pages": {
         "status": "built",
@@ -244,156 +584,14 @@
         "environment": "github-pages",
         "state": "success",
         "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "createdAt": "2026-12-17T05:51:33Z"
+        "createdAt": "2026-12-17T13:02:25Z"
       },
       "site": {
         "url": "https://arnold-rg.github.io/Arnold-RG/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:24.175Z"
-      }
-    },
-    {
-      "name": "worldshield-soc",
-      "fullName": "Arnold-RG/worldshield-soc",
-      "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
-      "url": "https://github.com/Arnold-RG/worldshield-soc",
-      "homepage": "https://arnold-rg.github.io/worldshield-soc/",
-      "language": "Python",
-      "topics": [
-        "cybersecurity",
-        "dashboard",
-        "github-actions",
-        "html",
-        "incident-response",
-        "open-source-intelligence",
-        "security-operations",
-        "soc",
-        "threat-feeds",
-        "threat-intelligence",
-        "threat-map"
-      ],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": true,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-17T03:33:41Z",
-      "updatedAt": "2026-11-13T00:41:21Z",
-      "createdAt": "2025-06-06T09:23:47Z",
-      "openPRs": 3,
-      "pulls": [
-        {
-          "number": 15,
-          "title": "security: require draft review for generated SOC updates",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-23T07:24:22Z",
-          "draft": true
-        },
-        {
-          "number": 14,
-          "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
-          "author": "automation",
-          "createdAt": "2026-11-19T13:17:10Z",
-          "draft": false
-        },
-        {
-          "number": 13,
-          "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
-          "author": "automation",
-          "createdAt": "2026-11-19T13:17:07Z",
-          "draft": false
-        }
-      ],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "9c189a9",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/9c189a9aa5b2806d1f75e4433977715a98601c33",
-          "author": "automation",
-          "date": "2026-12-17T03:33:40Z"
-        },
-        {
-          "sha": "587914d",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/587914d1c7ea7e51ea3bb39c77bd1e700d4a07c8",
-          "author": "automation",
-          "date": "2026-12-16T23:36:12Z"
-        },
-        {
-          "sha": "ca770df",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/ca770df0c01547c16eae5444ca4df25d3d5d133e",
-          "author": "automation",
-          "date": "2026-12-16T17:37:31Z"
-        },
-        {
-          "sha": "33141d9",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/33141d9540cfec312f15f71d2ad01348c3bc094b",
-          "author": "automation",
-          "date": "2026-12-16T06:35:09Z"
-        },
-        {
-          "sha": "acb7eb6",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/acb7eb6f8df21decfb228a1ee357107051c412a0",
-          "author": "automation",
-          "date": "2026-12-15T13:03:03Z"
-        },
-        {
-          "sha": "2612686",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/26126862f0e8e423039455ba7b0ecb9390b32211",
-          "author": "automation",
-          "date": "2026-12-14T16:23:48Z"
-        },
-        {
-          "sha": "740ec38",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/740ec38cabf9245ef0ad5bff8117e95880869c87",
-          "author": "automation",
-          "date": "2026-12-14T01:22:57Z"
-        },
-        {
-          "sha": "7c7b2c9",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/7c7b2c958f94161befa2b36171bdd002dac2d236",
-          "author": "automation",
-          "date": "2026-12-13T09:41:13Z"
-        }
-      ],
-      "ci": {
-        "name": "Push on main",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/49968655298",
-        "branch": "main",
-        "createdAt": "2026-12-17T03:33:43Z"
-      },
-      "pages": {
-        "status": "built",
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "source": "workflow"
-      },
-      "deploy": {
-        "environment": "github-pages",
-        "state": "success",
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "createdAt": "2026-11-19T13:18:25Z"
-      },
-      "site": {
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-17T09:46:25.102Z"
+        "checkedAt": "2026-12-17T17:55:22.807Z"
       }
     },
     {
@@ -409,7 +607,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-17T01:47:28Z",
+      "pushedAt": "2026-12-17T09:46:39Z",
       "updatedAt": "2026-12-02T23:44:12Z",
       "createdAt": "2026-11-25T09:32:29Z",
       "openPRs": 0,
@@ -417,6 +615,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "07bc21c",
+          "message": "What's new: refreshed the projects snapshot",
+          "url": "https://github.com/Arnold-RG/ragi/commit/07bc21c32e2f259d3dd64cb8b94311e1a47f23ba",
+          "author": "automation",
+          "date": "2026-12-17T09:46:38Z"
+        },
         {
           "sha": "9dbc490",
           "message": "What's new: refreshed the projects snapshot",
@@ -465,22 +670,15 @@
           "url": "https://github.com/Arnold-RG/ragi/commit/f1c68af34fb3ccd79f6dee866232d6967dfc9252",
           "author": "automation",
           "date": "2026-12-13T07:33:48Z"
-        },
-        {
-          "sha": "3730619",
-          "message": "What's new: refreshed the projects snapshot",
-          "url": "https://github.com/Arnold-RG/ragi/commit/3730619bad1e4a4daf2f8d349bb508fdec4edd09",
-          "author": "automation",
-          "date": "2026-12-12T18:08:57Z"
         }
       ],
       "ci": {
         "name": "projects-data",
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/Arnold-RG/ragi/actions/runs/50023996313",
+        "url": "https://github.com/Arnold-RG/ragi/actions/runs/50119544149",
         "branch": "main",
-        "createdAt": "2026-12-17T09:46:14Z"
+        "createdAt": "2026-12-17T17:55:01Z"
       },
       "pages": null,
       "deploy": null,
@@ -489,7 +687,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:25.551Z"
+        "checkedAt": "2026-12-17T17:55:23.272Z"
       }
     },
     {
@@ -637,205 +835,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:26.417Z"
-      }
-    },
-    {
-      "name": "2daymovie",
-      "fullName": "Arnold-RG/2daymovie",
-      "description": "2DayMovie: a Netflix-style site to watch full movies, series, kids' shows, cartoons and nature documentaries free through official YouTube embeds, plus upcoming trailers.",
-      "url": "https://github.com/Arnold-RG/2daymovie",
-      "homepage": "https://twodaymovie-site.onrender.com/",
-      "language": "HTML",
-      "topics": [
-        "docker",
-        "flask",
-        "github-pages",
-        "movies",
-        "netflix-style",
-        "python",
-        "render",
-        "static-site",
-        "streaming",
-        "trailers",
-        "youtube-embed"
-      ],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": true,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-10T16:44:00Z",
-      "updatedAt": "2026-11-21T00:45:00Z",
-      "createdAt": "2026-09-25T06:55:45Z",
-      "openPRs": 12,
-      "pulls": [
-        {
-          "number": 52,
-          "title": "Update yt-dlp requirement from >=2026.10.26 to >=2026.12.6",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/52",
-          "author": "automation",
-          "createdAt": "2026-12-10T16:43:55Z",
-          "draft": false
-        },
-        {
-          "number": 45,
-          "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.0",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/45",
-          "author": "automation",
-          "createdAt": "2026-11-26T16:44:55Z",
-          "draft": false
-        },
-        {
-          "number": 44,
-          "title": "Bump actions/setup-python from 5.6.0 to 7.1.0",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/44",
-          "author": "automation",
-          "createdAt": "2026-11-26T16:44:52Z",
-          "draft": false
-        },
-        {
-          "number": 43,
-          "title": "Bump actions/deploy-pages from 4.0.5 to 5.0.1",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/43",
-          "author": "automation",
-          "createdAt": "2026-11-26T16:44:48Z",
-          "draft": false
-        },
-        {
-          "number": 42,
-          "title": "Bump actions/checkout from 4.4.0 to 7.0.1",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/42",
-          "author": "automation",
-          "createdAt": "2026-11-26T16:44:45Z",
-          "draft": false
-        },
-        {
-          "number": 36,
-          "title": "Hero carousel: clip-length timing, sound toggle, brightness, reduced motion",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/36",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T21:44:44Z",
-          "draft": false
-        },
-        {
-          "number": 34,
-          "title": "WIP: Today Movies cinematic rebuild, release radar and safer embeds",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/34",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T21:19:37Z",
-          "draft": true
-        },
-        {
-          "number": 29,
-          "title": "Development/streaming rebuild",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/29",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T12:28:24Z",
-          "draft": false
-        },
-        {
-          "number": 24,
-          "title": "Security: protect local monitoring credentials and endpoints",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/24",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-20T07:16:49Z",
-          "draft": true
-        },
-        {
-          "number": 20,
-          "title": "Bump prometheus-client from 0.21.1 to 0.26.0",
-          "url": "https://github.com/Arnold-RG/2daymovie/pull/20",
-          "author": "automation",
-          "createdAt": "2026-11-19T16:45:13Z",
-          "draft": false
-        }
-      ],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "857922b",
-          "message": "Merge pull request #51 from Arnold-RG/feat/marimar-french-complete-2026-12-06",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/857922b1bfcedad2114353fe33b558d55b419a47",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T22:51:09Z"
-        },
-        {
-          "sha": "38b14ed",
-          "message": "Add 36 French Marimar episodes (Novelas Avenue); remove recap videos and chapter-level duplicates",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/38b14ede11c40f364161698a92e88545ea094b45",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T22:40:43Z"
-        },
-        {
-          "sha": "6c2af8b",
-          "message": "Merge pull request #50 from Arnold-RG/feat/marimar-french-2026-12-06",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/6c2af8bb56e4f75b52386aaacb7f286347bc4fee",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T03:44:53Z"
-        },
-        {
-          "sha": "0c541c3",
-          "message": "Add six missing French Marimar episodes to the catalog",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/0c541c351462b5ec62ee6a4b9d22a5169d0c6747",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T03:34:52Z"
-        },
-        {
-          "sha": "c2f978b",
-          "message": "Merge pull request #49 from Arnold-RG/feat/youtube-player-2026-12-06",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/c2f978b5166b69ec2d4c0a351bb19aeac00048fe",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:52:20Z"
-        },
-        {
-          "sha": "971ba5e",
-          "message": "Use the standard YouTube player instead of the privacy-mode embed",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/971ba5e05598db74bc1ea10f77d3e8ff56d396e3",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:42:25Z"
-        },
-        {
-          "sha": "1685e14",
-          "message": "Merge pull request #48 from Arnold-RG/feat/simple-header-2026-12-06",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/1685e14438d71041573958150df56757ee13bd2f",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:39:39Z"
-        },
-        {
-          "sha": "5e4414e",
-          "message": "Simplify the header to the 2DayMovie title and search only",
-          "url": "https://github.com/Arnold-RG/2daymovie/commit/5e4414ef848644b7769b38485c569075a75f6bd0",
-          "author": "Arnold-RG",
-          "date": "2026-12-06T01:26:39Z"
-        }
-      ],
-      "ci": {
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/2daymovie/actions/runs/48596422651",
-        "branch": "dependabot/pip/yt-dlp-gte-2026.12.6",
-        "createdAt": "2026-12-10T16:44:02Z"
-      },
-      "pages": {
-        "status": "built",
-        "url": "https://arnold-rg.github.io/2daymovie/",
-        "source": "legacy"
-      },
-      "deploy": {
-        "environment": "github-pages",
-        "state": "success",
-        "url": "https://arnold-rg.github.io/2daymovie/",
-        "createdAt": "2026-12-06T22:51:22Z"
-      },
-      "site": {
-        "url": "https://twodaymovie-site.onrender.com/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-17T09:46:27.320Z"
+        "checkedAt": "2026-12-17T17:55:24.123Z"
       }
     },
     {
@@ -907,7 +907,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:27.978Z"
+        "checkedAt": "2026-12-17T17:55:24.755Z"
       }
     },
     {
@@ -1102,7 +1102,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:28.790Z"
+        "checkedAt": "2026-12-17T17:55:25.580Z"
       }
     },
     {
@@ -1198,7 +1198,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:29.564Z"
+        "checkedAt": "2026-12-17T17:55:26.428Z"
       }
     },
     {
@@ -1327,7 +1327,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:30.354Z"
+        "checkedAt": "2026-12-17T17:55:27.223Z"
       }
     },
     {
@@ -1466,7 +1466,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:31.179Z"
+        "checkedAt": "2026-12-17T17:55:28.051Z"
       }
     },
     {
@@ -1592,7 +1592,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:31.988Z"
+        "checkedAt": "2026-12-17T17:55:28.794Z"
       }
     },
     {
@@ -1817,7 +1817,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:33.434Z"
+        "checkedAt": "2026-12-17T17:55:30.350Z"
       }
     },
     {
@@ -2407,7 +2407,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:36.423Z"
+        "checkedAt": "2026-12-17T17:55:33.770Z"
       }
     },
     {
@@ -2529,7 +2529,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:37.247Z"
+        "checkedAt": "2026-12-17T17:55:34.592Z"
       }
     },
     {
@@ -2678,7 +2678,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-17T09:46:38.040Z"
+        "checkedAt": "2026-12-17T17:55:35.452Z"
       }
     }
   ]
