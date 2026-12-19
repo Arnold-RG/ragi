@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "Arnold-RG",
-  "generatedAt": "2026-12-19T19:06:56.894Z",
+  "generatedAt": "2026-12-19T23:52:06.898Z",
   "source": "snapshot",
   "repos": [
     {
@@ -29,7 +29,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-19T17:41:16Z",
+      "pushedAt": "2026-12-19T23:35:14Z",
       "updatedAt": "2026-11-13T00:41:21Z",
       "createdAt": "2025-06-06T09:23:47Z",
       "openPRs": 3,
@@ -62,6 +62,20 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "551b919",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/551b9196a8f7bf56bae483b088332aa34cc96f75",
+          "author": "automation",
+          "date": "2026-12-19T23:35:13Z"
+        },
+        {
+          "sha": "3a85787",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/3a85787c189a12a4c9dde5789d23f207b76c1211",
+          "author": "automation",
+          "date": "2026-12-19T20:33:42Z"
+        },
         {
           "sha": "e4ab2bf",
           "message": "Update the public feed cache and SOC report",
@@ -103,29 +117,15 @@
           "url": "https://github.com/Arnold-RG/worldshield-soc/commit/b59ed0711323c499890bc8ca5bb27ebc129a2fa5",
           "author": "automation",
           "date": "2026-12-18T18:08:38Z"
-        },
-        {
-          "sha": "1e190e5",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/1e190e598d1774cfc1dc9e762df64e61c84642f7",
-          "author": "automation",
-          "date": "2026-12-18T12:50:26Z"
-        },
-        {
-          "sha": "9c33b50",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/9c33b5000c2a2d8b61f3db1f5a23c269d3a42869",
-          "author": "automation",
-          "date": "2026-12-18T05:58:14Z"
         }
       ],
       "ci": {
         "name": "Push on main",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/50518745977",
+        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/50554493876",
         "branch": "main",
-        "createdAt": "2026-12-19T17:41:18Z"
+        "createdAt": "2026-12-19T23:35:16Z"
       },
       "pages": {
         "status": "built",
@@ -143,7 +143,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:45.248Z"
+        "checkedAt": "2026-12-19T23:51:55.136Z"
       }
     },
     {
@@ -159,7 +159,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-19T17:07:23Z",
+      "pushedAt": "2026-12-19T21:20:24Z",
       "updatedAt": "2026-12-05T19:33:01Z",
       "createdAt": "2026-11-25T09:32:36Z",
       "openPRs": 0,
@@ -167,6 +167,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "394cce7",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/394cce79548076e7ab7972e9217c102b93b33dd6",
+          "author": "automation",
+          "date": "2026-12-19T21:20:23Z"
+        },
         {
           "sha": "3c2a995",
           "message": "Refresh exchange rate snapshot",
@@ -215,22 +222,15 @@
           "url": "https://github.com/Arnold-RG/our-money-hub/commit/58399eb53224f929d73f01137e82f6896abe92a0",
           "author": "automation",
           "date": "2026-12-17T22:07:34Z"
-        },
-        {
-          "sha": "4e0fe4d",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/4e0fe4d35368d619db434c3e361b2a8f1fc844df",
-          "author": "automation",
-          "date": "2026-12-17T13:08:14Z"
         }
       ],
       "ci": {
         "name": "Refresh rate snapshot",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/50515158513",
+        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/50541118081",
         "branch": "main",
-        "createdAt": "2026-12-19T17:07:08Z"
+        "createdAt": "2026-12-19T21:20:09Z"
       },
       "pages": null,
       "deploy": null,
@@ -239,7 +239,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:45.742Z"
+        "checkedAt": "2026-12-19T23:51:55.636Z"
       }
     },
     {
@@ -263,7 +263,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-19T17:03:27Z",
+      "pushedAt": "2026-12-19T21:17:00Z",
       "updatedAt": "2026-11-14T15:17:12Z",
       "createdAt": "2026-09-20T20:56:34Z",
       "openPRs": 5,
@@ -313,6 +313,13 @@
       "issues": [],
       "commits": [
         {
+          "sha": "7967da5",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/7967da52874c732fede88fbbcaa6b437482b441d",
+          "author": "Arnold-RG",
+          "date": "2026-12-19T21:16:59Z"
+        },
+        {
           "sha": "bcff373",
           "message": "Update repository index",
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/bcff37356f9e839c557b065436e7d56f181cecef",
@@ -360,22 +367,15 @@
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/0f67a40cde7dd657b36365ba429ca1d7e0958946",
           "author": "Arnold-RG",
           "date": "2026-12-18T00:34:46Z"
-        },
-        {
-          "sha": "0f7523f",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/0f7523fea0a43418a4c6ecd303693ca3eb3ba9cc",
-          "author": "Arnold-RG",
-          "date": "2026-12-17T19:45:04Z"
         }
       ],
       "ci": {
         "name": "pages build and deployment",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/50514764435",
+        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/50540802775",
         "branch": "main",
-        "createdAt": "2026-12-19T17:03:28Z"
+        "createdAt": "2026-12-19T21:17:02Z"
       },
       "pages": {
         "status": "built",
@@ -386,14 +386,14 @@
         "environment": "github-pages",
         "state": "success",
         "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "createdAt": "2026-12-19T17:03:45Z"
+        "createdAt": "2026-12-19T21:17:22Z"
       },
       "site": {
         "url": "https://arnold-rg.github.io/Arnold-RG/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:46.434Z"
+        "checkedAt": "2026-12-19T23:51:56.301Z"
       }
     },
     {
@@ -409,7 +409,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-19T14:59:07Z",
+      "pushedAt": "2026-12-19T19:06:58Z",
       "updatedAt": "2026-12-02T23:44:12Z",
       "createdAt": "2026-11-25T09:32:29Z",
       "openPRs": 0,
@@ -417,6 +417,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "c870a22",
+          "message": "What's new: refreshed the projects snapshot",
+          "url": "https://github.com/Arnold-RG/ragi/commit/c870a2224ad6843d871f3b1c6db0deecd391f800",
+          "author": "automation",
+          "date": "2026-12-19T19:06:57Z"
+        },
         {
           "sha": "0ee5f68",
           "message": "What's new: refreshed the projects snapshot",
@@ -465,22 +472,15 @@
           "url": "https://github.com/Arnold-RG/ragi/commit/913194739b83fe5e6ad4a18077359bfc5ab489ec",
           "author": "automation",
           "date": "2026-12-17T22:03:38Z"
-        },
-        {
-          "sha": "358714a",
-          "message": "What's new: refreshed the projects snapshot",
-          "url": "https://github.com/Arnold-RG/ragi/commit/358714a3e3e7b8886332c52a93e93d1345ddf5b0",
-          "author": "automation",
-          "date": "2026-12-17T17:55:36Z"
         }
       ],
       "ci": {
         "name": "projects-data",
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/Arnold-RG/ragi/actions/runs/50527632633",
+        "url": "https://github.com/Arnold-RG/ragi/actions/runs/50556026123",
         "branch": "main",
-        "createdAt": "2026-12-19T19:06:33Z"
+        "createdAt": "2026-12-19T23:51:45Z"
       },
       "pages": null,
       "deploy": null,
@@ -489,7 +489,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:46.944Z"
+        "checkedAt": "2026-12-19T23:51:56.857Z"
       }
     },
     {
@@ -687,7 +687,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:47.724Z"
+        "checkedAt": "2026-12-19T23:51:57.670Z"
       }
     },
     {
@@ -835,7 +835,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:48.341Z"
+        "checkedAt": "2026-12-19T23:51:58.389Z"
       }
     },
     {
@@ -907,7 +907,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:48.805Z"
+        "checkedAt": "2026-12-19T23:51:58.815Z"
       }
     },
     {
@@ -1102,7 +1102,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:49.427Z"
+        "checkedAt": "2026-12-19T23:51:59.412Z"
       }
     },
     {
@@ -1198,7 +1198,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:50.011Z"
+        "checkedAt": "2026-12-19T23:52:00.076Z"
       }
     },
     {
@@ -1327,7 +1327,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:50.560Z"
+        "checkedAt": "2026-12-19T23:52:00.682Z"
       }
     },
     {
@@ -1466,7 +1466,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:51.202Z"
+        "checkedAt": "2026-12-19T23:52:01.281Z"
       }
     },
     {
@@ -1592,7 +1592,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:51.804Z"
+        "checkedAt": "2026-12-19T23:52:01.879Z"
       }
     },
     {
@@ -1817,7 +1817,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:52.910Z"
+        "checkedAt": "2026-12-19T23:52:03.003Z"
       }
     },
     {
@@ -2404,10 +2404,10 @@
       },
       "site": {
         "url": "https://arnold-rg.github.io/Boutique-la-difference/",
-        "ok": false,
-        "status": 503,
+        "ok": true,
+        "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:55.673Z"
+        "checkedAt": "2026-12-19T23:52:05.581Z"
       }
     },
     {
@@ -2529,7 +2529,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:56.282Z"
+        "checkedAt": "2026-12-19T23:52:06.227Z"
       }
     },
     {
@@ -2678,7 +2678,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-19T19:06:56.894Z"
+        "checkedAt": "2026-12-19T23:52:06.898Z"
       }
     }
   ]
