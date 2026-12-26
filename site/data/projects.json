@@ -1,151 +1,9 @@
 {
   "schema": 1,
   "owner": "Arnold-RG",
-  "generatedAt": "2026-12-25T18:42:35.505Z",
+  "generatedAt": "2026-12-26T01:10:25.971Z",
   "source": "snapshot",
   "repos": [
-    {
-      "name": "worldshield-soc",
-      "fullName": "Arnold-RG/worldshield-soc",
-      "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
-      "url": "https://github.com/Arnold-RG/worldshield-soc",
-      "homepage": "https://arnold-rg.github.io/worldshield-soc/",
-      "language": "Python",
-      "topics": [
-        "cybersecurity",
-        "dashboard",
-        "github-actions",
-        "html",
-        "incident-response",
-        "open-source-intelligence",
-        "security-operations",
-        "soc",
-        "threat-feeds",
-        "threat-intelligence",
-        "threat-map"
-      ],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": true,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-25T16:37:02Z",
-      "updatedAt": "2026-11-13T00:41:21Z",
-      "createdAt": "2025-06-06T09:23:47Z",
-      "openPRs": 3,
-      "pulls": [
-        {
-          "number": 15,
-          "title": "security: require draft review for generated SOC updates",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-23T07:24:22Z",
-          "draft": true
-        },
-        {
-          "number": 14,
-          "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
-          "author": "automation",
-          "createdAt": "2026-11-19T13:17:10Z",
-          "draft": false
-        },
-        {
-          "number": 13,
-          "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
-          "author": "automation",
-          "createdAt": "2026-11-19T13:17:07Z",
-          "draft": false
-        }
-      ],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "4286123",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/428612330a56d709ba28c89fb980fc2f682fa6ae",
-          "author": "automation",
-          "date": "2026-12-25T16:37:01Z"
-        },
-        {
-          "sha": "27abec3",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/27abec35de536d066ec0f5eb227b1ec9ce5f659e",
-          "author": "automation",
-          "date": "2026-12-25T09:03:07Z"
-        },
-        {
-          "sha": "6719cd7",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/6719cd79054db1aa8ab80476b59c0d6dcf28ffa2",
-          "author": "automation",
-          "date": "2026-12-25T01:53:18Z"
-        },
-        {
-          "sha": "c9a8952",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/c9a8952d423fbff8c72e295a4671afcf7026c538",
-          "author": "automation",
-          "date": "2026-12-24T21:36:34Z"
-        },
-        {
-          "sha": "2c6b785",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/2c6b785d4558d8b5db400925056c5b07697e42ba",
-          "author": "automation",
-          "date": "2026-12-24T16:31:55Z"
-        },
-        {
-          "sha": "a38bfdc",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/a38bfdc535a3b144e13e79c15d5d0748e5270c58",
-          "author": "automation",
-          "date": "2026-12-24T08:54:14Z"
-        },
-        {
-          "sha": "a837a81",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/a837a8158d1ad1b81fad6e86f968c0549f96cd72",
-          "author": "automation",
-          "date": "2026-12-24T01:57:26Z"
-        },
-        {
-          "sha": "fbde615",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/fbde615f5cac4d26b1ff5012872bb548475bbdaf",
-          "author": "automation",
-          "date": "2026-12-23T21:21:13Z"
-        }
-      ],
-      "ci": {
-        "name": "Push on main",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/51815678326",
-        "branch": "main",
-        "createdAt": "2026-12-25T16:37:04Z"
-      },
-      "pages": {
-        "status": "built",
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "source": "workflow"
-      },
-      "deploy": {
-        "environment": "github-pages",
-        "state": "success",
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "createdAt": "2026-11-19T13:18:25Z"
-      },
-      "site": {
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-25T18:42:22.183Z"
-      }
-    },
     {
       "name": "our-money-hub",
       "fullName": "Arnold-RG/our-money-hub",
@@ -159,7 +17,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-25T13:49:55Z",
+      "pushedAt": "2026-12-25T22:56:57Z",
       "updatedAt": "2026-12-05T19:33:01Z",
       "createdAt": "2026-11-25T09:32:36Z",
       "openPRs": 0,
@@ -167,6 +25,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "770aa0f",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/770aa0ff4f63b8fa31251640328e0180a8d27fcc",
+          "author": "automation",
+          "date": "2026-12-25T22:56:56Z"
+        },
         {
           "sha": "3b0866c",
           "message": "Refresh exchange rate snapshot",
@@ -215,22 +80,15 @@
           "url": "https://github.com/Arnold-RG/our-money-hub/commit/30d6fb804dcd8ac2756aff5c6be26ae6b61a9183",
           "author": "automation",
           "date": "2026-12-23T13:51:07Z"
-        },
-        {
-          "sha": "a10283a",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/a10283a10f31909502de7c295d5e9afe0c200407",
-          "author": "automation",
-          "date": "2026-12-23T06:02:15Z"
         }
       ],
       "ci": {
         "name": "Refresh rate snapshot",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/51794984921",
+        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/51860690918",
         "branch": "main",
-        "createdAt": "2026-12-25T13:49:42Z"
+        "createdAt": "2026-12-25T22:56:42Z"
       },
       "pages": null,
       "deploy": null,
@@ -239,7 +97,296 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:22.711Z"
+        "checkedAt": "2026-12-26T01:10:12.160Z"
+      }
+    },
+    {
+      "name": "worldshield-soc",
+      "fullName": "Arnold-RG/worldshield-soc",
+      "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
+      "url": "https://github.com/Arnold-RG/worldshield-soc",
+      "homepage": "https://arnold-rg.github.io/worldshield-soc/",
+      "language": "Python",
+      "topics": [
+        "cybersecurity",
+        "dashboard",
+        "github-actions",
+        "html",
+        "incident-response",
+        "open-source-intelligence",
+        "security-operations",
+        "soc",
+        "threat-feeds",
+        "threat-intelligence",
+        "threat-map"
+      ],
+      "stars": 1,
+      "archived": false,
+      "fork": false,
+      "hasPages": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-25T21:38:33Z",
+      "updatedAt": "2026-12-25T19:30:52Z",
+      "createdAt": "2025-06-06T09:23:47Z",
+      "openPRs": 3,
+      "pulls": [
+        {
+          "number": 15,
+          "title": "security: require draft review for generated SOC updates",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-23T07:24:22Z",
+          "draft": true
+        },
+        {
+          "number": 14,
+          "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:10Z",
+          "draft": false
+        },
+        {
+          "number": 13,
+          "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:07Z",
+          "draft": false
+        }
+      ],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "4f2599a",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/4f2599ae85ab85d13cc0777355aeeee00b37713c",
+          "author": "automation",
+          "date": "2026-12-25T21:38:32Z"
+        },
+        {
+          "sha": "4286123",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/428612330a56d709ba28c89fb980fc2f682fa6ae",
+          "author": "automation",
+          "date": "2026-12-25T16:37:01Z"
+        },
+        {
+          "sha": "27abec3",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/27abec35de536d066ec0f5eb227b1ec9ce5f659e",
+          "author": "automation",
+          "date": "2026-12-25T09:03:07Z"
+        },
+        {
+          "sha": "6719cd7",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/6719cd79054db1aa8ab80476b59c0d6dcf28ffa2",
+          "author": "automation",
+          "date": "2026-12-25T01:53:18Z"
+        },
+        {
+          "sha": "c9a8952",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/c9a8952d423fbff8c72e295a4671afcf7026c538",
+          "author": "automation",
+          "date": "2026-12-24T21:36:34Z"
+        },
+        {
+          "sha": "2c6b785",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/2c6b785d4558d8b5db400925056c5b07697e42ba",
+          "author": "automation",
+          "date": "2026-12-24T16:31:55Z"
+        },
+        {
+          "sha": "a38bfdc",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/a38bfdc535a3b144e13e79c15d5d0748e5270c58",
+          "author": "automation",
+          "date": "2026-12-24T08:54:14Z"
+        },
+        {
+          "sha": "a837a81",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/a837a8158d1ad1b81fad6e86f968c0549f96cd72",
+          "author": "automation",
+          "date": "2026-12-24T01:57:26Z"
+        }
+      ],
+      "ci": {
+        "name": "Push on main",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/51851790695",
+        "branch": "main",
+        "createdAt": "2026-12-25T21:38:35Z"
+      },
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "source": "workflow"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "createdAt": "2026-11-19T13:18:25Z"
+      },
+      "site": {
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-26T01:10:13.297Z"
+      }
+    },
+    {
+      "name": "hamwe",
+      "fullName": "Arnold-RG/hamwe",
+      "description": "Hamwe Tourism plans full Rwanda tours for small groups, hosted from Kigali.",
+      "url": "https://github.com/Arnold-RG/hamwe",
+      "homepage": "https://arnold-rg.github.io/hamwe/",
+      "language": "TypeScript",
+      "topics": [
+        "github-pages",
+        "kigali",
+        "rwanda",
+        "tourism",
+        "typescript",
+        "vite"
+      ],
+      "stars": 0,
+      "archived": false,
+      "fork": false,
+      "hasPages": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-25T20:43:43Z",
+      "updatedAt": "2026-11-13T11:00:25Z",
+      "createdAt": "2026-11-13T08:55:47Z",
+      "openPRs": 6,
+      "pulls": [
+        {
+          "number": 17,
+          "title": "Bump actions/upload-pages-artifact from 3.0.1 to 5.0.1",
+          "url": "https://github.com/Arnold-RG/hamwe/pull/17",
+          "author": "automation",
+          "createdAt": "2026-12-25T20:43:43Z",
+          "draft": false
+        },
+        {
+          "number": 16,
+          "title": "Bump actions/setup-node from 4 to 6",
+          "url": "https://github.com/Arnold-RG/hamwe/pull/16",
+          "author": "automation",
+          "createdAt": "2026-12-04T20:44:09Z",
+          "draft": false
+        },
+        {
+          "number": 15,
+          "title": "Bump react-router-dom from 7.18.3 to 7.18.7",
+          "url": "https://github.com/Arnold-RG/hamwe/pull/15",
+          "author": "automation",
+          "createdAt": "2026-11-27T20:45:03Z",
+          "draft": false
+        },
+        {
+          "number": 14,
+          "title": "Bump vite from 7.3.6 to 8.3.8",
+          "url": "https://github.com/Arnold-RG/hamwe/pull/14",
+          "author": "automation",
+          "createdAt": "2026-11-20T20:45:24Z",
+          "draft": false
+        },
+        {
+          "number": 13,
+          "title": "Bump react-dom from 19.3.0 to 19.3.1",
+          "url": "https://github.com/Arnold-RG/hamwe/pull/13",
+          "author": "automation",
+          "createdAt": "2026-11-20T20:45:14Z",
+          "draft": false
+        },
+        {
+          "number": 11,
+          "title": "Bump actions/checkout from 4 to 7",
+          "url": "https://github.com/Arnold-RG/hamwe/pull/11",
+          "author": "automation",
+          "createdAt": "2026-11-20T20:44:58Z",
+          "draft": false
+        }
+      ],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "435720f",
+          "message": "Remove planning-only roadmap; prioritize implemented changes",
+          "url": "https://github.com/Arnold-RG/hamwe/commit/435720ffad64147553467f1ee25929732444cbc4",
+          "author": "Arnold-RG",
+          "date": "2026-11-19T13:19:23Z"
+        },
+        {
+          "sha": "947cebd",
+          "message": "Add detailed README for architecture, safe setup, quality and operations",
+          "url": "https://github.com/Arnold-RG/hamwe/commit/947cebd6e1153114c4ad271635a4b799a9dc1072",
+          "author": "Arnold-RG",
+          "date": "2026-11-19T13:07:32Z"
+        },
+        {
+          "sha": "3ce27c8",
+          "message": "Check Hamwe frontend compilation on Linux Windows macOS and document mobile support",
+          "url": "https://github.com/Arnold-RG/hamwe/commit/3ce27c84dc36e430b608ec2417a63cc9fc3d8c41",
+          "author": "Arnold-RG",
+          "date": "2026-11-19T11:39:08Z"
+        },
+        {
+          "sha": "cf70f86",
+          "message": "Remove private brand mention from Hamwe stylesheet to satisfy publication gate",
+          "url": "https://github.com/Arnold-RG/hamwe/commit/cf70f86f977e2093c961d24df42fd61335de87f6",
+          "author": "Arnold-RG",
+          "date": "2026-11-19T11:38:37Z"
+        },
+        {
+          "sha": "2f701b6",
+          "message": "Make Hamwe travel visual identity distinct with lake blue coral and sunrise palette",
+          "url": "https://github.com/Arnold-RG/hamwe/commit/2f701b6cad70cdeac1e5943c2f6d54d43dfa874e",
+          "author": "Arnold-RG",
+          "date": "2026-11-19T11:35:49Z"
+        },
+        {
+          "sha": "cd8eec4",
+          "message": "chore: initial snapshot baseline",
+          "url": "https://github.com/Arnold-RG/hamwe/commit/cd8eec4b8315ab26a6d371fdf58d429dc0b9ae91",
+          "author": "Arnold-RG",
+          "date": "2026-11-19T01:11:37Z"
+        }
+      ],
+      "ci": {
+        "name": "Cross-platform frontend compilation",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/hamwe/actions/runs/51845391303",
+        "branch": "dependabot/github_actions/actions/upload-pages-artifact-5.0.1",
+        "createdAt": "2026-12-25T20:43:48Z"
+      },
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/hamwe/",
+        "source": "workflow"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/hamwe/",
+        "createdAt": "2026-11-19T13:20:00Z"
+      },
+      "site": {
+        "url": "https://arnold-rg.github.io/hamwe/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2026-12-26T01:10:14.097Z"
       }
     },
     {
@@ -263,7 +410,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-25T10:30:15Z",
+      "pushedAt": "2026-12-25T18:43:11Z",
       "updatedAt": "2026-11-14T15:17:12Z",
       "createdAt": "2026-09-20T20:56:34Z",
       "openPRs": 5,
@@ -313,6 +460,13 @@
       "issues": [],
       "commits": [
         {
+          "sha": "3e10c72",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/3e10c7280d207c1e477bfb87f43aa2894d5fa1f3",
+          "author": "Arnold-RG",
+          "date": "2026-12-25T18:43:10Z"
+        },
+        {
           "sha": "d0b7b29",
           "message": "Update repository index",
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/d0b7b29539b8cdd5f7d8337e35fbf405f5901690",
@@ -360,22 +514,15 @@
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/f6b0b667381b754d8684e4b2772329efaac7e14d",
           "author": "Arnold-RG",
           "date": "2026-12-23T09:57:55Z"
-        },
-        {
-          "sha": "9a3b6b9",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/9a3b6b9cc9f34c7d88f761d90025f21146702318",
-          "author": "Arnold-RG",
-          "date": "2026-12-23T01:23:49Z"
         }
       ],
       "ci": {
         "name": "Update profile dashboard",
         "status": "completed",
         "conclusion": "skipped",
-        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/51787525989",
+        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/51856213218",
         "branch": "main",
-        "createdAt": "2026-12-25T12:48:22Z"
+        "createdAt": "2026-12-25T22:17:00Z"
       },
       "pages": {
         "status": "built",
@@ -386,14 +533,14 @@
         "environment": "github-pages",
         "state": "success",
         "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "createdAt": "2026-12-25T10:30:43Z"
+        "createdAt": "2026-12-25T18:43:29Z"
       },
       "site": {
         "url": "https://arnold-rg.github.io/Arnold-RG/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:23.449Z"
+        "checkedAt": "2026-12-26T01:10:14.860Z"
       }
     },
     {
@@ -409,7 +556,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-25T10:28:31Z",
+      "pushedAt": "2026-12-25T18:42:37Z",
       "updatedAt": "2026-12-02T23:44:12Z",
       "createdAt": "2026-11-25T09:32:29Z",
       "openPRs": 0,
@@ -417,6 +564,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "53fa7ef",
+          "message": "What's new: refreshed the projects snapshot",
+          "url": "https://github.com/Arnold-RG/ragi/commit/53fa7ef44145ce1e74c3663f42af5497473c7bff",
+          "author": "automation",
+          "date": "2026-12-25T18:42:36Z"
+        },
         {
           "sha": "ac4e555",
           "message": "What's new: refreshed the projects snapshot",
@@ -465,22 +619,15 @@
           "url": "https://github.com/Arnold-RG/ragi/commit/c8360b4dcbd84f9ffdbf69b6106c25eeb7aab4b9",
           "author": "automation",
           "date": "2026-12-23T13:46:09Z"
-        },
-        {
-          "sha": "e6a06e1",
-          "message": "What's new: refreshed the projects snapshot",
-          "url": "https://github.com/Arnold-RG/ragi/commit/e6a06e1fed6de5fa911460bd00b1e6d302a1cd10",
-          "author": "automation",
-          "date": "2026-12-23T05:58:41Z"
         }
       ],
       "ci": {
         "name": "projects-data",
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/Arnold-RG/ragi/actions/runs/51830953882",
+        "url": "https://github.com/Arnold-RG/ragi/actions/runs/51875541106",
         "branch": "main",
-        "createdAt": "2026-12-25T18:42:10Z"
+        "createdAt": "2026-12-26T01:10:02Z"
       },
       "pages": null,
       "deploy": null,
@@ -489,7 +636,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:23.961Z"
+        "checkedAt": "2026-12-26T01:10:15.373Z"
       }
     },
     {
@@ -687,7 +834,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:24.882Z"
+        "checkedAt": "2026-12-26T01:10:16.311Z"
       }
     },
     {
@@ -835,7 +982,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:25.556Z"
+        "checkedAt": "2026-12-26T01:10:17.022Z"
       }
     },
     {
@@ -907,7 +1054,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:26.061Z"
+        "checkedAt": "2026-12-26T01:10:17.554Z"
       }
     },
     {
@@ -1102,7 +1249,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:26.783Z"
+        "checkedAt": "2026-12-26T01:10:18.303Z"
       }
     },
     {
@@ -1198,7 +1345,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:27.984Z"
+        "checkedAt": "2026-12-26T01:10:18.907Z"
       }
     },
     {
@@ -1327,146 +1474,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:28.726Z"
-      }
-    },
-    {
-      "name": "hamwe",
-      "fullName": "Arnold-RG/hamwe",
-      "description": "Hamwe Tourism plans full Rwanda tours for small groups, hosted from Kigali.",
-      "url": "https://github.com/Arnold-RG/hamwe",
-      "homepage": "https://arnold-rg.github.io/hamwe/",
-      "language": "TypeScript",
-      "topics": [
-        "github-pages",
-        "kigali",
-        "rwanda",
-        "tourism",
-        "typescript",
-        "vite"
-      ],
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "hasPages": true,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-04T20:44:21Z",
-      "updatedAt": "2026-11-13T11:00:25Z",
-      "createdAt": "2026-11-13T08:55:47Z",
-      "openPRs": 5,
-      "pulls": [
-        {
-          "number": 16,
-          "title": "Bump actions/setup-node from 4 to 6",
-          "url": "https://github.com/Arnold-RG/hamwe/pull/16",
-          "author": "automation",
-          "createdAt": "2026-12-04T20:44:09Z",
-          "draft": false
-        },
-        {
-          "number": 15,
-          "title": "Bump react-router-dom from 7.18.3 to 7.18.7",
-          "url": "https://github.com/Arnold-RG/hamwe/pull/15",
-          "author": "automation",
-          "createdAt": "2026-11-27T20:45:03Z",
-          "draft": false
-        },
-        {
-          "number": 14,
-          "title": "Bump vite from 7.3.6 to 8.3.8",
-          "url": "https://github.com/Arnold-RG/hamwe/pull/14",
-          "author": "automation",
-          "createdAt": "2026-11-20T20:45:24Z",
-          "draft": false
-        },
-        {
-          "number": 13,
-          "title": "Bump react-dom from 19.3.0 to 19.3.1",
-          "url": "https://github.com/Arnold-RG/hamwe/pull/13",
-          "author": "automation",
-          "createdAt": "2026-11-20T20:45:14Z",
-          "draft": false
-        },
-        {
-          "number": 11,
-          "title": "Bump actions/checkout from 4 to 7",
-          "url": "https://github.com/Arnold-RG/hamwe/pull/11",
-          "author": "automation",
-          "createdAt": "2026-11-20T20:44:58Z",
-          "draft": false
-        }
-      ],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "435720f",
-          "message": "Remove planning-only roadmap; prioritize implemented changes",
-          "url": "https://github.com/Arnold-RG/hamwe/commit/435720ffad64147553467f1ee25929732444cbc4",
-          "author": "Arnold-RG",
-          "date": "2026-11-19T13:19:23Z"
-        },
-        {
-          "sha": "947cebd",
-          "message": "Add detailed README for architecture, safe setup, quality and operations",
-          "url": "https://github.com/Arnold-RG/hamwe/commit/947cebd6e1153114c4ad271635a4b799a9dc1072",
-          "author": "Arnold-RG",
-          "date": "2026-11-19T13:07:32Z"
-        },
-        {
-          "sha": "3ce27c8",
-          "message": "Check Hamwe frontend compilation on Linux Windows macOS and document mobile support",
-          "url": "https://github.com/Arnold-RG/hamwe/commit/3ce27c84dc36e430b608ec2417a63cc9fc3d8c41",
-          "author": "Arnold-RG",
-          "date": "2026-11-19T11:39:08Z"
-        },
-        {
-          "sha": "cf70f86",
-          "message": "Remove private brand mention from Hamwe stylesheet to satisfy publication gate",
-          "url": "https://github.com/Arnold-RG/hamwe/commit/cf70f86f977e2093c961d24df42fd61335de87f6",
-          "author": "Arnold-RG",
-          "date": "2026-11-19T11:38:37Z"
-        },
-        {
-          "sha": "2f701b6",
-          "message": "Make Hamwe travel visual identity distinct with lake blue coral and sunrise palette",
-          "url": "https://github.com/Arnold-RG/hamwe/commit/2f701b6cad70cdeac1e5943c2f6d54d43dfa874e",
-          "author": "Arnold-RG",
-          "date": "2026-11-19T11:35:49Z"
-        },
-        {
-          "sha": "cd8eec4",
-          "message": "chore: initial snapshot baseline",
-          "url": "https://github.com/Arnold-RG/hamwe/commit/cd8eec4b8315ab26a6d371fdf58d429dc0b9ae91",
-          "author": "Arnold-RG",
-          "date": "2026-11-19T01:11:37Z"
-        }
-      ],
-      "ci": {
-        "name": "github_actions in /. - Update #1801900202",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/hamwe/actions/runs/50384489193",
-        "branch": "main",
-        "createdAt": "2026-12-18T20:43:22Z"
-      },
-      "pages": {
-        "status": "built",
-        "url": "https://arnold-rg.github.io/hamwe/",
-        "source": "workflow"
-      },
-      "deploy": {
-        "environment": "github-pages",
-        "state": "success",
-        "url": "https://arnold-rg.github.io/hamwe/",
-        "createdAt": "2026-11-19T13:20:00Z"
-      },
-      "site": {
-        "url": "https://arnold-rg.github.io/hamwe/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2026-12-25T18:42:29.420Z"
+        "checkedAt": "2026-12-26T01:10:19.620Z"
       }
     },
     {
@@ -1592,7 +1600,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:30.119Z"
+        "checkedAt": "2026-12-26T01:10:20.317Z"
       }
     },
     {
@@ -1817,7 +1825,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:31.334Z"
+        "checkedAt": "2026-12-26T01:10:21.736Z"
       }
     },
     {
@@ -2407,7 +2415,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:34.098Z"
+        "checkedAt": "2026-12-26T01:10:24.578Z"
       }
     },
     {
@@ -2529,7 +2537,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:34.744Z"
+        "checkedAt": "2026-12-26T01:10:25.261Z"
       }
     },
     {
@@ -2678,7 +2686,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2026-12-25T18:42:35.505Z"
+        "checkedAt": "2026-12-26T01:10:25.971Z"
       }
     }
   ]
