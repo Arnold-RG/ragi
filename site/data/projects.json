@@ -1,151 +1,9 @@
 {
   "schema": 1,
   "owner": "Arnold-RG",
-  "generatedAt": "2027-01-01T17:23:10.748Z",
+  "generatedAt": "2027-01-01T23:35:42.829Z",
   "source": "snapshot",
   "repos": [
-    {
-      "name": "worldshield-soc",
-      "fullName": "Arnold-RG/worldshield-soc",
-      "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
-      "url": "https://github.com/Arnold-RG/worldshield-soc",
-      "homepage": "https://arnold-rg.github.io/worldshield-soc/",
-      "language": "Python",
-      "topics": [
-        "cybersecurity",
-        "dashboard",
-        "github-actions",
-        "html",
-        "incident-response",
-        "open-source-intelligence",
-        "security-operations",
-        "soc",
-        "threat-feeds",
-        "threat-intelligence",
-        "threat-map"
-      ],
-      "stars": 1,
-      "archived": false,
-      "fork": false,
-      "hasPages": true,
-      "defaultBranch": "main",
-      "pushedAt": "2027-01-01T09:48:57Z",
-      "updatedAt": "2026-12-25T19:30:52Z",
-      "createdAt": "2025-06-06T09:23:47Z",
-      "openPRs": 3,
-      "pulls": [
-        {
-          "number": 15,
-          "title": "security: require draft review for generated SOC updates",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
-          "author": "Arnold-RG",
-          "createdAt": "2026-11-23T07:24:22Z",
-          "draft": true
-        },
-        {
-          "number": 14,
-          "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
-          "author": "automation",
-          "createdAt": "2026-11-19T13:17:10Z",
-          "draft": false
-        },
-        {
-          "number": 13,
-          "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
-          "author": "automation",
-          "createdAt": "2026-11-19T13:17:07Z",
-          "draft": false
-        }
-      ],
-      "openIssues": 0,
-      "issues": [],
-      "commits": [
-        {
-          "sha": "812f643",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/812f6434be255c2d838858bc030e970220793794",
-          "author": "automation",
-          "date": "2027-01-01T09:48:56Z"
-        },
-        {
-          "sha": "4416581",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/4416581fcc566bcae6ce82818bab4bc663c2630e",
-          "author": "automation",
-          "date": "2027-01-01T02:11:29Z"
-        },
-        {
-          "sha": "616fe73",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/616fe73c6174d2b7e2124058618f44e4e135bb60",
-          "author": "automation",
-          "date": "2026-12-31T21:25:17Z"
-        },
-        {
-          "sha": "2055f2c",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/2055f2c32cc01d3edcf3b7bee8823df0a98f6060",
-          "author": "automation",
-          "date": "2026-12-31T14:55:35Z"
-        },
-        {
-          "sha": "93c5c6e",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/93c5c6e71271c3780a2c9f0421f27252f77968c2",
-          "author": "automation",
-          "date": "2026-12-31T06:26:31Z"
-        },
-        {
-          "sha": "c71b573",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/c71b573aca0f7df47dec0737c26bd45b91cd391b",
-          "author": "automation",
-          "date": "2026-12-31T00:08:17Z"
-        },
-        {
-          "sha": "5c2ba97",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/5c2ba97dd84d182332918008c157702fef8a60be",
-          "author": "automation",
-          "date": "2026-12-30T18:43:53Z"
-        },
-        {
-          "sha": "55b9b5c",
-          "message": "Update the public feed cache and SOC report",
-          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/55b9b5c255a27ea1c14490f2ca4f32536f72ce4b",
-          "author": "automation",
-          "date": "2026-12-30T11:20:43Z"
-        }
-      ],
-      "ci": {
-        "name": "Push on main",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/53121539366",
-        "branch": "main",
-        "createdAt": "2027-01-01T09:48:59Z"
-      },
-      "pages": {
-        "status": "built",
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "source": "workflow"
-      },
-      "deploy": {
-        "environment": "github-pages",
-        "state": "success",
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "createdAt": "2026-11-19T13:18:25Z"
-      },
-      "site": {
-        "url": "https://arnold-rg.github.io/worldshield-soc/",
-        "ok": true,
-        "status": 200,
-        "frameable": true,
-        "checkedAt": "2027-01-01T17:22:57.115Z"
-      }
-    },
     {
       "name": "our-money-hub",
       "fullName": "Arnold-RG/our-money-hub",
@@ -159,7 +17,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2027-01-01T06:56:55Z",
+      "pushedAt": "2027-01-01T19:53:47Z",
       "updatedAt": "2026-12-05T19:33:01Z",
       "createdAt": "2026-11-25T09:32:36Z",
       "openPRs": 0,
@@ -167,6 +25,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "8af0749",
+          "message": "Refresh exchange rate snapshot",
+          "url": "https://github.com/Arnold-RG/our-money-hub/commit/8af074967be3d605ba0410bd5c69f964e213ceb4",
+          "author": "automation",
+          "date": "2027-01-01T19:53:46Z"
+        },
         {
           "sha": "b1bb9a4",
           "message": "Refresh exchange rate snapshot",
@@ -215,22 +80,15 @@
           "url": "https://github.com/Arnold-RG/our-money-hub/commit/89ca2f3a93bf6d73847b352173a370813f38da19",
           "author": "automation",
           "date": "2026-12-29T07:10:03Z"
-        },
-        {
-          "sha": "2191c27",
-          "message": "Refresh exchange rate snapshot",
-          "url": "https://github.com/Arnold-RG/our-money-hub/commit/2191c27ad3d5317418a311ff934241aaf60bd5ee",
-          "author": "automation",
-          "date": "2026-12-28T22:29:31Z"
         }
       ],
       "ci": {
         "name": "Refresh rate snapshot",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/53103640224",
+        "url": "https://github.com/Arnold-RG/our-money-hub/actions/runs/53190940646",
         "branch": "main",
-        "createdAt": "2027-01-01T06:56:42Z"
+        "createdAt": "2027-01-01T19:53:35Z"
       },
       "pages": null,
       "deploy": null,
@@ -239,7 +97,149 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:22:57.619Z"
+        "checkedAt": "2027-01-01T23:35:30.422Z"
+      }
+    },
+    {
+      "name": "worldshield-soc",
+      "fullName": "Arnold-RG/worldshield-soc",
+      "description": "WorldShield SOC: global cyber threat dashboard built from real public feeds, with an AI SOC analyst and automated ops",
+      "url": "https://github.com/Arnold-RG/worldshield-soc",
+      "homepage": "https://arnold-rg.github.io/worldshield-soc/",
+      "language": "Python",
+      "topics": [
+        "cybersecurity",
+        "dashboard",
+        "github-actions",
+        "html",
+        "incident-response",
+        "open-source-intelligence",
+        "security-operations",
+        "soc",
+        "threat-feeds",
+        "threat-intelligence",
+        "threat-map"
+      ],
+      "stars": 1,
+      "archived": false,
+      "fork": false,
+      "hasPages": true,
+      "defaultBranch": "main",
+      "pushedAt": "2027-01-01T18:14:46Z",
+      "updatedAt": "2026-12-25T19:30:52Z",
+      "createdAt": "2025-06-06T09:23:47Z",
+      "openPRs": 3,
+      "pulls": [
+        {
+          "number": 15,
+          "title": "security: require draft review for generated SOC updates",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/15",
+          "author": "Arnold-RG",
+          "createdAt": "2026-11-23T07:24:22Z",
+          "draft": true
+        },
+        {
+          "number": 14,
+          "title": "chore(deps): bump actions/deploy-pages from 4 to 5",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/14",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:10Z",
+          "draft": false
+        },
+        {
+          "number": 13,
+          "title": "chore(deps): bump actions/upload-pages-artifact from 3 to 5",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/pull/13",
+          "author": "automation",
+          "createdAt": "2026-11-19T13:17:07Z",
+          "draft": false
+        }
+      ],
+      "openIssues": 0,
+      "issues": [],
+      "commits": [
+        {
+          "sha": "1d3fc67",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/1d3fc67d62798bd029ff1351f478f054542d426c",
+          "author": "automation",
+          "date": "2027-01-01T18:14:45Z"
+        },
+        {
+          "sha": "812f643",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/812f6434be255c2d838858bc030e970220793794",
+          "author": "automation",
+          "date": "2027-01-01T09:48:56Z"
+        },
+        {
+          "sha": "4416581",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/4416581fcc566bcae6ce82818bab4bc663c2630e",
+          "author": "automation",
+          "date": "2027-01-01T02:11:29Z"
+        },
+        {
+          "sha": "616fe73",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/616fe73c6174d2b7e2124058618f44e4e135bb60",
+          "author": "automation",
+          "date": "2026-12-31T21:25:17Z"
+        },
+        {
+          "sha": "2055f2c",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/2055f2c32cc01d3edcf3b7bee8823df0a98f6060",
+          "author": "automation",
+          "date": "2026-12-31T14:55:35Z"
+        },
+        {
+          "sha": "93c5c6e",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/93c5c6e71271c3780a2c9f0421f27252f77968c2",
+          "author": "automation",
+          "date": "2026-12-31T06:26:31Z"
+        },
+        {
+          "sha": "c71b573",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/c71b573aca0f7df47dec0737c26bd45b91cd391b",
+          "author": "automation",
+          "date": "2026-12-31T00:08:17Z"
+        },
+        {
+          "sha": "5c2ba97",
+          "message": "Update the public feed cache and SOC report",
+          "url": "https://github.com/Arnold-RG/worldshield-soc/commit/5c2ba97dd84d182332918008c157702fef8a60be",
+          "author": "automation",
+          "date": "2026-12-30T18:43:53Z"
+        }
+      ],
+      "ci": {
+        "name": "Push on main",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Arnold-RG/worldshield-soc/actions/runs/53178939186",
+        "branch": "main",
+        "createdAt": "2027-01-01T18:14:48Z"
+      },
+      "pages": {
+        "status": "built",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "source": "workflow"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "createdAt": "2026-11-19T13:18:25Z"
+      },
+      "site": {
+        "url": "https://arnold-rg.github.io/worldshield-soc/",
+        "ok": true,
+        "status": 200,
+        "frameable": true,
+        "checkedAt": "2027-01-01T23:35:31.081Z"
       }
     },
     {
@@ -263,7 +263,7 @@
       "fork": false,
       "hasPages": true,
       "defaultBranch": "main",
-      "pushedAt": "2027-01-01T06:53:44Z",
+      "pushedAt": "2027-01-01T17:23:23Z",
       "updatedAt": "2026-11-14T15:17:12Z",
       "createdAt": "2026-09-20T20:56:34Z",
       "openPRs": 5,
@@ -313,6 +313,13 @@
       "issues": [],
       "commits": [
         {
+          "sha": "f113b0c",
+          "message": "Update repository index",
+          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/f113b0cf2f2b8f6e743aa72ebc73f7ae220aff35",
+          "author": "Arnold-RG",
+          "date": "2027-01-01T17:23:22Z"
+        },
+        {
           "sha": "f7bc6bb",
           "message": "Update repository index",
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/f7bc6bbd2051a177ce7f3b61f9d4c2da71d991ae",
@@ -360,22 +367,15 @@
           "url": "https://github.com/Arnold-RG/Arnold-RG/commit/46334bc68b353097ec55d5cee2ae8f6251b77c7f",
           "author": "Arnold-RG",
           "date": "2026-12-30T06:24:12Z"
-        },
-        {
-          "sha": "6240fd1",
-          "message": "Update repository index",
-          "url": "https://github.com/Arnold-RG/Arnold-RG/commit/6240fd1f6a08d1210ee47af770b316f93238429b",
-          "author": "Arnold-RG",
-          "date": "2026-12-29T23:37:32Z"
         }
       ],
       "ci": {
-        "name": "Update repository index",
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/53172644279",
+        "name": "Update profile dashboard",
+        "status": "completed",
+        "conclusion": "skipped",
+        "url": "https://github.com/Arnold-RG/Arnold-RG/actions/runs/53212969873",
         "branch": "main",
-        "createdAt": "2027-01-01T17:22:51Z"
+        "createdAt": "2027-01-01T22:59:18Z"
       },
       "pages": {
         "status": "built",
@@ -386,14 +386,14 @@
         "environment": "github-pages",
         "state": "success",
         "url": "https://arnold-rg.github.io/Arnold-RG/",
-        "createdAt": "2027-01-01T06:53:59Z"
+        "createdAt": "2027-01-01T17:23:35Z"
       },
       "site": {
         "url": "https://arnold-rg.github.io/Arnold-RG/",
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:22:58.342Z"
+        "checkedAt": "2027-01-01T23:35:31.759Z"
       }
     },
     {
@@ -409,7 +409,7 @@
       "fork": false,
       "hasPages": false,
       "defaultBranch": "main",
-      "pushedAt": "2027-01-01T06:51:41Z",
+      "pushedAt": "2027-01-01T17:23:12Z",
       "updatedAt": "2026-12-02T23:44:12Z",
       "createdAt": "2026-11-25T09:32:29Z",
       "openPRs": 0,
@@ -417,6 +417,13 @@
       "openIssues": 0,
       "issues": [],
       "commits": [
+        {
+          "sha": "f184482",
+          "message": "What's new: refreshed the projects snapshot",
+          "url": "https://github.com/Arnold-RG/ragi/commit/f1844820b6a5e41a6f11556105be604c8fd88bb9",
+          "author": "automation",
+          "date": "2027-01-01T17:23:11Z"
+        },
         {
           "sha": "d05db58",
           "message": "What's new: refreshed the projects snapshot",
@@ -465,22 +472,15 @@
           "url": "https://github.com/Arnold-RG/ragi/commit/7d87c608f0dedd340745f968ec37e862153b9b40",
           "author": "automation",
           "date": "2026-12-30T06:21:18Z"
-        },
-        {
-          "sha": "d7faa09",
-          "message": "What's new: refreshed the projects snapshot",
-          "url": "https://github.com/Arnold-RG/ragi/commit/d7faa091ba4c1687e747292bd5d97b61c4f31228",
-          "author": "automation",
-          "date": "2026-12-29T23:35:49Z"
         }
       ],
       "ci": {
         "name": "projects-data",
         "status": "in_progress",
         "conclusion": null,
-        "url": "https://github.com/Arnold-RG/ragi/actions/runs/53172637268",
+        "url": "https://github.com/Arnold-RG/ragi/actions/runs/53217138182",
         "branch": "main",
-        "createdAt": "2027-01-01T17:22:48Z"
+        "createdAt": "2027-01-01T23:35:23Z"
       },
       "pages": null,
       "deploy": null,
@@ -489,7 +489,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:22:58.845Z"
+        "checkedAt": "2027-01-01T23:35:32.248Z"
       }
     },
     {
@@ -687,7 +687,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:22:59.758Z"
+        "checkedAt": "2027-01-01T23:35:33.216Z"
       }
     },
     {
@@ -834,7 +834,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:00.432Z"
+        "checkedAt": "2027-01-01T23:35:33.806Z"
       }
     },
     {
@@ -982,7 +982,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:01.079Z"
+        "checkedAt": "2027-01-01T23:35:34.451Z"
       }
     },
     {
@@ -1054,7 +1054,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:01.664Z"
+        "checkedAt": "2027-01-01T23:35:34.939Z"
       }
     },
     {
@@ -1249,7 +1249,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:02.473Z"
+        "checkedAt": "2027-01-01T23:35:35.594Z"
       }
     },
     {
@@ -1345,7 +1345,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:03.173Z"
+        "checkedAt": "2027-01-01T23:35:36.249Z"
       }
     },
     {
@@ -1474,7 +1474,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:03.830Z"
+        "checkedAt": "2027-01-01T23:35:36.889Z"
       }
     },
     {
@@ -1577,12 +1577,12 @@
         }
       ],
       "ci": {
-        "name": "Scientific API regression tests",
+        "name": "github_actions in /. - Update #1847451358",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/Arnold-RG/peakwise/actions/runs/46764561000",
-        "branch": "dependabot/github_actions/actions/setup-python-7",
-        "createdAt": "2026-12-01T22:54:21Z"
+        "url": "https://github.com/Arnold-RG/peakwise/actions/runs/53210461964",
+        "branch": "master",
+        "createdAt": "2027-01-01T22:37:16Z"
       },
       "pages": {
         "status": "built",
@@ -1600,7 +1600,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:04.557Z"
+        "checkedAt": "2027-01-01T23:35:37.592Z"
       }
     },
     {
@@ -1825,7 +1825,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:06.099Z"
+        "checkedAt": "2027-01-01T23:35:38.839Z"
       }
     },
     {
@@ -2415,7 +2415,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:09.350Z"
+        "checkedAt": "2027-01-01T23:35:41.679Z"
       }
     },
     {
@@ -2537,7 +2537,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:10.035Z"
+        "checkedAt": "2027-01-01T23:35:42.258Z"
       }
     },
     {
@@ -2686,7 +2686,7 @@
         "ok": true,
         "status": 200,
         "frameable": true,
-        "checkedAt": "2027-01-01T17:23:10.748Z"
+        "checkedAt": "2027-01-01T23:35:42.829Z"
       }
     }
   ]
